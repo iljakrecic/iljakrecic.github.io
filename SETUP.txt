@@ -1,0 +1,21 @@
+ILJA KRECIC — WEBSITE V1
+
+This is a portable static website. No framework, subscriptions, build command or backend.
+
+1. Extract the ZIP archive.
+2. Copy the contents of the website-v1 folder into:
+   C:\Users\iljak\Documents\GitHub\iljakrecic.github.io
+   Replace the empty HTML, CSS and JS files you created earlier.
+   Keep the existing .gitattributes and README.md.
+3. Double-click index.html to preview the site in your browser.
+4. Writing & Videos is in writing/index.html. Vision is in vision/index.html. Topics is in topics/index.html. Keep all three folders when copying.
+   Edit the homepage text in index.html, the visual design in style.css,
+   and mobile navigation behaviour in script.js.
+5. The homepage uses NASA photograph ISS067-E-245176 with visible credit.
+   The About section contains your AI-retouched portrait. Review every biographical sentence and contact link.
+6. Only after approving the draft, commit and publish the repository with GitHub
+   Desktop and configure GitHub Pages. Do not change Namecheap DNS until ready.
+
+The site uses system serif fonts and your supplied vector monogram.
+
+Individual geopolitics topic pages are under topics/geopolitics/<topic>/index.html.
