@@ -283,7 +283,7 @@ footer small { font-size: 14px; color: var(--muted); }
 .site-header nav a.about-current { border-color: var(--ink); }
 .site-header.is-hero nav a.about-current { border-color: var(--paper); }
 .site-header .topic-dropdown a[aria-current="page"] { background: #e7e1d8; }
-.about-more { margin-top: 30px; border-top: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; padding-top: 28px; }
+.about-more { margin-top: 30px; border-top: 1px solid var(--line); display: block; padding-top: 28px; }
 .about-more article { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; }
 .about-more h3 { font-size: 28px; font-weight: 400; line-height: 1.15; margin-bottom: 12px; }
 .about-more p { font-size: 18px; line-height: 1.45; margin-bottom: 20px; }
@@ -327,8 +327,6 @@ footer small { font-size: 14px; color: var(--muted); }
   .person-appreciation h3 { font-size: 21px; margin: 0 0 8px; }
 }
 @media (max-width: 700px) {
-  .about-more { grid-template-columns: 1fr; }
-  .about-more article + article { padding-top: 24px; border-top: 1px solid var(--line); }
   .personal-heading { padding-bottom: 25px; }
   .person-profile { grid-template-columns: minmax(0, 112px) minmax(0, 1fr); gap: 17px; padding: 26px 0; }
   .person-detail h2 { font-size: 26px; }
@@ -344,7 +342,7 @@ footer small { font-size: 14px; color: var(--muted); }
 }
 
 /* Editorial catalogues for architecture, art and fiction. */
-.about-more article + article { padding-top: 24px; border-top: 1px solid var(--line); }
+.about-more > article + article { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line); }
 .collection-entry { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: clamp(24px, 4vw, 46px); padding: 26px 0; align-items: start; border-bottom: 1px solid var(--line); }
 .collection-entry:last-child { border-bottom: 0; padding-bottom: 6px; }
 .collection-figure { margin: 0; min-width: 0; }
