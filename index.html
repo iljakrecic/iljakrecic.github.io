@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -23,7 +23,17 @@
       <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
       <nav id="navigation" aria-label="Main navigation">
         <a href="#home" aria-current="location">Home</a>
-        <a href="#about">About</a>
+        <div class="about-nav">
+          <div class="topics-nav-row">
+            <a href="#about">About</a>
+            <button class="topic-dropdown-toggle" type="button" aria-label="Show About pages" aria-expanded="false" aria-controls="about-nav-menu"><span aria-hidden="true"></span></button>
+          </div>
+          <div class="topic-dropdown" id="about-nav-menu" hidden>
+            <a href="nonfiction-learning/index.html">Nonfiction &amp; Learning</a>
+            <a href="people-i-admire/index.html">People I Admire</a>
+            <a href="beyond-work/index.html">Interests Beyond Work</a>
+          </div>
+        </div>
         <a href="vision/index.html">Vision</a>
         <div class="topics-nav">
           <div class="topics-nav-row">
@@ -83,7 +93,7 @@
       <article><a class="focus-link" href="vision/index.html#space"><span class="focus-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19c-4-1-7 1-9 5l6-1m4-10c3-6 10-10 16-10 0 6-4 13-10 16l-6-6ZM13 13l-2 7 3 3 7-2m-5 3c-1 4-4 6-8 7l1-6m12-13 1-1"/><circle cx="23" cy="9" r="2"/></svg></span><h2>Space</h2><p>Expanding human potential beyond Earth.</p></a></article>
       <article><a class="focus-link" href="vision/index.html#healthspan"><span class="focus-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M16 28V18c0-7 6-12 13-13 0 10-4 16-13 18M16 23C7 23 3 17 3 10c6 0 10 3 13 8m0 5 7-10"/></svg></span><h2>Healthspan</h2><p>Exploring longer, healthier and more fulfilling lives.</p></a></article>
       <article><a class="focus-link" href="vision/index.html#climate-nature"><span class="focus-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="13"/><path d="M8 22c1-8 7-14 17-14 0 9-5 15-12 15H8Zm0 0-3 3m5-5 10-9"/></svg></span><h2>Climate &amp; Nature</h2><p>Advancing clean technologies and protecting natural ecosystems.</p></a></article>
-      <article><a class="focus-link" href="vision/index.html#sports"><span class="focus-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4h12v8c0 5-2.7 8-6 8s-6-3-6-8V4Zm0 3H4v3a6 6 0 0 0 7 6m11-9h6v3a6 6 0 0 1-7 6M16 20v6m-6 2h12"/></svg></span><h2>Sports</h2><p>Exploring the business, ownership and social impact of sport.</p></a></article>
+      <article><a class="focus-link" href="vision/index.html#sports"><span class="focus-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4h12v8c0 5-2.7 8-6 8s-6-3-6-8V4Zm0 3H4v3a6 6 0 0 0 7 6m11-9h6v3a6 6 0 0 1-7 6M16 20v6m-6 2h12"/></svg></span><h2>Sports</h2><p>Exploring the business, ownership and social impact of sports.</p></a></article>
     </section>
     <section id="about" class="content-section">
       <div class="content-heading"><h2>About</h2><div class="short-rule"></div>
@@ -98,6 +108,23 @@
         <p>My broader interests include business, technology, public policy, geopolitics, space, healthspan, climate and nature, and sports business.</p>
         <p><strong>Geographic focus:</strong> Primarily Europe and North America, particularly Italy, the European Union and the United States, alongside other regions of strategic importance to the West.</p>
         <p class="publication-links"><a href="https://www.linkedin.com/in/iljakrecic/">View professional background on LinkedIn <span aria-hidden="true">↗</span></a></p>
+        <div class="about-more">
+          <article>
+            <h3>Nonfiction &amp; Learning</h3>
+            <p>Nonfiction books, podcasts, and other resources that have contributed to my learning and thinking.</p>
+            <a class="button" href="nonfiction-learning/index.html">Explore Nonfiction &amp; Learning <span aria-hidden="true">→</span></a>
+          </article>
+          <article>
+            <h3>People I Admire</h3>
+            <p>Individuals whose character, ideas, achievements, or approach to life inspire me.</p>
+            <a class="button" href="people-i-admire/index.html">Explore People I Admire <span aria-hidden="true">→</span></a>
+          </article>
+          <article>
+            <h3>Interests Beyond Work</h3>
+            <p>A collection of my personal interests and favorites outside of work, from fiction and films to art, travel, and sports.</p>
+            <a class="button" href="beyond-work/index.html">Explore Beyond Work <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
       </div>
     </section>
     <section id="projects" class="content-section">
@@ -107,7 +134,7 @@
         <div class="idea">
           <span class="idea-type">Research · In progress</span>
           <h3>European technological sovereignty</h3>
-          <p>Exploring how public policy can mobilise and coordinate national and regional innovation capabilities, with a focus on the Italian experience.</p>
+          <p>Exploring how public policy can mobilize and coordinate national and regional innovation capabilities, with a focus on the Italian experience.</p>
           <p>The research draws on interviews with policymakers, business leaders and experts, including:</p>
           <ul class="interviewees">
             <li><strong>Enrico Letta</strong> — former Italian Prime Minister and author of <em>Much More Than a Market</em>, the 2024 report on the future of the EU Single Market.</li>
@@ -132,7 +159,7 @@
         <div class="idea">
           <span class="idea-type">Latest essay · 22 July 2026</span>
           <h3><a class="title-link" href="https://iljakrecic.substack.com/p/spain-victory-is-europe-victory">Spain’s Victory Is Europe’s Victory</a></h3>
-          <p>An exploration of sport’s role in fostering a shared European identity and political solidarity.</p>
+          <p>An exploration of the role of sports in fostering a shared European identity and political solidarity.</p>
           <div class="publication-links">
             <a href="https://iljakrecic.substack.com/p/spain-victory-is-europe-victory">Read essay <span aria-hidden="true">↗</span></a>
             <a href="https://youtu.be/Xv9M4wyPC98">Watch full video <span aria-hidden="true">↗</span></a>
@@ -149,24 +176,24 @@
         <article class="idea media-entry">
           <span class="idea-type">Roundtable · <time datetime="2025-05-21">21 May 2025</time> · Milan</span>
           <h3>Young Innovators Business Forum</h3>
-          <p>Participated in the <em>Italia Smart Nation</em> roundtable at the fourth edition of the forum, organised by the Italian National Association of Young Innovators (ANGI), at MEET Digital Culture Center in Milan.</p>
+          <p>Participated in the <em>Italia Smart Nation</em> roundtable at the fourth edition of the forum, organized by the Italian National Association of Young Innovators (ANGI), at MEET Digital Culture Center in Milan.</p>
           <div class="publication-links">
             <a href="https://www.angi.tech/eventi/iv-edizione-dello-young-innovators-business-forum-milano-capitale-dellinnovazione/">Event website (in Italian) <span aria-hidden="true">↗</span></a>
-            <a href="https://youngbusinessforum.com/wp-content/uploads/2025/05/Programma-Young-Innovators-Business-Forum.docx.pdf#page=4">Event programme (in Italian) <span aria-hidden="true">↗</span></a>
+            <a href="https://youngbusinessforum.com/wp-content/uploads/2025/05/Programma-Young-Innovators-Business-Forum.docx.pdf#page=4">Event program (in Italian) <span aria-hidden="true">↗</span></a>
           </div>
         </article>
         <article class="idea media-entry">
           <span class="idea-type">Radio interview · <time datetime="2024-05-23">23 May 2024</time> · 21 min</span>
           <h3><em>Od blizu</em> (Up Close) — Rai Radio Trst A</h3>
           <p>Interviewed by Demetra Malalan about my interest in pursuing a political career at the time.</p>
-          <div class="publication-links"><a href="https://www.raiplaysound.it/programmi/odblizu">Programme archive (in Slovene) <span aria-hidden="true">↗</span></a></div>
+          <div class="publication-links"><a href="https://www.raiplaysound.it/programmi/odblizu">Program archive (in Slovene) <span aria-hidden="true">↗</span></a></div>
         </article>
       </div>
     </section>
     <section id="contact" class="content-section contact-section">
       <div class="content-heading"><h2>Contact</h2><div class="short-rule"></div></div>
       <div class="content-body">
-        <p>For professional enquiries, collaboration and conversations:</p>
+        <p>For professional inquiries, collaboration and conversations:</p>
         <div class="contact-links"><a href="mailto:ilja@iljakrecic.com">ilja@iljakrecic.com</a><a href="https://www.linkedin.com/in/iljakrecic/">LinkedIn ↗</a><a href="https://x.com/iljakrecic">X (Twitter) ↗</a></div>
         <div class="contact-other">
           <p>Other platforms:</p>

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,7 +21,17 @@
       <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
       <nav id="navigation" aria-label="Main navigation">
         <a href="../index.html#home">Home</a>
-        <a href="../index.html#about">About</a>
+        <div class="about-nav">
+          <div class="topics-nav-row">
+            <a href="../index.html#about">About</a>
+            <button class="topic-dropdown-toggle" type="button" aria-label="Show About pages" aria-expanded="false" aria-controls="about-nav-menu"><span aria-hidden="true"></span></button>
+          </div>
+          <div class="topic-dropdown" id="about-nav-menu" hidden>
+            <a href="../nonfiction-learning/index.html">Nonfiction &amp; Learning</a>
+            <a href="../people-i-admire/index.html">People I Admire</a>
+            <a href="../beyond-work/index.html">Interests Beyond Work</a>
+          </div>
+        </div>
         <a href="index.html" aria-current="page">Vision</a>
         <div class="topics-nav">
           <div class="topics-nav-row">
@@ -105,7 +115,7 @@
     </section>
     <section class="vision-topic" id="sports" aria-labelledby="sports-title">
       <div class="vision-topic-name"><span class="focus-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4h12v8c0 5-2.7 8-6 8s-6-3-6-8V4Zm0 3H4v3a6 6 0 0 0 7 6m11-9h6v3a6 6 0 0 1-7 6M16 20v6m-6 2h12"/></svg></span><h2 id="sports-title">Sports</h2></div>
-      <p>Sport brings together business, culture and community. I am interested in sports entrepreneurship, investment and club ownership, and in how well-managed clubs can create lasting economic and social value while strengthening local and shared identities.</p>
+      <p>Sports bring together business, culture and community. I am interested in sports entrepreneurship, investment and club ownership, and in how well-managed clubs can create lasting economic and social value while strengthening local and shared identities.</p>
     </section>
   </main>
   <footer>

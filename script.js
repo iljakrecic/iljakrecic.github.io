@@ -6,12 +6,20 @@ const links = [...nav.querySelectorAll('a')];
 const header = document.querySelector('.site-header');
 const homeHero = document.querySelector('#home.hero');
 const topicGroup = nav.querySelector('.topics-nav');
+const aboutGroup = nav.querySelector('.about-nav');
+const aboutPopup = document.getElementById('about-nav-menu');
+const aboutButton = aboutGroup.querySelector('.topic-dropdown-toggle');
 const geoGroup = nav.querySelector('.topic-flyout');
 const topicPopup = document.getElementById('topics-nav-menu');
 const geoPopup = document.getElementById('geopolitics-nav-menu');
 const topicButton = topicGroup.querySelector('.topic-dropdown-toggle');
 const geoButton = geoGroup.querySelector('.topic-dropdown-toggle');
 const desktopHover = window.matchMedia('(min-width: 1241px) and (hover: hover) and (pointer: fine)');
+function setAboutOpen(open) {
+  aboutPopup.hidden = !open;
+  aboutButton.setAttribute('aria-expanded', String(open));
+  if (open) setTopicsOpen(false);
+}
 function setGeoOpen(open) {
   geoPopup.hidden = !open;
   geoButton.setAttribute('aria-expanded', String(open));
@@ -20,10 +28,12 @@ function setTopicsOpen(open) {
   topicPopup.hidden = !open;
   topicButton.setAttribute('aria-expanded', String(open));
   if (!open) setGeoOpen(false);
+  if (open && !aboutPopup.hidden) setAboutOpen(false);
 }
+aboutButton.addEventListener('click', () => setAboutOpen(aboutPopup.hidden));
 topicButton.addEventListener('click', () => setTopicsOpen(topicPopup.hidden));
 geoButton.addEventListener('click', () => setGeoOpen(geoPopup.hidden));
-for (const [group, setOpen] of [[topicGroup, setTopicsOpen], [geoGroup, setGeoOpen]]) {
+for (const [group, setOpen] of [[aboutGroup, setAboutOpen], [topicGroup, setTopicsOpen], [geoGroup, setGeoOpen]]) {
   group.addEventListener('pointerenter', () => { if (desktopHover.matches) setOpen(true); });
   group.addEventListener('pointerleave', () => {
     if (desktopHover.matches && !group.contains(document.activeElement)) setOpen(false);
@@ -34,9 +44,10 @@ for (const [group, setOpen] of [[topicGroup, setTopicsOpen], [geoGroup, setGeoOp
 }
 document.addEventListener('pointerdown', event => {
   if (!topicGroup.contains(event.target)) setTopicsOpen(false);
+  if (!aboutGroup.contains(event.target)) setAboutOpen(false);
 });
 function revealTopicFromHash() {
-  if (!document.querySelector('.topics-page') || !location.hash) return;
+  if (!document.querySelector('.topics-page, .interest-list') || !location.hash) return;
   const target = document.getElementById(location.hash.slice(1));
   if (!target || target.tagName !== 'DETAILS') return;
   for (let detail = target; detail; detail = detail.parentElement.closest('details')) detail.open = true;
@@ -52,7 +63,7 @@ function setMenu(open) {
   menu.setAttribute('aria-expanded', String(open));
   menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
   nav.classList.toggle('is-open', open);
-  if (!open) setTopicsOpen(false);
+  if (!open) { setTopicsOpen(false); setAboutOpen(false); }
   updateHeaderTheme();
 }
 menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') !== 'true'));
@@ -65,6 +76,9 @@ document.addEventListener('keydown', event => {
   } else if (!topicPopup.hidden) {
     setTopicsOpen(false);
     topicButton.focus();
+  } else if (!aboutPopup.hidden) {
+    setAboutOpen(false);
+    aboutButton.focus();
   } else if (menu.getAttribute('aria-expanded') === 'true') {
     setMenu(false);
     menu.focus();
