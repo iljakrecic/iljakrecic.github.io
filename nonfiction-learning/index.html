@@ -8,8 +8,8 @@
   <title>Nonfiction &amp; Learning | Ilja Krecic</title>
   <link rel="canonical" href="https://iljakrecic.com/nonfiction-learning/">
   <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon.png">
-  <link rel="stylesheet" href="../style.css?v=29f38a8060">
-  <script src="../script.js" defer></script>
+  <link rel="stylesheet" href="../style.css?v=e2321f0880">
+  <script src="../script.js?v=8585b6ef11" defer></script>
   <script src="../accordion-return.js?v=f9c96bcd72" defer></script>
 </head>
 <body class="personal-detail-page">
@@ -23,50 +23,49 @@
       <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
       <nav id="navigation" aria-label="Main navigation">
         <a href="../index.html#home">Home</a>
-        <div class="about-nav">
+        <div class="about-nav nav-group" data-nav-group data-hover>
           <div class="topics-nav-row">
-            <a class="about-current" href="../index.html#about">About</a>
+            <a href="../index.html#about" class="about-current">About</a>
             <button class="topic-dropdown-toggle" type="button" aria-label="Show About pages" aria-expanded="false" aria-controls="about-nav-menu"><span aria-hidden="true"></span></button>
           </div>
-          <div class="topic-dropdown" id="about-nav-menu" hidden>
-            <a href="index.html" aria-current="page">Nonfiction &amp; Learning</a>
+          <div class="topic-dropdown" id="about-nav-menu">
+            <a href="../nonfiction-learning/index.html" aria-current="page">Nonfiction &amp; Learning</a>
             <a href="../people-i-admire/index.html">People I Admire</a>
             <a href="../beyond-work/index.html">Interests Beyond Work</a>
           </div>
         </div>
         <a href="../vision/index.html">Vision</a>
-        <div class="topics-nav">
-          <div class="topics-nav-row">
-            <a href="../topics/index.html">Topics</a>
-            <button class="topic-dropdown-toggle" type="button" aria-label="Show topic areas" aria-expanded="false" aria-controls="topics-nav-menu"><span aria-hidden="true"></span></button>
-          </div>
-          <div class="topic-dropdown" id="topics-nav-menu" hidden>
-            <a href="../topics/index.html#business">Business</a>
-            <a href="../topics/index.html#technology">Technology</a>
-            <a href="../topics/index.html#public-policy">Public Policy</a>
-            <div class="topic-flyout">
-              <div class="topic-flyout-row">
-                <a href="../topics/index.html#geopolitics">Geopolitics</a>
-                <button class="topic-dropdown-toggle" type="button" aria-label="Show Geopolitics topics" aria-expanded="false" aria-controls="geopolitics-nav-menu"><span aria-hidden="true"></span></button>
+        <div class="knowledge-nav nav-group" data-nav-group data-hover>
+          <button class="section-nav-toggle" type="button" aria-expanded="false" aria-controls="knowledge-nav-menu">Knowledge<span class="nav-chevron" aria-hidden="true"></span></button>
+          <div class="topic-dropdown" id="knowledge-nav-menu">
+            <div class="topics-nav nav-subgroup" data-nav-group>
+              <div class="topics-nav-row">
+                <a href="../topics/index.html">Topics</a>
+                <button class="topic-dropdown-toggle" type="button" aria-label="Show topic areas" aria-expanded="false" aria-controls="topics-nav-menu"><span aria-hidden="true"></span></button>
               </div>
-              <div class="topic-submenu" id="geopolitics-nav-menu" hidden>
-                <a href="../topics/geopolitics/china/index.html">China</a>
-                <a href="../topics/geopolitics/eu/index.html">EU</a>
-                <a href="../topics/geopolitics/iran/index.html">Iran</a>
-                <a href="../topics/geopolitics/russia/index.html">Russia</a>
-                <a href="../topics/geopolitics/ukraine/index.html">Ukraine</a>
-                <a href="../topics/geopolitics/us/index.html">US</a>
+              <div class="topic-submenu nested-nav-menu" id="topics-nav-menu">
+                <a href="../topics/index.html#business">Business</a>
+                <a href="../topics/index.html#technology">Technology</a>
+                <a href="../topics/index.html#public-policy">Public Policy</a>
+                <a href="../topics/index.html#geopolitics">Geopolitics</a>
+                <a href="../topics/index.html#space">Space</a>
+                <a href="../topics/index.html#healthspan">Healthspan</a>
+                <a href="../topics/index.html#climate-nature">Climate &amp; Nature</a>
+                <a href="../topics/index.html#sports">Sports</a>
               </div>
             </div>
-            <a href="../topics/index.html#space">Space</a>
-            <a href="../topics/index.html#healthspan">Healthspan</a>
-            <a href="../topics/index.html#climate-nature">Climate &amp; Nature</a>
-            <a href="../topics/index.html#sports">Sports</a>
+            <a href="../principles/">Principles</a>
+            <a href="../people/">People</a>
           </div>
         </div>
-        <a href="../index.html#projects">Projects</a>
-        <a href="../writing/index.html">Writing &amp; Videos</a>
-        <a href="../index.html#media">Media &amp; Speaking</a>
+        <div class="work-nav nav-group" data-nav-group data-hover>
+          <button class="section-nav-toggle" type="button" aria-expanded="false" aria-controls="work-nav-menu">Work<span class="nav-chevron" aria-hidden="true"></span></button>
+          <div class="topic-dropdown" id="work-nav-menu">
+            <a href="../index.html#projects">Projects</a>
+            <a href="../writing/index.html">Writing &amp; Videos</a>
+            <a href="../index.html#media">Media &amp; Speaking</a>
+          </div>
+        </div>
         <a href="../index.html#contact">Contact</a>
       </nav>
     </div>
@@ -185,236 +184,236 @@
         <summary><span>People I Learn From</span></summary>
         <div class="topic-content interest-content">
           <div class="favorite-list nonfiction-list">
-            <article class="favorite-item nonfiction-item">
-              <h2>Bill Ackman</h2>
+            <article class="favorite-item nonfiction-item" id="person-ackman">
+              <h2><a class="profile-name-link" href="../people/ackman/">Bill Ackman</a></h2>
               <p class="favorite-meta">Investor and founder and CEO of Pershing Square</p>
               <p class="favorite-description">Business analysis, activist investing, capital allocation, and corporate governance.</p>
               <a class="collection-link" href="https://www.pershingsquareinc.com/team/bill-ackman/">Profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Marc Andreessen</h2>
+            <article class="favorite-item nonfiction-item" id="person-andreessen">
+              <h2><a class="profile-name-link" href="../people/andreessen/">Marc Andreessen</a></h2>
               <p class="favorite-meta">Co-founder of Andreessen Horowitz (a16z) and Netscape</p>
               <p class="favorite-description">Technology entrepreneurship, software, venture capital, and emerging technologies.</p>
               <a class="collection-link" href="https://a16z.com/author/marc-andreessen/">Profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Bernard Arnault</h2>
+            <article class="favorite-item nonfiction-item" id="person-arnault">
+              <h2><a class="profile-name-link" href="../people/arnault/">Bernard Arnault</a></h2>
               <p class="favorite-meta">Chairman and CEO of LVMH; architect of its global expansion</p>
               <p class="favorite-description">Luxury brands, acquisitions, corporate strategy, craftsmanship, and long-term business building.</p>
               <a class="collection-link" href="https://www.lvmh.com/our-group/governance/bernard-arnault/">Profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Jeff Bezos</h2>
+            <article class="favorite-item nonfiction-item" id="person-bezos">
+              <h2><a class="profile-name-link" href="../people/bezos/">Jeff Bezos</a></h2>
               <p class="favorite-meta">Founder and executive chair of Amazon; founder of Blue Origin</p>
               <p class="favorite-description">Long-term thinking, customer-focused innovation, technology, business scaling, and space exploration.</p>
               <a class="collection-link" href="https://ir.aboutamazon.com/officers-and-directors/person-details/default.aspx?ItemId=f9760835-5c29-49ac-a291-9d7f420c8cdc">Profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Tom Brady</h2>
+            <article class="favorite-item nonfiction-item" id="person-brady">
+              <h2><a class="profile-name-link" href="../people/brady/">Tom Brady</a></h2>
               <p class="favorite-meta">Former NFL quarterback and seven-time Super Bowl champion</p>
               <p class="favorite-description">Preparation, discipline, leadership, teamwork, and sustained performance at the highest level.</p>
               <a class="collection-link" href="https://www.foxsports.com/personalities/tom-brady/bio">Profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Sergey Brin</h2>
+            <article class="favorite-item nonfiction-item" id="person-brin">
+              <h2><a class="profile-name-link" href="../people/brin/">Sergey Brin</a></h2>
               <p class="favorite-meta">Co-founder of Google</p>
               <p class="favorite-description">Computer science, technological innovation, entrepreneurship, and ambitious research.</p>
               <a class="collection-link" href="https://about.google/company-info/our-story/">Google’s history <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Carlo Calenda</h2>
+            <article class="favorite-item nonfiction-item" id="person-calenda">
+              <h2><a class="profile-name-link" href="../people/calenda/">Carlo Calenda</a></h2>
               <p class="favorite-meta">Italian politician, founder of Azione, and former minister of economic development</p>
               <p class="favorite-description">Industrial policy, Italy’s economic competitiveness, energy, international trade, and public governance.</p>
               <a class="collection-link" href="https://www.senato.it/composizione/senatori/elenco-alfabetico/scheda-attivita?did=00030110">Senate profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Mark Cuban</h2>
+            <article class="favorite-item nonfiction-item" id="person-cuban">
+              <h2><a class="profile-name-link" href="../people/cuban/">Mark Cuban</a></h2>
               <p class="favorite-meta">Entrepreneur, investor, and co-founder of Cost Plus Drugs</p>
               <p class="favorite-description">Entrepreneurship, business strategy, technology, practical innovation, and investing.</p>
               <a class="collection-link" href="https://markcubancompanies.com/marks-bio/">Profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Ray Dalio</h2>
+            <article class="favorite-item nonfiction-item" id="person-dalio">
+              <h2><a class="profile-name-link" href="../people/dalio/">Ray Dalio</a></h2>
               <p class="favorite-meta">Founder of Bridgewater Associates; investor and author</p>
               <p class="favorite-description">Macroeconomics, global economic cycles, investing, and principles for decision-making.</p>
               <a class="collection-link" href="https://www.principles.com/">Website <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Mario Draghi</h2>
+            <article class="favorite-item nonfiction-item" id="person-draghi">
+              <h2><a class="profile-name-link" href="../people/draghi/">Mario Draghi</a></h2>
               <p class="favorite-meta">Economist; former prime minister of Italy and former president of the European Central Bank</p>
               <p class="favorite-description">Monetary policy, European competitiveness, economic governance, and institutional leadership.</p>
               <a class="collection-link" href="https://ec.europa.eu/newsroom/growth/items/847989">European competitiveness report <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Steve Eisman</h2>
+            <article class="favorite-item nonfiction-item" id="person-eisman">
+              <h2><a class="profile-name-link" href="../people/eisman/">Steve Eisman</a></h2>
               <p class="favorite-meta">Investor; host of The Real Eisman Playbook</p>
               <p class="favorite-description">Financial markets, business analysis, financial risk, and the global economy.</p>
               <a class="collection-link" href="https://www.youtube.com/@RealEismanPlaybook">Podcast <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Daniel Ek</h2>
+            <article class="favorite-item nonfiction-item" id="person-ek">
+              <h2><a class="profile-name-link" href="../people/ek/">Daniel Ek</a></h2>
               <p class="favorite-meta">Co-founder and executive chairman of Spotify</p>
               <p class="favorite-description">Digital platforms, subscription business models, product innovation, and scaling technology companies.</p>
               <a class="collection-link" href="https://newsroom.spotify.com/2025-09-30/spotify-announcement-daniel-ek-executive-chairman/">Spotify announcement <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Larry Ellison</h2>
+            <article class="favorite-item nonfiction-item" id="person-ellison">
+              <h2><a class="profile-name-link" href="../people/ellison/">Larry Ellison</a></h2>
               <p class="favorite-meta">Co-founder, executive chairman, and chief technology officer of Oracle</p>
               <p class="favorite-description">Enterprise software, databases, cloud computing, entrepreneurship, and competitive strategy.</p>
               <a class="collection-link" href="https://www.oracle.com/corporate/executives/larry-ellison/">Profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Luca Ferrari</h2>
+            <article class="favorite-item nonfiction-item" id="person-ferrari-luca">
+              <h2><a class="profile-name-link" href="../people/ferrari-luca/">Luca Ferrari</a></h2>
               <p class="favorite-meta">Co-founder and CEO of Bending Spoons</p>
               <p class="favorite-description">Software businesses, acquisitions, operational excellence, and scaling technology companies.</p>
               <a class="collection-link" href="https://www.sec.gov/Archives/edgar/data/2004711/000110465926079884/tm2613674-14_424b4.htm">Company filing <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Tilman Fertitta</h2>
+            <article class="favorite-item nonfiction-item" id="person-fertitta">
+              <h2><a class="profile-name-link" href="../people/fertitta/">Tilman Fertitta</a></h2>
               <p class="favorite-meta">Entrepreneur and owner of the Houston Rockets</p>
               <p class="favorite-description">Sports ownership, hospitality, business expansion, and entrepreneurship.</p>
               <a class="collection-link" href="https://www.nba.com/rockets/front-office">Rockets profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>David Friedberg</h2>
+            <article class="favorite-item nonfiction-item" id="person-friedberg">
+              <h2><a class="profile-name-link" href="../people/friedberg/">David Friedberg</a></h2>
               <p class="favorite-meta">Entrepreneur and investor; co-host of the All-In Podcast</p>
               <p class="favorite-description">Science, technological innovation, entrepreneurship, and the future of agriculture and biotechnology.</p>
               <a class="collection-link" href="https://allin.com/about">All-In profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Bill Gates</h2>
+            <article class="favorite-item nonfiction-item" id="person-gates">
+              <h2><a class="profile-name-link" href="../people/gates/">Bill Gates</a></h2>
               <p class="favorite-meta">Co-founder of Microsoft; philanthropist and author</p>
               <p class="favorite-description">Software, technological innovation, global health, energy, and philanthropy.</p>
               <a class="collection-link" href="https://www.gatesnotes.com/meet-bill/microsoft">Website <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>David Goggins</h2>
+            <article class="favorite-item nonfiction-item" id="person-goggins">
+              <h2><a class="profile-name-link" href="../people/goggins/">David Goggins</a></h2>
               <p class="favorite-meta">Retired U.S. Navy SEAL, ultra-endurance athlete, and author</p>
               <p class="favorite-description">Mental resilience, self-discipline, perseverance, and personal accountability.</p>
               <a class="collection-link" href="https://davidgoggins.com/about/">Website <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Ken Griffin</h2>
+            <article class="favorite-item nonfiction-item" id="person-griffin">
+              <h2><a class="profile-name-link" href="../people/griffin/">Ken Griffin</a></h2>
               <p class="favorite-meta">Founder and CEO of Citadel; founder of Citadel Securities</p>
               <p class="favorite-description">Financial markets, investment management, business building, and institutional excellence.</p>
               <a class="collection-link" href="https://www.citadel.com/who-we-are/leadership/kenneth-c-griffin/">Profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Reid Hoffman</h2>
+            <article class="favorite-item nonfiction-item" id="person-hoffman">
+              <h2><a class="profile-name-link" href="../people/hoffman/">Reid Hoffman</a></h2>
               <p class="favorite-meta">Co-founder of LinkedIn; entrepreneur and investor</p>
               <p class="favorite-description">Entrepreneurship, network effects, scaling businesses, venture capital, and artificial intelligence.</p>
               <a class="collection-link" href="https://www.reidhoffman.org/">Website <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Ben Horowitz</h2>
+            <article class="favorite-item nonfiction-item" id="person-horowitz">
+              <h2><a class="profile-name-link" href="../people/horowitz/">Ben Horowitz</a></h2>
               <p class="favorite-meta">Co-founder of Andreessen Horowitz (a16z); entrepreneur and author</p>
               <p class="favorite-description">Venture capital, technology entrepreneurship, organizational culture, and leadership.</p>
               <a class="collection-link" href="https://a16z.com/author/ben-horowitz/">Profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Mat Ishbia</h2>
+            <article class="favorite-item nonfiction-item" id="person-ishbia">
+              <h2><a class="profile-name-link" href="../people/ishbia/">Mat Ishbia</a></h2>
               <p class="favorite-meta">CEO of United Wholesale Mortgage and controlling owner of the Phoenix Suns</p>
               <p class="favorite-description">Sports ownership, business growth, organizational culture, and leadership.</p>
               <a class="collection-link" href="https://www.uwm.com/about-mat-ishbia">Profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Michael Jordan</h2>
+            <article class="favorite-item nonfiction-item" id="person-jordan">
+              <h2><a class="profile-name-link" href="../people/jordan/">Michael Jordan</a></h2>
               <p class="favorite-meta">Former professional basketball player, six-time NBA champion, and businessman</p>
               <p class="favorite-description">Competitive mentality, leadership, discipline, excellence in sports, brand building, and sports ownership.</p>
               <a class="collection-link" href="https://www.nba.com/news/history-nba-legend-michael-jordan">NBA profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Enrico Letta</h2>
+            <article class="favorite-item nonfiction-item" id="person-letta">
+              <h2><a class="profile-name-link" href="../people/letta/">Enrico Letta</a></h2>
               <p class="favorite-meta">Former prime minister of Italy; author of the 2024 report on the future of the Single Market</p>
               <p class="favorite-description">European integration, the Single Market, competitiveness, and public policy.</p>
               <a class="collection-link" href="https://commission.europa.eu/enrico-letta_en">Profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Christian Lindner</h2>
+            <article class="favorite-item nonfiction-item" id="person-lindner">
+              <h2><a class="profile-name-link" href="../people/lindner/">Christian Lindner</a></h2>
               <p class="favorite-meta">Former chairman of Germany’s Free Democratic Party (FDP) and former federal minister of finance</p>
               <p class="favorite-description">Political resilience, intellectual openness, humility, and the ability to engage with people on equal terms.</p>
               <a class="collection-link" href="https://www.fdp.de/person/christian-lindner">Profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Palmer Luckey</h2>
+            <article class="favorite-item nonfiction-item" id="person-luckey">
+              <h2><a class="profile-name-link" href="../people/luckey/">Palmer Luckey</a></h2>
               <p class="favorite-meta">Founder of Oculus VR and co-founder of Anduril Industries</p>
               <p class="favorite-description">Virtual reality, hardware innovation, defense technology, and entrepreneurship.</p>
               <a class="collection-link" href="https://www.pepperdine.edu/newsroom/articles/anduril-and-oculus-vr-founder-palmer-luckey-to-discuss-defense-technology-at-presidents-speaker-series.htm">Profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Paul Matiasic</h2>
+            <article class="favorite-item nonfiction-item" id="person-matiasic">
+              <h2><a class="profile-name-link" href="../people/matiasic/">Paul Matiasic</a></h2>
               <p class="favorite-meta">Attorney and entrepreneur; owner of Maxima Roma and former owner and president of Pallacanestro Trieste</p>
               <p class="favorite-description">Sports investment, club management, rebuilding basketball organizations, and entrepreneurship.</p>
               <a class="collection-link" href="https://www.thematiasicfirm.com/our-attorneys/paul-a-matiasic/">Profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Friedrich Merz</h2>
+            <article class="favorite-item nonfiction-item" id="person-merz">
+              <h2><a class="profile-name-link" href="../people/merz/">Friedrich Merz</a></h2>
               <p class="favorite-meta">Chancellor of Germany and chairman of the Christian Democratic Union (CDU)</p>
               <p class="favorite-description">Perseverance, political comebacks, leadership, economic policy, and European competitiveness.</p>
               <a class="collection-link" href="https://www.bundesregierung.de/breg-en/search/friedrich-merz-2341938">Profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Angelo Moratti</h2>
+            <article class="favorite-item nonfiction-item" id="person-moratti">
+              <h2><a class="profile-name-link" href="../people/moratti/">Angelo Moratti</a></h2>
               <p class="favorite-meta">Founder and chairman of Angel Capital Management; entrepreneur and investor</p>
               <p class="favorite-description">Venture capital, entrepreneurship, growth investing, consumer businesses, and philanthropy.</p>
               <a class="collection-link" href="https://www.acm.capital/people.html">Profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Elon Musk</h2>
+            <article class="favorite-item nonfiction-item" id="person-musk">
+              <h2><a class="profile-name-link" href="../people/musk/">Elon Musk</a></h2>
               <p class="favorite-meta">Founder of SpaceX; CEO of Tesla</p>
               <p class="favorite-description">Space exploration, engineering, technological innovation, first-principles thinking, and entrepreneurship.</p>
               <a class="collection-link" href="https://ir.tesla.com/corporate/elon-musk">Profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Larry Page</h2>
+            <article class="favorite-item nonfiction-item" id="person-page">
+              <h2><a class="profile-name-link" href="../people/page/">Larry Page</a></h2>
               <p class="favorite-meta">Co-founder of Google</p>
               <p class="favorite-description">Computer science, product innovation, entrepreneurship, and long-term technological ambition.</p>
               <a class="collection-link" href="https://about.google/company-info/our-story/">Google’s history <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Chamath Palihapitiya</h2>
+            <article class="favorite-item nonfiction-item" id="person-palihapitiya">
+              <h2><a class="profile-name-link" href="../people/palihapitiya/">Chamath Palihapitiya</a></h2>
               <p class="favorite-meta">Entrepreneur and investor; co-host of the All-In Podcast</p>
               <p class="favorite-description">Venture capital, technology businesses, public markets, and entrepreneurial decision-making.</p>
               <a class="collection-link" href="https://allin.com/about">All-In profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Francesco Profumo</h2>
+            <article class="favorite-item nonfiction-item" id="person-profumo">
+              <h2><a class="profile-name-link" href="../people/profumo/">Francesco Profumo</a></h2>
               <p class="favorite-meta">Engineer and academic; former Italian minister of education, universities, and research</p>
               <p class="favorite-description">Innovation ecosystems, higher education, research, technology transfer, and public policy.</p>
               <a class="collection-link" href="https://www.polito.it/ateneo/comunicazione-e-ufficio-stampa/comunicati-stampa/il-professor-francesco-profumo-si-racconta-al-politecnico-0">Politecnico di Torino <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Alec Ross</h2>
+            <article class="favorite-item nonfiction-item" id="person-ross">
+              <h2><a class="profile-name-link" href="../people/ross/">Alec Ross</a></h2>
               <p class="favorite-meta">Author, innovation expert, and former senior adviser for innovation at the U.S. Department of State</p>
               <p class="favorite-description">Technological change, innovation, geopolitics, and the relationship between business and government.</p>
               <a class="collection-link" href="https://alecross.com/about/">Website <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>David Sacks</h2>
+            <article class="favorite-item nonfiction-item" id="person-sacks">
+              <h2><a class="profile-name-link" href="../people/sacks/">David Sacks</a></h2>
               <p class="favorite-meta">Entrepreneur and venture capitalist; co-host of the All-In Podcast</p>
               <p class="favorite-description">Technology entrepreneurship, software businesses, venture capital, and public policy.</p>
               <a class="collection-link" href="https://allin.com/about">All-In profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Stephen A. Schwarzman</h2>
+            <article class="favorite-item nonfiction-item" id="person-schwarzman">
+              <h2><a class="profile-name-link" href="../people/schwarzman/">Stephen A. Schwarzman</a></h2>
               <p class="favorite-meta">Co-founder, chairman, and CEO of Blackstone</p>
               <p class="favorite-description">Private equity, organizational leadership, institution building, and entrepreneurship.</p>
               <a class="collection-link" href="https://www.blackstone.com/people/stephen-a-schwarzman/">Profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>James Sexton</h2>
+            <article class="favorite-item nonfiction-item" id="person-sexton">
+              <h2><a class="profile-name-link" href="../people/sexton/">James Sexton</a></h2>
               <p class="favorite-meta">Divorce attorney and author</p>
               <p class="favorite-description">Relationships, marriage, communication, conflict resolution, and the legal and practical dimensions of family life.</p>
               <a class="collection-link" href="https://www.sextonshow.com/">Website <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Mark Walter</h2>
+            <article class="favorite-item nonfiction-item" id="person-walter">
+              <h2><a class="profile-name-link" href="../people/walter/">Mark Walter</a></h2>
               <p class="favorite-meta">Investor and controlling owner and chairman of the Los Angeles Dodgers</p>
               <p class="favorite-description">Sports ownership, investment management, long-term strategy, and building competitive sports organizations.</p>
               <a class="collection-link" href="https://www.mlb.com/dodgers/team/front-office/mark-walter">Dodgers profile <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="favorite-item nonfiction-item">
-              <h2>Volodymyr Zelenskyy</h2>
+            <article class="favorite-item nonfiction-item" id="person-zelenskyy">
+              <h2><a class="profile-name-link" href="../people/zelenskyy/">Volodymyr Zelenskyy</a></h2>
               <p class="favorite-meta">President of Ukraine</p>
               <p class="favorite-description">Wartime leadership, crisis communication, resilience, diplomacy, and the defense of national sovereignty.</p>
               <a class="collection-link" href="https://www.president.gov.ua/en/president/biografiya">Official biography <span aria-hidden="true">↗</span></a>

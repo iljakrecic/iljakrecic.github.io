@@ -1,0 +1,19 @@
+[
+  {
+    "id": "gates-reading-before-bed",
+    "person": "Bill Gates",
+    "person_slug": "gates",
+    "title": "Read for an hour before bed",
+    "description": "Bill Gates has described reading for about an hour almost every night as part of winding down before sleep. He also recommends setting aside an uninterrupted hour to read books, rather than trying to read in brief five- or ten-minute intervals.",
+    "sources": [
+      {
+        "title": "How Bill Gates reads books — Quartz (2017)",
+        "url": "https://www.youtube.com/watch?v=eTFy8RnUkoU"
+      },
+      {
+        "title": "The Seattle Times interview (1990), as quoted by Inc. (2020)",
+        "url": "https://www.inc.com/jessica-stillman/bill-gates-always-reads-for-an-hour-before-bed-science-suggests-you-should-do-same.html"
+      }
+    ]
+  }
+]

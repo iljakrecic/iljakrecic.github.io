@@ -449,3 +449,85 @@ footer small { font-size: 14px; color: var(--muted); }
 .accordion-return-label { min-width: 0; overflow-wrap: anywhere; }
 @media (max-width: 700px) { .accordion-return { right: calc(12px + env(safe-area-inset-right, 0px)); bottom: calc(12px + env(safe-area-inset-bottom, 0px)); max-width: calc(100vw - 32px); padding: 8px 13px; font-size: 16px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Knowledge and Work: compact primary navigation, expandable nested topic groups. */
+.nav-group { position: relative; }
+.section-nav-toggle { display: flex; align-items: center; gap: 7px; color: inherit; background: none; border: 0; border-bottom: 1px solid transparent; padding: 4px 0; font: inherit; font-size: 20px; white-space: nowrap; cursor: pointer; }
+.section-nav-toggle:hover, .section-nav-toggle[data-current="true"] { border-color: var(--ink); }
+.site-header.is-hero .section-nav-toggle:hover, .site-header.is-hero .section-nav-toggle[data-current="true"] { border-color: var(--paper); }
+.nav-chevron { width: 7px; height: 7px; margin: -4px 2px 0; border-right: 1.4px solid currentColor; border-bottom: 1.4px solid currentColor; transform: rotate(45deg); }
+.section-nav-toggle[aria-expanded="true"] .nav-chevron { margin-top: 3px; transform: rotate(225deg); }
+.nav-group > .topic-dropdown { min-width: 200px; max-height: min(70vh, 550px); overflow-y: auto; }
+.about-nav > .topic-dropdown { min-width: 226px; }
+.knowledge-nav > .topic-dropdown { min-width: 225px; }
+.topic-dropdown .topics-nav-row > a, .topic-dropdown .topic-flyout-row > a { flex: 1; min-width: 0; }
+.topic-dropdown .topic-dropdown-toggle { min-width: 32px; min-height: 36px; }
+.topic-dropdown .nested-nav-menu { position: static; min-width: 0; padding: 4px 0 4px 7px; border: 0; border-left: 1px solid var(--line); margin-left: 10px; box-shadow: none; background: transparent; }
+.site-header.is-hero .nested-nav-menu { box-shadow: none; background: transparent; }
+.topic-dropdown .topic-flyout-row .topic-dropdown-toggle span { transform: rotate(45deg); }
+.topic-dropdown .topic-flyout-row .topic-dropdown-toggle[aria-expanded="true"] span { transform: rotate(225deg); }
+.site-header .topic-dropdown a[aria-current] { background: #e7e1d8; }
+.site-header.is-hero .topic-dropdown a[aria-current] { background: #252830; }
+html:not(.js) .site-header nav { flex-wrap: wrap; align-items: flex-start; }
+html:not(.js) .nav-group > .topic-dropdown { position: static; max-height: none; box-shadow: none; }
+html:not(.js) .nav-chevron { display: none; }
+@media (max-width: 1400px) { .section-nav-toggle { font-size: 18px; } }
+@media (max-width: 1240px) {
+  .js .site-header nav.is-open { flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 4px; padding: 8px 4px 12px; }
+  .js .site-header nav.is-open > a { padding: 8px 0; }
+  .nav-group { width: 100%; }
+  .nav-group > .topic-dropdown { min-width: 0; max-height: none; overflow: visible; }
+  .nav-group > .topics-nav-row > a { flex: 1; }
+  .section-nav-toggle { width: 100%; justify-content: space-between; min-height: 41px; padding: 6px 12px 6px 0; }
+  .site-header.is-hero .nav-group > .topic-dropdown { box-shadow: none; }
+  .nav-chevron { margin-right: 3px; }
+}
+
+/* Simple alphabetical directory and individual people profiles. */
+.people-directory-list { list-style: none; padding: 0; margin: 24px 0 0; columns: 2; column-gap: 50px; }
+.people-directory-list li { break-inside: avoid; border-bottom: 1px solid var(--line); }
+.people-directory-list a { display: block; padding: 12px 3px; text-decoration: none; font-size: 23px; line-height: 1.35; }
+.people-directory-list a:hover, .profile-name-link:hover { text-decoration: underline; text-underline-offset: .15em; color: #476074; }
+.profile-name-link { text-decoration: none; }
+.individual-page .personal-heading h1 { margin-bottom: 0; }
+.individual-profile { display: grid; gap: clamp(24px, 4vw, 52px); align-items: start; padding-top: 36px; }
+.individual-profile.has-portrait { grid-template-columns: minmax(0, 250px) minmax(0, 1fr); }
+.individual-profile > .person-portrait { grid-row: auto; }
+.individual-profile-content { min-width: 0; max-width: 760px; }
+.profile-section { padding: 0 0 26px; }
+.profile-section + .profile-section { border-top: 1px solid var(--line); padding-top: 25px; }
+.profile-section h2 { font-size: 28px; font-weight: 400; line-height: 1.2; margin: 0 0 12px; }
+.profile-section p { margin-bottom: 10px; }
+.profile-section p.person-dates, .profile-section p.person-origin { margin-bottom: 4px; }
+.profile-section p.person-origin + p { margin-top: 12px; }
+.profile-section p:last-child { margin-bottom: 0; }
+@media (max-width: 700px) {
+  .people-directory-list { columns: 1; }
+  .people-directory-list a { font-size: 21px; }
+  .individual-profile.has-portrait { grid-template-columns: 1fr; }
+  .individual-profile > .person-portrait { max-width: 220px; }
+  .profile-section h2 { font-size: 25px; }
+}
+
+/* Principles categories are page links, sharing the single heading divider. */
+.principles-directory .principles-category-link { font-size: clamp(27px, 3vw, 38px); line-height: 1.2; padding: 25px 6px; border-bottom: 1px solid var(--line); }
+.principles-directory .principles-category-link + .principles-category-link { border-top: 0; }
+.principles-directory .principles-category-link:focus-visible { outline-offset: -2px; }
+.principles-detail-page .personal-heading h1 { margin-bottom: 20px; }
+@media (max-width: 700px) { .principles-directory .principles-category-link { padding: 20px 3px; } }
+
+/* Shared habit entries: the same hierarchy in the directory and individual profiles. */
+.habit-list { margin-top: 30px; max-width: 760px; }
+.habit-entry { padding: 0 0 25px; scroll-margin-top: 12px; }
+.habit-entry + .habit-entry { border-top: 1px solid var(--line); padding-top: 25px; }
+.habit-entry h2, .habit-entry h3 { font-weight: 400; line-height: 1.3; margin: 0 0 10px; }
+.habit-entry h2 { font-size: 30px; }
+.habit-entry h3 { font-size: 24px; }
+.habit-entry .habit-person { font-size: 18px; color: var(--muted); margin: 0 0 12px; }
+.habit-entry .habit-description { font-size: 19px; line-height: 1.55; margin: 0 0 14px; }
+.habit-entry .habit-sources { font-size: 16px; color: var(--muted); }
+.habit-entry .habit-source-label { margin: 0 0 4px; font-size: 16px; }
+.habit-sources ul { margin: 0; padding-left: 19px; }
+.habit-sources li { margin-bottom: 4px; }
+.profile-habits .habit-entry:last-child { padding-bottom: 0; }
+@media (max-width: 700px) { .habit-entry h2 { font-size: 26px; } .habit-entry h3 { font-size: 22px; } }

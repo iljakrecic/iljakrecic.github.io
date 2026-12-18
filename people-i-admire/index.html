@@ -8,8 +8,8 @@
   <title>People I Admire | Ilja Krecic</title>
   <link rel="canonical" href="https://iljakrecic.com/people-i-admire/">
   <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon.png">
-  <link rel="stylesheet" href="../style.css?v=29f38a8060">
-  <script src="../script.js" defer></script>
+  <link rel="stylesheet" href="../style.css?v=e2321f0880">
+  <script src="../script.js?v=8585b6ef11" defer></script>
 </head>
 <body class="personal-detail-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -22,50 +22,49 @@
       <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
       <nav id="navigation" aria-label="Main navigation">
         <a href="../index.html#home">Home</a>
-        <div class="about-nav">
+        <div class="about-nav nav-group" data-nav-group data-hover>
           <div class="topics-nav-row">
-            <a class="about-current" href="../index.html#about">About</a>
+            <a href="../index.html#about" class="about-current">About</a>
             <button class="topic-dropdown-toggle" type="button" aria-label="Show About pages" aria-expanded="false" aria-controls="about-nav-menu"><span aria-hidden="true"></span></button>
           </div>
-          <div class="topic-dropdown" id="about-nav-menu" hidden>
+          <div class="topic-dropdown" id="about-nav-menu">
             <a href="../nonfiction-learning/index.html">Nonfiction &amp; Learning</a>
-            <a href="index.html" aria-current="page">People I Admire</a>
+            <a href="../people-i-admire/index.html" aria-current="page">People I Admire</a>
             <a href="../beyond-work/index.html">Interests Beyond Work</a>
           </div>
         </div>
         <a href="../vision/index.html">Vision</a>
-        <div class="topics-nav">
-          <div class="topics-nav-row">
-            <a href="../topics/index.html">Topics</a>
-            <button class="topic-dropdown-toggle" type="button" aria-label="Show topic areas" aria-expanded="false" aria-controls="topics-nav-menu"><span aria-hidden="true"></span></button>
-          </div>
-          <div class="topic-dropdown" id="topics-nav-menu" hidden>
-            <a href="../topics/index.html#business">Business</a>
-            <a href="../topics/index.html#technology">Technology</a>
-            <a href="../topics/index.html#public-policy">Public Policy</a>
-            <div class="topic-flyout">
-              <div class="topic-flyout-row">
-                <a href="../topics/index.html#geopolitics">Geopolitics</a>
-                <button class="topic-dropdown-toggle" type="button" aria-label="Show Geopolitics topics" aria-expanded="false" aria-controls="geopolitics-nav-menu"><span aria-hidden="true"></span></button>
+        <div class="knowledge-nav nav-group" data-nav-group data-hover>
+          <button class="section-nav-toggle" type="button" aria-expanded="false" aria-controls="knowledge-nav-menu">Knowledge<span class="nav-chevron" aria-hidden="true"></span></button>
+          <div class="topic-dropdown" id="knowledge-nav-menu">
+            <div class="topics-nav nav-subgroup" data-nav-group>
+              <div class="topics-nav-row">
+                <a href="../topics/index.html">Topics</a>
+                <button class="topic-dropdown-toggle" type="button" aria-label="Show topic areas" aria-expanded="false" aria-controls="topics-nav-menu"><span aria-hidden="true"></span></button>
               </div>
-              <div class="topic-submenu" id="geopolitics-nav-menu" hidden>
-                <a href="../topics/geopolitics/china/index.html">China</a>
-                <a href="../topics/geopolitics/eu/index.html">EU</a>
-                <a href="../topics/geopolitics/iran/index.html">Iran</a>
-                <a href="../topics/geopolitics/russia/index.html">Russia</a>
-                <a href="../topics/geopolitics/ukraine/index.html">Ukraine</a>
-                <a href="../topics/geopolitics/us/index.html">US</a>
+              <div class="topic-submenu nested-nav-menu" id="topics-nav-menu">
+                <a href="../topics/index.html#business">Business</a>
+                <a href="../topics/index.html#technology">Technology</a>
+                <a href="../topics/index.html#public-policy">Public Policy</a>
+                <a href="../topics/index.html#geopolitics">Geopolitics</a>
+                <a href="../topics/index.html#space">Space</a>
+                <a href="../topics/index.html#healthspan">Healthspan</a>
+                <a href="../topics/index.html#climate-nature">Climate &amp; Nature</a>
+                <a href="../topics/index.html#sports">Sports</a>
               </div>
             </div>
-            <a href="../topics/index.html#space">Space</a>
-            <a href="../topics/index.html#healthspan">Healthspan</a>
-            <a href="../topics/index.html#climate-nature">Climate &amp; Nature</a>
-            <a href="../topics/index.html#sports">Sports</a>
+            <a href="../principles/">Principles</a>
+            <a href="../people/">People</a>
           </div>
         </div>
-        <a href="../index.html#projects">Projects</a>
-        <a href="../writing/index.html">Writing &amp; Videos</a>
-        <a href="../index.html#media">Media &amp; Speaking</a>
+        <div class="work-nav nav-group" data-nav-group data-hover>
+          <button class="section-nav-toggle" type="button" aria-expanded="false" aria-controls="work-nav-menu">Work<span class="nav-chevron" aria-hidden="true"></span></button>
+          <div class="topic-dropdown" id="work-nav-menu">
+            <a href="../index.html#projects">Projects</a>
+            <a href="../writing/index.html">Writing &amp; Videos</a>
+            <a href="../index.html#media">Media &amp; Speaking</a>
+          </div>
+        </div>
         <a href="../index.html#contact">Contact</a>
       </nav>
     </div>
@@ -86,7 +85,7 @@
           <figcaption><a href="https://commons.wikimedia.org/wiki/File:Gianni_Agnelli_portrait.jpg">FIAT Communications Office / unknown photographer</a><br><a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></figcaption>
         </figure>
         <div class="person-detail">
-          <h2 id="agnelli-name">Gianni Agnelli</h2>
+          <h2 id="agnelli-name"><a class="profile-name-link" href="../people/agnelli/">Gianni Agnelli</a></h2>
           <p class="person-dates">March 12, 1921 – January 24, 2003</p>
           <p class="person-origin">Born in Turin, Italy</p>
           <p class="person-role">Industrialist and longtime chairman of Fiat</p>
@@ -102,7 +101,7 @@
           <figcaption><a href="https://commons.wikimedia.org/wiki/File:Kobe_Bryant_2015.jpg">Keith Allison</a><br><a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> (converted to black and white)</figcaption>
         </figure>
         <div class="person-detail">
-          <h2 id="bryant-name">Kobe Bryant</h2>
+          <h2 id="bryant-name"><a class="profile-name-link" href="../people/bryant/">Kobe Bryant</a></h2>
           <p class="person-dates">August 23, 1978 – January 26, 2020</p>
           <p class="person-origin">Born in Philadelphia, Pennsylvania, United States</p>
           <p class="person-role">Professional basketball player and five-time NBA champion with the Los Angeles Lakers</p>
@@ -118,7 +117,7 @@
           <figcaption><a href="https://commons.wikimedia.org/wiki/File:Warren_Buffett_Wall_Street_Money_Never_Sleeps_Premiere%2C_New_York_City%2C_2010_%2855363166973%29-corp.jpg">Anthony Quintano</a><br><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (cropped; monochrome display)</figcaption>
         </figure>
         <div class="person-detail">
-          <h2 id="buffett-name">Warren Buffett</h2>
+          <h2 id="buffett-name"><a class="profile-name-link" href="../people/buffett/">Warren Buffett</a></h2>
           <p class="person-dates">August 30, 1930 – December 1, 2026</p>
           <p class="person-origin">Born in Omaha, Nebraska, United States</p>
           <p class="person-role">Investor, businessman, and philanthropist</p>
@@ -134,7 +133,7 @@
           <figcaption><a href="https://commons.wikimedia.org/wiki/File:Camillo_Benso%2C_conte_di_Cavour%2C_1860_-_Accademia_delle_Scienze_di_Torino_Ritratti_0133_B.jpg">Charles Marville / Academy of Sciences of Turin</a><br>Public domain</figcaption>
         </figure>
         <div class="person-detail">
-          <h2 id="cavour-name">Camillo Benso, Count of Cavour</h2>
+          <h2 id="cavour-name"><a class="profile-name-link" href="../people/cavour/">Camillo Benso, Count of Cavour</a></h2>
           <p class="person-dates">August 10, 1810 – June 6, 1861</p>
           <p class="person-origin">Born in Turin, present-day Italy</p>
           <p class="person-role">Statesman and first prime minister of unified Italy</p>
@@ -150,7 +149,7 @@
           <figcaption><a href="https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_%28cropped2%29.jpg">Yousuf Karsh / Library and Archives Canada (e010751643)</a><br><a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></figcaption>
         </figure>
         <div class="person-detail">
-          <h2 id="churchill-name">Winston Churchill</h2>
+          <h2 id="churchill-name"><a class="profile-name-link" href="../people/churchill/">Winston Churchill</a></h2>
           <p class="person-dates">November 30, 1874 – January 24, 1965</p>
           <p class="person-origin">Born in Woodstock, England, United Kingdom</p>
           <p class="person-role">Statesman and prime minister of the United Kingdom</p>
@@ -166,7 +165,7 @@
           <figcaption><a href="https://commons.wikimedia.org/wiki/File:Leonardo_Del_Vecchio_giovane.jpg">Unknown photographer (early 1970s)</a><br>Public domain (Italy)</figcaption>
         </figure>
         <div class="person-detail">
-          <h2 id="del-vecchio-name">Leonardo Del Vecchio</h2>
+          <h2 id="del-vecchio-name"><a class="profile-name-link" href="../people/del-vecchio/">Leonardo Del Vecchio</a></h2>
           <p class="person-dates">May 22, 1935 – June 27, 2022</p>
           <p class="person-origin">Born in Milan, Italy</p>
           <p class="person-role">Entrepreneur, founder of Luxottica, and a driving force behind EssilorLuxottica</p>
@@ -182,7 +181,7 @@
           <figcaption><a href="https://commons.wikimedia.org/wiki/File:Enzo_Ferrari_1920.jpg">Unknown photographer (1920)</a><br>Public domain (Italy and US, per Wikimedia Commons)</figcaption>
         </figure>
         <div class="person-detail">
-          <h2 id="ferrari-name">Enzo Ferrari</h2>
+          <h2 id="ferrari-name"><a class="profile-name-link" href="../people/ferrari-enzo/">Enzo Ferrari</a></h2>
           <p class="person-dates">February 18, 1898 – August 14, 1988</p>
           <p class="person-origin">Born in Modena, Italy</p>
           <p class="person-role">Entrepreneur, racing driver, and founder of Ferrari</p>
@@ -198,7 +197,7 @@
           <figcaption><a href="https://commons.wikimedia.org/wiki/File:Ferruccio_Lamborghini.jpg">Automobili Lamborghini S.p.A. / Press Database</a><br>Reuse permitted with attribution (per Wikimedia Commons)</figcaption>
         </figure>
         <div class="person-detail">
-          <h2 id="lamborghini-name">Ferruccio Lamborghini</h2>
+          <h2 id="lamborghini-name"><a class="profile-name-link" href="../people/lamborghini/">Ferruccio Lamborghini</a></h2>
           <p class="person-dates">April 28, 1916 – February 20, 1993</p>
           <p class="person-origin">Born in Renazzo, Ferrara, Italy</p>
           <p class="person-role">Industrialist and founder of Lamborghini Trattori and Automobili Lamborghini</p>
@@ -214,7 +213,7 @@
           <figcaption><a href="https://commons.wikimedia.org/wiki/File:Mr._Lee_Kuan_Yew_at_Mayoral_reception_1965_%28cropped%29.jpg">A. K. Bristow / Wellington City Archives</a><br><a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
         </figure>
         <div class="person-detail">
-          <h2 id="lee-name">Lee Kuan Yew</h2>
+          <h2 id="lee-name"><a class="profile-name-link" href="../people/lee/">Lee Kuan Yew</a></h2>
           <p class="person-dates">September 16, 1923 – March 23, 2015</p>
           <p class="person-origin">Born in Singapore</p>
           <p class="person-role">Founding prime minister of Singapore</p>
@@ -230,7 +229,7 @@
           <figcaption><a href="https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_November_1863.jpg">Alexander Gardner</a><br>Public domain</figcaption>
         </figure>
         <div class="person-detail">
-          <h2 id="lincoln-name">Abraham Lincoln</h2>
+          <h2 id="lincoln-name"><a class="profile-name-link" href="../people/lincoln/">Abraham Lincoln</a></h2>
           <p class="person-dates">February 12, 1809 – April 15, 1865</p>
           <p class="person-origin">Born near Hodgenville, Kentucky, United States</p>
           <p class="person-role">16th president of the United States</p>
@@ -246,7 +245,7 @@
           <figcaption><a href="https://commons.wikimedia.org/wiki/File:Sergio_Marchionne.jpg">Ricardo Stuckert/PR / Agência Brasil</a><br><a href="https://creativecommons.org/licenses/by/3.0/br/">CC BY 3.0 BR</a></figcaption>
         </figure>
         <div class="person-detail">
-          <h2 id="marchionne-name">Sergio Marchionne</h2>
+          <h2 id="marchionne-name"><a class="profile-name-link" href="../people/marchionne/">Sergio Marchionne</a></h2>
           <p class="person-dates">June 17, 1952 – July 25, 2018</p>
           <p class="person-origin">Born in Chieti, Abruzzo, Italy</p>
           <p class="person-role">Business executive and former CEO of Fiat Chrysler Automobiles</p>
@@ -262,7 +261,7 @@
           <figcaption><a href="https://it.wikiquote.org/wiki/File:Enrico_Mattei.png">Unknown photographer / Wikiquote</a><br>Public domain (Italy)</figcaption>
         </figure>
         <div class="person-detail">
-          <h2 id="mattei-name">Enrico Mattei</h2>
+          <h2 id="mattei-name"><a class="profile-name-link" href="../people/mattei/">Enrico Mattei</a></h2>
           <p class="person-dates">April 29, 1906 – October 27, 1962</p>
           <p class="person-origin">Born in Acqualagna, Marche, Italy</p>
           <p class="person-role">Industrialist, founder and first president of Eni</p>
@@ -278,7 +277,7 @@
           <figcaption><a href="https://commons.wikimedia.org/wiki/File:Charlie_Munger.jpg">Nick J Webb</a><br><a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></figcaption>
         </figure>
         <div class="person-detail">
-          <h2 id="munger-name">Charlie Munger</h2>
+          <h2 id="munger-name"><a class="profile-name-link" href="../people/munger/">Charlie Munger</a></h2>
           <p class="person-dates">January 1, 1924 – November 28, 2023</p>
           <p class="person-origin">Born in Omaha, Nebraska, United States</p>
           <p class="person-role">Investor, businessman, and vice chairman of Berkshire Hathaway</p>
@@ -294,7 +293,7 @@
           <figcaption><a href="https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Ronald_Reagan%2C_1981.jpg">Michael Evans / White House / National Archives</a><br>Public domain (U.S. government work)</figcaption>
         </figure>
         <div class="person-detail">
-          <h2 id="reagan-name">Ronald Reagan</h2>
+          <h2 id="reagan-name"><a class="profile-name-link" href="../people/reagan/">Ronald Reagan</a></h2>
           <p class="person-dates">February 6, 1911 – June 5, 2004</p>
           <p class="person-origin">Born in Tampico, Illinois, United States</p>
           <p class="person-role">40th president of the United States</p>
@@ -310,7 +309,7 @@
           <figcaption><a href="https://commons.wikimedia.org/wiki/File:President_Theodore_Roosevelt%2C_1904.jpg">Pach Brothers / Library of Congress</a><br>Public domain</figcaption>
         </figure>
         <div class="person-detail">
-          <h2 id="roosevelt-name">Theodore Roosevelt</h2>
+          <h2 id="roosevelt-name"><a class="profile-name-link" href="../people/roosevelt/">Theodore Roosevelt</a></h2>
           <p class="person-dates">October 27, 1858 – January 6, 1919</p>
           <p class="person-origin">Born in New York City, United States</p>
           <p class="person-role">26th president of the United States</p>
@@ -326,7 +325,7 @@
           <figcaption><a href="https://commons.wikimedia.org/wiki/File:Jim_simons_hedge_fund_manager_1_by_bill_cramer.jpg">Bill Cramer / Wonderful Machine</a><br><a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> (monochrome display)</figcaption>
         </figure>
         <div class="person-detail">
-          <h2 id="simons-name">Jim Simons</h2>
+          <h2 id="simons-name"><a class="profile-name-link" href="../people/simons/">Jim Simons</a></h2>
           <p class="person-dates">April 25, 1938 – May 10, 2024</p>
           <p class="person-origin">Born in Newton, Massachusetts, United States</p>
           <p class="person-role">Mathematician, founder of Renaissance Technologies, and philanthropist</p>

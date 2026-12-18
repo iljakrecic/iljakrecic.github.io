@@ -1,6 +1,6 @@
 ILJA KRECIC — WEBSITE V1
 
-This is a portable static website. No framework, subscriptions, build command or backend.
+This is a portable static website. No framework, subscriptions or backend. The supplied HTML is ready to preview and publish without a build command.
 
 1. Extract the ZIP archive.
 2. Copy the contents of the website-v1 folder into:
@@ -8,7 +8,7 @@ This is a portable static website. No framework, subscriptions, build command or
    Replace the empty HTML, CSS and JS files you created earlier.
    Keep the existing .gitattributes and README.md.
 3. Double-click index.html to preview the site in your browser.
-4. Writing & Videos is in writing/index.html. Vision is in vision/index.html. Topics is in topics/index.html. Beyond Work is in beyond-work/index.html and People I Admire is in people-i-admire/index.html. Nonfiction & Learning is in nonfiction-learning/index.html. Keep all six folders when copying.
+4. Writing & Videos is in writing/index.html. Vision is in vision/index.html. Topics is in topics/index.html. Beyond Work is in beyond-work/index.html and People I Admire is in people-i-admire/index.html. Nonfiction & Learning is in nonfiction-learning/index.html. Principles is in principles/index.html, with Life Principles and Habits & Routines in their own subfolders. People is in people/index.html; each person has an individual folder under people/. Keep all folders when copying.
    Edit the homepage text in index.html, the visual design in style.css,
    and mobile navigation behavior in script.js.
 5. The homepage uses NASA photograph ISS067-E-245176 with visible credit.
@@ -22,3 +22,5 @@ Individual geopolitics topic pages are under topics/geopolitics/<topic>/index.ht
 
 The Beyond Work page is organized into eight expandable categories, including credited architecture, art and city photographs; fiction, film and television, music and opera collections; sports; and other interests. The Nonfiction & Learning page is ready for future recommendations.
 People I Admire includes locally stored, credited portraits; image sources and licenses are listed on the page.
+
+Shared habits and routines: edit data/habits.json as the single source of truth. Run "python tools/render_habits.py" from the website folder after changing that file (or "py tools/render_habits.py" on Windows). This regenerates the Habits & Routines page and the relevant People profile sections. The supplied HTML has already been generated and works from the local folder or GitHub Pages; no Python or build step is needed to preview or publish this version.

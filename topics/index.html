@@ -7,8 +7,8 @@
   <meta name="theme-color" content="#f6f2ec">
   <title>Topics | Ilja Krecic</title>
   <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon.png">
-  <link rel="stylesheet" href="../style.css?v=29f38a8060">
-  <script src="../script.js" defer></script>
+  <link rel="stylesheet" href="../style.css?v=e2321f0880">
+  <script src="../script.js?v=8585b6ef11" defer></script>
   <script src="../accordion-return.js?v=f9c96bcd72" defer></script>
 </head>
 <body>
@@ -22,50 +22,49 @@
       <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
       <nav id="navigation" aria-label="Main navigation">
         <a href="../index.html#home">Home</a>
-        <div class="about-nav">
+        <div class="about-nav nav-group" data-nav-group data-hover>
           <div class="topics-nav-row">
             <a href="../index.html#about">About</a>
             <button class="topic-dropdown-toggle" type="button" aria-label="Show About pages" aria-expanded="false" aria-controls="about-nav-menu"><span aria-hidden="true"></span></button>
           </div>
-          <div class="topic-dropdown" id="about-nav-menu" hidden>
+          <div class="topic-dropdown" id="about-nav-menu">
             <a href="../nonfiction-learning/index.html">Nonfiction &amp; Learning</a>
             <a href="../people-i-admire/index.html">People I Admire</a>
             <a href="../beyond-work/index.html">Interests Beyond Work</a>
           </div>
         </div>
         <a href="../vision/index.html">Vision</a>
-        <div class="topics-nav">
-          <div class="topics-nav-row">
-            <a href="index.html" aria-current="page">Topics</a>
-            <button class="topic-dropdown-toggle" type="button" aria-label="Show topic areas" aria-expanded="false" aria-controls="topics-nav-menu"><span aria-hidden="true"></span></button>
-          </div>
-          <div class="topic-dropdown" id="topics-nav-menu" hidden>
-            <a href="index.html#business">Business</a>
-            <a href="index.html#technology">Technology</a>
-            <a href="index.html#public-policy">Public Policy</a>
-            <div class="topic-flyout">
-              <div class="topic-flyout-row">
-                <a href="index.html#geopolitics">Geopolitics</a>
-                <button class="topic-dropdown-toggle" type="button" aria-label="Show Geopolitics topics" aria-expanded="false" aria-controls="geopolitics-nav-menu"><span aria-hidden="true"></span></button>
+        <div class="knowledge-nav nav-group" data-nav-group data-hover>
+          <button class="section-nav-toggle" type="button" aria-expanded="false" aria-controls="knowledge-nav-menu" data-current="true">Knowledge<span class="nav-chevron" aria-hidden="true"></span></button>
+          <div class="topic-dropdown" id="knowledge-nav-menu">
+            <div class="topics-nav nav-subgroup" data-nav-group>
+              <div class="topics-nav-row">
+                <a href="../topics/index.html" aria-current="page">Topics</a>
+                <button class="topic-dropdown-toggle" type="button" aria-label="Show topic areas" aria-expanded="false" aria-controls="topics-nav-menu"><span aria-hidden="true"></span></button>
               </div>
-              <div class="topic-submenu" id="geopolitics-nav-menu" hidden>
-                <a href="geopolitics/china/index.html">China</a>
-                <a href="geopolitics/eu/index.html">EU</a>
-                <a href="geopolitics/iran/index.html">Iran</a>
-                <a href="geopolitics/russia/index.html">Russia</a>
-                <a href="geopolitics/ukraine/index.html">Ukraine</a>
-                <a href="geopolitics/us/index.html">US</a>
+              <div class="topic-submenu nested-nav-menu" id="topics-nav-menu">
+                <a href="../topics/index.html#business">Business</a>
+                <a href="../topics/index.html#technology">Technology</a>
+                <a href="../topics/index.html#public-policy">Public Policy</a>
+                <a href="../topics/index.html#geopolitics">Geopolitics</a>
+                <a href="../topics/index.html#space">Space</a>
+                <a href="../topics/index.html#healthspan">Healthspan</a>
+                <a href="../topics/index.html#climate-nature">Climate &amp; Nature</a>
+                <a href="../topics/index.html#sports">Sports</a>
               </div>
             </div>
-            <a href="index.html#space">Space</a>
-            <a href="index.html#healthspan">Healthspan</a>
-            <a href="index.html#climate-nature">Climate &amp; Nature</a>
-            <a href="index.html#sports">Sports</a>
+            <a href="../principles/">Principles</a>
+            <a href="../people/">People</a>
           </div>
         </div>
-        <a href="../index.html#projects">Projects</a>
-        <a href="../writing/index.html">Writing &amp; Videos</a>
-        <a href="../index.html#media">Media &amp; Speaking</a>
+        <div class="work-nav nav-group" data-nav-group data-hover>
+          <button class="section-nav-toggle" type="button" aria-expanded="false" aria-controls="work-nav-menu">Work<span class="nav-chevron" aria-hidden="true"></span></button>
+          <div class="topic-dropdown" id="work-nav-menu">
+            <a href="../index.html#projects">Projects</a>
+            <a href="../writing/index.html">Writing &amp; Videos</a>
+            <a href="../index.html#media">Media &amp; Speaking</a>
+          </div>
+        </div>
         <a href="../index.html#contact">Contact</a>
       </nav>
     </div>
