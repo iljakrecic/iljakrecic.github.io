@@ -308,7 +308,8 @@ footer small { font-size: 14px; color: var(--muted); }
 /* Original rectangular 1860 photograph, monochrome presentation matching the collection. */
 #cavour .person-portrait img { filter: grayscale(1); }
 /* Preserve the entire original photograph without introducing a new crop. */
-#agnelli .person-portrait img, #mattei .person-portrait img, #del-vecchio .person-portrait img, #marchionne .person-portrait img, #reagan .person-portrait img { aspect-ratio: auto; object-fit: contain; filter: grayscale(1); }
+#agnelli .person-portrait img, #buffett .person-portrait img, #del-vecchio .person-portrait img, #marchionne .person-portrait img, #reagan .person-portrait img { aspect-ratio: auto; object-fit: contain; filter: grayscale(1); }
+#mattei .person-portrait img { aspect-ratio: 3 / 4; object-fit: cover; object-position: center; filter: grayscale(1); }
 .person-portrait figcaption { margin-top: 7px; color: var(--muted); font: 11px/1.45 Arial, sans-serif; overflow-wrap: anywhere; }
 .person-portrait figcaption a { text-underline-offset: 2px; }
 .person-detail h2 { font-size: clamp(25px, 2.4vw, 32px); line-height: 1.08; font-weight: 400; letter-spacing: -.025em; margin: 0 0 11px; }
@@ -439,3 +440,12 @@ footer small { font-size: 14px; color: var(--muted); }
 @media (max-width: 700px) {
   .nonfiction-item h2 { font-size: 22px; }
 }
+
+/* Floating return control for a long, currently visible accordion. */
+.accordion-return { position: fixed; z-index: 8; right: calc(24px + env(safe-area-inset-right, 0px)); bottom: calc(24px + env(safe-area-inset-bottom, 0px)); display: flex; align-items: center; justify-content: center; gap: 12px; min-height: 48px; max-width: calc(100vw - 48px); padding: 10px 16px; border: 1px solid var(--ink); border-radius: 2px; background: var(--ink); color: var(--paper); box-shadow: 0 3px 14px #12233526; font: inherit; font-size: 17px; line-height: 1.3; cursor: pointer; text-align: left; }
+.accordion-return[hidden] { display: none; }
+.accordion-return:hover { background: #29455c; }
+.accordion-return-arrow { font-size: 25px; line-height: 1; flex-shrink: 0; }
+.accordion-return-label { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 700px) { .accordion-return { right: calc(12px + env(safe-area-inset-right, 0px)); bottom: calc(12px + env(safe-area-inset-bottom, 0px)); max-width: calc(100vw - 32px); padding: 8px 13px; font-size: 16px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
