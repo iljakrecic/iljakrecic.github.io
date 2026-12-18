@@ -308,7 +308,7 @@ footer small { font-size: 14px; color: var(--muted); }
 /* Original rectangular 1860 photograph, monochrome presentation matching the collection. */
 #cavour .person-portrait img { filter: grayscale(1); }
 /* Preserve the entire original photograph without introducing a new crop. */
-#agnelli .person-portrait img, #buffett .person-portrait img, #del-vecchio .person-portrait img, #marchionne .person-portrait img, #reagan .person-portrait img { aspect-ratio: auto; object-fit: contain; filter: grayscale(1); }
+#agnelli .person-portrait img, #buffett .person-portrait img, #del-vecchio .person-portrait img, #marchionne .person-portrait img, #reagan .person-portrait img, #ferrari .person-portrait img, #lamborghini .person-portrait img, #simons .person-portrait img { aspect-ratio: auto; object-fit: contain; filter: grayscale(1); }
 #mattei .person-portrait img { aspect-ratio: 3 / 4; object-fit: cover; object-position: center; filter: grayscale(1); }
 .person-portrait figcaption { margin-top: 7px; color: var(--muted); font: 11px/1.45 Arial, sans-serif; overflow-wrap: anywhere; }
 .person-portrait figcaption a { text-underline-offset: 2px; }
