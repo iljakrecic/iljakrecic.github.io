@@ -1,0 +1,62 @@
+[
+  {
+    "id": "customer-first",
+    "title": "Put the customer first.",
+    "description": "Build the organization around delivering an exceptional customer experience.",
+    "references": [
+      {
+        "source_id": "shut-up-and-listen",
+        "concept_id": "hospitality",
+        "label": "Shut Up and Listen!"
+      }
+    ]
+  },
+  {
+    "id": "know-your-numbers",
+    "title": "Know your numbers.",
+    "description": "Maintain a detailed understanding of financial and operational performance.",
+    "references": [
+      {
+        "source_id": "shut-up-and-listen",
+        "concept_id": "know-your-numbers",
+        "label": "Shut Up and Listen!"
+      }
+    ]
+  },
+  {
+    "id": "master-the-remaining-five",
+    "title": "Master the remaining 5%.",
+    "description": "Continuously identify blind spots and address weaknesses.",
+    "references": [
+      {
+        "source_id": "shut-up-and-listen",
+        "concept_id": "95-5-rule",
+        "label": "Shut Up and Listen!"
+      }
+    ]
+  },
+  {
+    "id": "recognize-opportunities",
+    "title": "Recognize and seize opportunities.",
+    "description": "Remain vigilant, adaptable and prepared to act decisively.",
+    "references": [
+      {
+        "source_id": "shut-up-and-listen",
+        "concept_id": "seize-opportunities",
+        "label": "Shut Up and Listen!"
+      }
+    ]
+  },
+  {
+    "id": "lead-by-example",
+    "title": "Lead by example, listen and teach.",
+    "description": "Develop people, welcome feedback and embody the standards you expect from others.",
+    "references": [
+      {
+        "source_id": "shut-up-and-listen",
+        "concept_id": "live-your-leadership",
+        "label": "Shut Up and Listen!"
+      }
+    ]
+  }
+]

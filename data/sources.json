@@ -28,6 +28,9 @@
     "people": [
       "buffett",
       "schroeder"
+    ],
+    "creators": [
+      "Alice Schroeder"
     ]
   },
   {
@@ -56,6 +59,10 @@
     "people": [
       "voss",
       "raz"
+    ],
+    "creators": [
+      "Chris Voss",
+      "Tahl Raz"
     ]
   },
   {
@@ -83,6 +90,9 @@
     ],
     "people": [
       "dalio"
+    ],
+    "creators": [
+      "Ray Dalio"
     ]
   },
   {
@@ -110,6 +120,44 @@
     ],
     "people": [
       "fertitta"
+    ],
+    "concepts": {
+      "heading": "The Five Principles",
+      "introduction": "The book is organized around five themes for building and leading a successful business.",
+      "layout": "stacked",
+      "items": [
+        {
+          "id": "hospitality",
+          "title": "Hospitality (“If They Want Scrambled Eggs …”)",
+          "description": "Anticipate customer needs and remove unnecessary obstacles to satisfying them."
+        },
+        {
+          "id": "know-your-numbers",
+          "title": "You’d Better Know Your Numbers",
+          "description": "Understand financial and operational performance, with particular attention to working capital."
+        },
+        {
+          "id": "95-5-rule",
+          "title": "The 95:5 Rule: What’s Your “Five”?",
+          "description": "Identify and improve the overlooked aspects of your business that prevent it from achieving excellence."
+        },
+        {
+          "id": "seize-opportunities",
+          "title": "See the Opportunity, Seize the Opportunity",
+          "description": "Remain alert to opportunities and be prepared to act when they arise."
+        },
+        {
+          "id": "live-your-leadership",
+          "title": "Live Your Leadership",
+          "description": "Listen, teach, lead by example and continuously adapt."
+        }
+      ],
+      "note": "Original section titles; explanations are concise paraphrases.",
+      "reference_url": "https://www.perlego.com/book/1190295/shut-up-and-listen-hard-business-truths-that-will-help-you-succeed-pdf",
+      "reference_label": "Book table of contents"
+    },
+    "creators": [
+      "Tilman Fertitta"
     ]
   },
   {
@@ -140,6 +188,9 @@
     ],
     "people": [
       "schwarzman"
+    ],
+    "creators": [
+      "Stephen A. Schwarzman"
     ]
   },
   {
@@ -172,6 +223,9 @@
     ],
     "people": [
       "dalio"
+    ],
+    "creators": [
+      "Ray Dalio"
     ]
   },
   {
@@ -209,7 +263,51 @@
     "people": [
       "ross"
     ],
-    "title_translation": "The Italian Dream: Reclaiming the Future"
+    "title_translation": "The Italian Dream: Reclaiming the Future",
+    "concepts": {
+      "heading": "The Eight Dualities",
+      "introduction": "Ross explores eight complementary tensions that Italy must reconcile to build a renewed national vision, rather than treating them as mutually exclusive choices.",
+      "items": [
+        {
+          "title": "Young and Old",
+          "description": "Combine youthful ambition with accumulated experience."
+        },
+        {
+          "title": "Innovation and Tradition",
+          "description": "Build upon Italy’s heritage without resisting technological and social progress."
+        },
+        {
+          "title": "Form and Substance",
+          "description": "Complement aesthetic excellence with meaningful results."
+        },
+        {
+          "title": "Learning and Superficial Stimulation",
+          "description": "Prioritize intellectual depth, curiosity and critical thinking."
+        },
+        {
+          "title": "Unity and Division",
+          "description": "Preserve local identities while strengthening collective ambition."
+        },
+        {
+          "title": "Short Term and Long Term",
+          "description": "Balance immediate needs with intergenerational thinking."
+        },
+        {
+          "title": "Trust and Distrust",
+          "description": "Rebuild institutional and interpersonal trust while maintaining accountability."
+        },
+        {
+          "title": "Optimism and Pessimism",
+          "description": "Recognize existing challenges without losing confidence in the future."
+        }
+      ],
+      "note": "Concise interpretive summaries, not direct quotations from the book.",
+      "reference_url": "https://www.perlego.com/it/book/5511456/the-italian-dream-riprendersi-il-futuro-pdf",
+      "reference_label": "Book table of contents"
+    },
+    "creators": [
+      "Alec Ross"
+    ]
   },
   {
     "id": "formula-1-drive-to-survive",
@@ -238,7 +336,10 @@
       "Competition"
     ],
     "people": [],
-    "platform": "Netflix"
+    "platform": "Netflix",
+    "creators": [
+      "Netflix"
+    ]
   },
   {
     "id": "the-american-experiment",
@@ -267,7 +368,10 @@
       "Constitutional Government"
     ],
     "people": [],
-    "platform": "Netflix"
+    "platform": "Netflix",
+    "creators": [
+      "Netflix"
+    ]
   },
   {
     "id": "principled-perspectives",
@@ -299,6 +403,9 @@
     ],
     "people": [
       "dalio"
+    ],
+    "creators": [
+      "Ray Dalio"
     ]
   },
   {
@@ -329,6 +436,9 @@
     ],
     "people": [
       "zorzetto"
+    ],
+    "creators": [
+      "Andrea Zorzetto"
     ]
   },
   {
@@ -365,6 +475,12 @@
       "palihapitiya",
       "sacks",
       "friedberg"
+    ],
+    "creators": [
+      "Chamath Palihapitiya",
+      "Jason Calacanis",
+      "David Sacks",
+      "David Friedberg"
     ]
   },
   {
@@ -399,6 +515,13 @@
       "ferguson",
       "mcmaster",
       "whalen"
+    ],
+    "creators": [
+      "Hoover Institution",
+      "John Cochrane",
+      "Niall Ferguson",
+      "H. R. McMaster",
+      "Bill Whalen"
     ]
   },
   {
@@ -426,6 +549,9 @@
     ],
     "people": [
       "huberman"
+    ],
+    "creators": [
+      "Andrew Huberman"
     ]
   },
   {
@@ -457,6 +583,9 @@
     ],
     "people": [
       "fridman"
+    ],
+    "creators": [
+      "Lex Fridman"
     ]
   },
   {
@@ -485,6 +614,9 @@
     ],
     "people": [
       "williamson"
+    ],
+    "creators": [
+      "Chris Williamson"
     ]
   },
   {
@@ -513,6 +645,9 @@
     ],
     "people": [
       "bartlett"
+    ],
+    "creators": [
+      "Steven Bartlett"
     ]
   },
   {
@@ -543,6 +678,9 @@
     ],
     "people": [
       "eisman"
+    ],
+    "creators": [
+      "Steve Eisman"
     ]
   },
   {
@@ -574,6 +712,9 @@
     ],
     "people": [
       "dalio"
+    ],
+    "creators": [
+      "Ray Dalio"
     ]
   },
   {
@@ -605,6 +746,9 @@
     ],
     "people": [
       "dalio"
+    ],
+    "creators": [
+      "Ray Dalio"
     ]
   },
   {
@@ -688,6 +832,9 @@
         "He considers capital, teams, software, and media ways of extending individual effort, with particular attention to tools that can reach large audiences without proportionate additional work.",
         "He emphasizes sound judgment, foundational learning, prioritization, and patience rather than shortcuts or an obsession with prestige."
       ]
-    }
+    },
+    "creators": [
+      "Naval Ravikant"
+    ]
   }
 ]

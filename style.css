@@ -627,3 +627,18 @@ html:not(.js) .nav-chevron { display: none; }
 .x-post-failure p { margin-bottom: 5px; }
 .x-retry-post, .x-retry-all { border: 0; background: none; color: var(--ink); font: 14px/1.4 Arial,sans-serif; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; padding: 4px 12px 4px 0; }
 .x-retry-all[hidden] { display: none; }
+
+/* Searchable Sources repository: shareable filters, alphabetical list. */
+.sources-directory .source-filter-grid { grid-template-columns: repeat(5, minmax(0,1fr)); }
+.sources-directory [hidden] { display: none !important; }
+.sources-directory .source-result-count { margin: 18px 0 0; }
+.sources-directory .source-directory-list { margin-top: 6px; }
+.sources-directory .source-directory-list > li:first-child { border-top: 1px solid var(--line); }
+.sources-directory .people-filter-actions { justify-content: flex-end; }
+.topic-source-link { margin: 24px 0 0; }
+@media (max-width: 840px) {
+  .sources-directory .source-filter-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 440px) {
+  .sources-directory .source-filter-grid { grid-template-columns: minmax(0,1fr); }
+}

@@ -1,8 +1,13 @@
-"""Generate static source pages, Learning cards, geographic and thematic references, and People cross-links from data/sources.json."""
+"""Generate filterable Sources, individual source pages, Learning cards, and source cross-links from data/sources.json."""
 from pathlib import Path
-import html, json, re
+import html, json, re, hashlib
+from urllib.parse import urlencode
 ROOT=Path(__file__).resolve().parents[1]
 records=json.loads((ROOT/'data/sources.json').read_text())
+management_principles=json.loads((ROOT/'data/management-principles.json').read_text())
+source_by_id={r['id']:r for r in records}
+assert len({p['id'] for p in management_principles})==len(management_principles)
+
 e=html.escape
 def write(p,s):
  p.parent.mkdir(parents=True,exist_ok=True); p.write_text(s)
@@ -14,6 +19,11 @@ def patch(s,marker,content):
 def person_name(slug):
  p=ROOT/'people'/slug/'index.html'
  return html.unescape(re.search(r'<h1>(.*?)</h1>',p.read_text()).group(1))
+def topic_slug(name):
+ return name.lower().replace(" & ","-").replace(" ","-")
+def topic_href(name,prefix):
+ slug=topic_slug(name)
+ return prefix+"topics/"+slug+"/index.html" if (ROOT/'topics'/slug/'index.html').exists() else prefix+"topics/index.html#"+slug
 def display_title(r):
  return r['title']+(' ('+r['title_translation']+')' if r.get('title_translation') else '')
 def linked_people(text,people,prefix):
@@ -60,17 +70,46 @@ def frame(title,description,depth,main,slug='',directory=False):
 sorted_records=sorted(records,key=lambda r:r['title'].casefold())
 def directory_meta(r):
  return r['display_meta'] if r['type'] in r['display_meta'] else r['display_meta']+' · '+r['type']
-rows='\n'.join(f'''      <li><a href="{e(r['id'])}/">{e(display_title(r))}<span class="source-directory-meta">{e(directory_meta(r))}</span></a></li>''' for r in sorted_records)
+# One alphabetically ordered repository, with independent combinable metadata filters.
+def filter_values(r):
+ return {'type':[r['type']],'topic':r.get('topics',[]),'field':r.get('fields',[]),'geography':r.get('geography',[]),'author':r.get('creators',[])}
+filter_specs=[('type','Type'),('topic','Topic'),('field','Field'),('geography','Geography'),('author','Author / creator')]
+filters=[]
+for key,label in filter_specs:
+ values=sorted({v for r in records for v in filter_values(r)[key]},key=str.casefold)
+ options=''.join(f'<option value="{e(value,quote=True)}">{e(value)}</option>' for value in values)
+ filters.append(f'<label for="sources-{key}">{label}<select id="sources-{key}"><option value="">All</option>{options}</select></label>')
+rows=[]
+for r in sorted_records:
+ attrs={'source-id':r['id'],**{key:'|'.join(values) for key,values in filter_values(r).items()}}
+ search_parts=[display_title(r),r.get('description',''),r.get('display_meta','')]
+ search_parts.extend(v for vals in filter_values(r).values() for v in vals)
+ search_parts.extend(r.get('tags',[]))
+ attrs['search']=' '.join(search_parts)
+ atr=' '.join(f'data-{key}="{e(value,quote=True)}"' for key,value in attrs.items())
+ rows.append(f'''      <li {atr}><a href="{e(r['id'])}/">{e(display_title(r))}<span class="source-directory-meta">{e(directory_meta(r))}</span></a></li>''')
 main=f'''  <main id="main" class="writing-page personal-page people-directory sources-directory">
     <div class="personal-heading">
       <h1 tabindex="-1">Sources</h1>
       <p class="vision-lead">A repository of books, podcasts, interviews, research, and other sources of knowledge.</p>
     </div>
-    <ul class="people-directory-list source-directory-list" aria-label="Sources in alphabetical order">
-{rows}
+    <div class="people-filter-panel" id="sources-controls" hidden>
+      <form class="people-filters" id="sources-filters" role="search" aria-label="Search and filter sources">
+        <label for="sources-search">Search sources<input type="search" id="sources-search" placeholder="Search title, author or keyword" autocomplete="off"></label>
+        <div class="people-filter-grid source-filter-grid">{''.join(filters)}</div>
+        <div class="people-filter-actions"><button type="reset" class="people-reset">Clear filters</button></div>
+      </form>
+    </div>
+    <p class="people-result-count source-result-count" id="sources-count" role="status" aria-live="polite">{len(records)} sources</p>
+    <ul class="people-directory-list source-directory-list" id="sources-list" aria-label="Sources in alphabetical order">
+{chr(10).join(rows)}
     </ul>
+    <p class="people-no-results" id="sources-empty" hidden>No sources match these filters. <button class="people-reset" type="button" id="sources-empty-clear">Clear filters</button></p>
   </main>'''
-write(ROOT/'sources/index.html',frame('Sources','An alphabetical repository of sources of knowledge.',1,main,directory=True))
+directory=frame('Sources','A searchable repository of sources filterable by type, topic, field, geography and author.',1,main,directory=True)
+script_version=hashlib.sha256((ROOT/'sources-directory.js').read_bytes()).hexdigest()[:10]
+directory=directory.replace('</head>',f'  <script src="../sources-directory.js?v={script_version}" defer></script>\n</head>',1)
+write(ROOT/'sources/index.html',directory)
 for r in records:
  title=e(display_title(r))
  author=linked_people(r['author'] or r.get('platform',''),r['people'],'../../')
@@ -81,12 +120,32 @@ for r in records:
   date=f'{d:%B} {d.day}, {d.year}'
  metadata=f'<p class="favorite-meta">{author} · {e(r["type"])}'+(f' · {e(date)}' if date else '')+'</p>'
  details=''.join(f'<p><strong>{label}:</strong> {e(r[key])}</p>' for key,label in [('publisher','Publisher'),('isbn','ISBN'),('language','Language')] if r.get(key))
- topiclinks=' · '.join(f'<a href="../../topics/index.html#{x.lower().replace(" & ","-").replace(" ","-")}">{e(x)}</a>' for x in r['topics'])
+ topiclinks=' · '.join(f'<a href="{topic_href(x,"../../")}">{e(x)}</a>' for x in r['topics'])
  peoplelinks=' · '.join(f'<a href="../../people/{person}/">{e(person_name(person))}</a>' for person in r['people'])
  links=f'<p><a href="../../learning/index.html#source-{r["id"]}">Learning</a></p>'
+ if any(ref['source_id']==r['id'] for p in management_principles for ref in p['references']):
+  links+='<p><a href="../../topics/business/management/index.html#management-principles">Management Principles</a></p>'
+
 
  related=[x for x in records if x['id']!=r['id'] and (x['id'].startswith('principles-changing-world-order') and r['id'].startswith('principles-changing-world-order'))]
  if related:links+=''.join(f'<p><a href="../{x["id"]}/">{e(x["title"])} ({e(x["type"])})</a></p>' for x in related)
+ concepts_html=''
+ if r.get('concepts'):
+  c=r['concepts']
+  concept_rows=[]
+  for item in c['items']:
+   attr=f' id="principle-{e(item["id"],quote=True)}"' if item.get('id') else ''
+   body=f'<strong>{e(item["title"])}</strong><p>{e(item["description"])}</p>' if c.get('layout')=='stacked' else f'<strong>{e(item["title"])}</strong> — {e(item["description"])}'
+   concept_rows.append(f'            <li{attr}>{body}</li>')
+  items='\n'.join(concept_rows)
+  concepts_html=f'''<section class="profile-section" id="key-concepts">
+          <h2>{e(c["heading"])}</h2>
+          <p>{e(c["introduction"])}</p>
+          <ol class="thread-summary">
+{items}
+          </ol>
+          <p class="biographical-source">{e(c["note"])} <a href="{e(c["reference_url"],quote=True)}">{e(c["reference_label"])} <span aria-hidden="true">↗</span></a></p>
+        </section>'''
  thread_html=''
  if r.get('x_thread'):
   thread=r['x_thread']
@@ -135,7 +194,7 @@ for r in records:
           {details}
           <p><a class="collection-link" href="{e(r['url'],quote=True)}">{e(r['link_label'])} <span aria-hidden="true">↗</span></a></p>
         </section>
-        {thread_html}
+        {concepts_html+chr(10)+"        " if concepts_html else ""}{thread_html}
         <section class="profile-section">
           <h2>Related Knowledge</h2>
           <p><strong>Topics:</strong> {topiclinks}</p>
@@ -149,21 +208,47 @@ for r in records:
     </div>
   </main>'''
  write(ROOT/'sources'/r['id']/'index.html',frame(display_title(r),r['description'],2,main,r['id']))
-# Every explicitly tagged geography receives the same canonical source cards.
+# Topic pages contain knowledge, not replicated lists. When sources exist, expose one link
+# to the central repository with the relevant filter already selected.
+def browse_link(prefix,dimension,value):
+ return f'      <p class="topic-source-link"><a class="collection-link" href="{prefix}sources/index.html?{urlencode({dimension:value})}">Browse related sources <span aria-hidden="true">→</span></a></p>'
 for name,slug in GEOGRAPHIES.items():
  p=ROOT/'topics/geographies'/slug/'index.html'
  if not p.exists():continue
+ s=p.read_text()
+ marker=f'GEO-SOURCES:{name}'
+ if f'<!-- {marker}:START -->' not in s:continue
  prefix='../'*(3+slug.count('/'))
- selected=[r for r in sorted_records if name in r.get('geography',[])]
- content=('      <section class="profile-section">\n        <h2>Books &amp; Resources</h2>\n        <div class="favorite-list nonfiction-list">\n'+'\n'.join(card(r,prefix) for r in selected)+'\n        </div>\n      </section>') if selected else ''
- write(p,patch(p.read_text(),f'GEO-SOURCES:{name}',content))
-# Themes link to the same records independently of their geographical classification.
-p=ROOT/'topics/index.html';s=p.read_text()
-for key in re.findall(r'<!-- TOPIC-SOURCES:([^:]+):START -->',s):
- selected=[r for r in sorted_records if any(t.lower().replace(" & ","-").replace(" ","-")==key for t in r['topics'])]
- content=('        <div class="topic-children">\n'+'\n'.join(f'          <a class="topic-subitem-link" href="../sources/{e(r["id"])}/">{e(display_title(r))}<span aria-hidden="true">→</span></a>' for r in selected)+'\n        </div>') if selected else ''
- s=patch(s,f'TOPIC-SOURCES:{key}',content)
-write(p,s)
+ content=browse_link(prefix,'geography',name) if any(name in r.get('geography',[]) for r in records) else ''
+ write(p,patch(s,marker,content))
+for p in (ROOT/'topics').glob('*/index.html'):
+ s=p.read_text()
+ for key in re.findall(r'<!-- TOPIC-SOURCES:([^:]+):START -->',s):
+  names=sorted({t for r in records for t in r['topics'] if topic_slug(t)==key})
+  content=browse_link('../../','topic',names[0]) if names else ''
+  s=patch(s,f'TOPIC-SOURCES:{key}',content)
+ write(p,s)
+# Render the user's own management principles with exact links to source concepts.
+p=ROOT/'topics/business/management/index.html'
+s=p.read_text()
+rows=[]
+for principle in management_principles:
+ refs=[]
+ for ref in principle['references']:
+  source=source_by_id[ref['source_id']]
+  concept=ref.get('concept_id')
+  if concept:assert any(item.get('id')==concept for item in source.get('concepts',{}).get('items',[])),ref
+  target=f'../../../sources/{e(source["id"],quote=True)}/'+(f'#principle-{e(concept,quote=True)}' if concept else '')
+  author=linked_people(source.get('author',''),source['people'],'../../../')
+  refs.append(f'{author} — <a href="{target}"><i>{e(ref.get("label") or display_title(source))}</i></a>')
+ credit='<p class="biographical-source">Source: '+' · '.join(refs)+'</p>' if refs else ''
+ rows.append(f'''          <li id="{e(principle["id"],quote=True)}">
+            <strong>{e(principle["title"])}</strong>
+            <p>{e(principle["description"])}</p>
+            {credit}
+          </li>''')
+content='        <ol class="thread-summary">\n'+'\n'.join(rows)+'\n        </ol>'
+write(p,patch(s,'MANAGEMENT-PRINCIPLES',content))
 # Add canonical source links to every existing related person without duplicating source metadata.
 for p in (ROOT/'people').glob('*/index.html'):
  slug=p.parent.name

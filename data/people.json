@@ -1958,7 +1958,9 @@
     "birth_year_approximate": false,
     "death_year": null,
     "country_of_origin": null,
-    "nationalities": [],
+    "nationalities": [
+      "Italian"
+    ],
     "status": "Unknown",
     "occupation": "Journalist, interviewer",
     "known_for": "Rai Radio Trst A",
