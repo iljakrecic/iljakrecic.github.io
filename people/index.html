@@ -8,9 +8,11 @@
   <title>People | Ilja Krecic</title>
   <link rel="canonical" href="https://iljakrecic.com/people/">
   <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon.png">
-  <link rel="stylesheet" href="../style.css?v=e2321f0880">
+  <link rel="stylesheet" href="../style.css?v=92a1b4291d">
   <script src="../script.js?v=8585b6ef11" defer></script>
   <script src="../directory-return.js?v=9ac65381f7" defer></script>
+  <script src="../people-directory.js?v=8a17ac47e2" defer></script>
+  <script src="../accordion-return.js?v=afd048509f" defer></script>
 </head>
 <body class="personal-detail-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -29,7 +31,7 @@
             <button class="topic-dropdown-toggle" type="button" aria-label="Show About pages" aria-expanded="false" aria-controls="about-nav-menu"><span aria-hidden="true"></span></button>
           </div>
           <div class="topic-dropdown" id="about-nav-menu">
-            <a href="../nonfiction-learning/index.html">Nonfiction &amp; Learning</a>
+            <a href="../learning/index.html">Learning</a>
             <a href="../people-i-admire/index.html">People I Admire</a>
             <a href="../beyond-work/index.html">Interests Beyond Work</a>
           </div>
@@ -52,10 +54,12 @@
                 <a href="../topics/index.html#healthspan">Healthspan</a>
                 <a href="../topics/index.html#climate-nature">Climate &amp; Nature</a>
                 <a href="../topics/index.html#sports">Sports</a>
+                <a href="../topics/index.html#geographies">Geographies</a>
               </div>
             </div>
             <a href="../principles/">Principles</a>
             <a href="../people/" aria-current="page">People</a>
+            <a href="../sources/">Sources</a>
           </div>
         </div>
         <div class="work-nav nav-group" data-nav-group data-hover>
@@ -70,68 +74,742 @@
       </nav>
     </div>
   </header>
-  <main id="main" class="writing-page personal-page people-directory">
+  <main id="main" class="writing-page personal-page people-directory people-catalog">
     <div class="personal-heading">
       <h1 tabindex="-1">People</h1>
       <p class="vision-lead">An evolving collection of individuals, their backgrounds, areas of expertise, ideas, and lessons.</p>
     </div>
-    <ul class="people-directory-list" aria-label="People in alphabetical order">
-      <li><a href="ackman/">Bill Ackman</a></li>
-      <li><a href="agnelli/">Gianni Agnelli</a></li>
-      <li><a href="andreessen/">Marc Andreessen</a></li>
-      <li><a href="arnault/">Bernard Arnault</a></li>
-      <li><a href="bezos/">Jeff Bezos</a></li>
-      <li><a href="brady/">Tom Brady</a></li>
-      <li><a href="brin/">Sergey Brin</a></li>
-      <li><a href="bryant/">Kobe Bryant</a></li>
-      <li><a href="buffett/">Warren Buffett</a></li>
-      <li><a href="calenda/">Carlo Calenda</a></li>
-      <li><a href="cavour/">Camillo Benso, Count of Cavour</a></li>
-      <li><a href="churchill/">Winston Churchill</a></li>
-      <li><a href="cuban/">Mark Cuban</a></li>
-      <li><a href="dalio/">Ray Dalio</a></li>
-      <li><a href="del-vecchio/">Leonardo Del Vecchio</a></li>
-      <li><a href="draghi/">Mario Draghi</a></li>
-      <li><a href="eisman/">Steve Eisman</a></li>
-      <li><a href="ek/">Daniel Ek</a></li>
-      <li><a href="ellison/">Larry Ellison</a></li>
-      <li><a href="ferrari-enzo/">Enzo Ferrari</a></li>
-      <li><a href="ferrari-luca/">Luca Ferrari</a></li>
-      <li><a href="fertitta/">Tilman Fertitta</a></li>
-      <li><a href="friedberg/">David Friedberg</a></li>
-      <li><a href="gates/">Bill Gates</a></li>
-      <li><a href="goggins/">David Goggins</a></li>
-      <li><a href="griffin/">Ken Griffin</a></li>
-      <li><a href="hoffman/">Reid Hoffman</a></li>
-      <li><a href="horowitz/">Ben Horowitz</a></li>
-      <li><a href="ishbia/">Mat Ishbia</a></li>
-      <li><a href="jordan/">Michael Jordan</a></li>
-      <li><a href="lamborghini/">Ferruccio Lamborghini</a></li>
-      <li><a href="lee/">Lee Kuan Yew</a></li>
-      <li><a href="letta/">Enrico Letta</a></li>
-      <li><a href="lincoln/">Abraham Lincoln</a></li>
-      <li><a href="lindner/">Christian Lindner</a></li>
-      <li><a href="luckey/">Palmer Luckey</a></li>
-      <li><a href="marchionne/">Sergio Marchionne</a></li>
-      <li><a href="matiasic/">Paul Matiasic</a></li>
-      <li><a href="mattei/">Enrico Mattei</a></li>
-      <li><a href="merz/">Friedrich Merz</a></li>
-      <li><a href="moratti/">Angelo Moratti</a></li>
-      <li><a href="munger/">Charlie Munger</a></li>
-      <li><a href="musk/">Elon Musk</a></li>
-      <li><a href="page/">Larry Page</a></li>
-      <li><a href="palihapitiya/">Chamath Palihapitiya</a></li>
-      <li><a href="profumo/">Francesco Profumo</a></li>
-      <li><a href="reagan/">Ronald Reagan</a></li>
-      <li><a href="roosevelt/">Theodore Roosevelt</a></li>
-      <li><a href="ross/">Alec Ross</a></li>
-      <li><a href="sacks/">David Sacks</a></li>
-      <li><a href="schwarzman/">Stephen A. Schwarzman</a></li>
-      <li><a href="sexton/">James Sexton</a></li>
-      <li><a href="simons/">Jim Simons</a></li>
-      <li><a href="walter/">Mark Walter</a></li>
-      <li><a href="zelenskyy/">Volodymyr Zelenskyy</a></li>
-    </ul>
+    <div class="people-filter-panel" id="people-controls" hidden>
+      <form class="people-filters" id="people-filters" role="search" aria-label="Search and filter people">
+        <label class="people-search" for="people-search">Search by name<input type="search" id="people-search" placeholder="Search people" autocomplete="off"></label>
+        <div class="people-filter-grid"><label for="people-topic">Topic<select id="people-topic"><option value="">All</option><option value="Arts &amp; Culture">Arts &amp; Culture</option><option value="Business">Business</option><option value="Climate &amp; Nature">Climate &amp; Nature</option><option value="Geopolitics">Geopolitics</option><option value="Healthspan">Healthspan</option><option value="Media &amp; Journalism">Media &amp; Journalism</option><option value="Personal Development">Personal Development</option><option value="Public Policy">Public Policy</option><option value="Space">Space</option><option value="Sports">Sports</option><option value="Technology">Technology</option></select></label><label for="people-field">Field of expertise<select id="people-field"><option value="">All</option><option value="Acquisitions">Acquisitions</option><option value="Acting">Acting</option><option value="Agriculture">Agriculture</option><option value="American football">American football</option><option value="Architecture">Architecture</option><option value="Art patronage">Art patronage</option><option value="Artificial intelligence">Artificial intelligence</option><option value="Athletic performance">Athletic performance</option><option value="Automotive">Automotive</option><option value="Ballet">Ballet</option><option value="Basketball">Basketball</option><option value="Biography">Biography</option><option value="Biotechnology">Biotechnology</option><option value="Broadcasting">Broadcasting</option><option value="Capital allocation">Capital allocation</option><option value="Classical music">Classical music</option><option value="Cloud computing">Cloud computing</option><option value="Comedy">Comedy</option><option value="Communication">Communication</option><option value="Composition">Composition</option><option value="Computer science">Computer science</option><option value="Conservation">Conservation</option><option value="Corporate governance">Corporate governance</option><option value="Corporate strategy">Corporate strategy</option><option value="Data analytics">Data analytics</option><option value="Decision-making">Decision-making</option><option value="Defense technology">Defense technology</option><option value="Digital platforms">Digital platforms</option><option value="Digital policy">Digital policy</option><option value="Diplomacy">Diplomacy</option><option value="Directing">Directing</option><option value="E-commerce">E-commerce</option><option value="Economic policy">Economic policy</option><option value="Economics">Economics</option><option value="Education">Education</option><option value="Energy">Energy</option><option value="Engineering">Engineering</option><option value="Enterprise software">Enterprise software</option><option value="Entrepreneurship">Entrepreneurship</option><option value="European integration">European integration</option><option value="Film">Film</option><option value="Finance">Finance</option><option value="Fine art">Fine art</option><option value="Fiscal policy">Fiscal policy</option><option value="Foreign policy">Foreign policy</option><option value="Global health">Global health</option><option value="Hardware">Hardware</option><option value="Health">Health</option><option value="Hip-hop">Hip-hop</option><option value="History">History</option><option value="Hospitality">Hospitality</option><option value="Industrial policy">Industrial policy</option><option value="Innovation policy">Innovation policy</option><option value="Interviewing">Interviewing</option><option value="Investing">Investing</option><option value="Journalism">Journalism</option><option value="Law">Law</option><option value="Literature">Literature</option><option value="Luxury goods">Luxury goods</option><option value="Management">Management</option><option value="Manufacturing">Manufacturing</option><option value="Market structure">Market structure</option><option value="Marketing">Marketing</option><option value="Mathematics">Mathematics</option><option value="Military history">Military history</option><option value="Monetary policy">Monetary policy</option><option value="Motorsport">Motorsport</option><option value="Music">Music</option><option value="Music production">Music production</option><option value="National security">National security</option><option value="Negotiation">Negotiation</option><option value="Neuroscience">Neuroscience</option><option value="Opera">Opera</option><option value="Painting">Painting</option><option value="Personal development">Personal development</option><option value="Philanthropy">Philanthropy</option><option value="Podcasting">Podcasting</option><option value="Political commentary">Political commentary</option><option value="Political leadership">Political leadership</option><option value="Private equity">Private equity</option><option value="Productivity">Productivity</option><option value="Public governance">Public governance</option><option value="Quantitative investing">Quantitative investing</option><option value="Relationships">Relationships</option><option value="Renaissance art">Renaissance art</option><option value="Risk management">Risk management</option><option value="Rock music">Rock music</option><option value="Screenwriting">Screenwriting</option><option value="Sculpture">Sculpture</option><option value="Software">Software</option><option value="Songwriting">Songwriting</option><option value="Space exploration">Space exploration</option><option value="Sports ownership">Sports ownership</option><option value="Startup ecosystems">Startup ecosystems</option><option value="Technology">Technology</option><option value="Telecommunications">Telecommunications</option><option value="Television">Television</option><option value="Urban design">Urban design</option><option value="Venture capital">Venture capital</option><option value="Vocal performance">Vocal performance</option><option value="Writing">Writing</option></select></label><label for="people-nationality">Nationality<select id="people-nationality"><option value="">All</option><option value="American">American</option><option value="Austrian">Austrian</option><option value="British">British</option><option value="Canadian">Canadian</option><option value="Czech">Czech</option><option value="French">French</option><option value="German">German</option><option value="Hungarian">Hungarian</option><option value="Irish">Irish</option><option value="Italian">Italian</option><option value="Jamaican">Jamaican</option><option value="New Zealander">New Zealander</option><option value="Russian">Russian</option><option value="Singaporean">Singaporean</option><option value="South African">South African</option><option value="Spanish">Spanish</option><option value="Swedish">Swedish</option><option value="Ukrainian">Ukrainian</option><option value="Not recorded">Not recorded</option></select></label><label for="people-status">Status<select id="people-status"><option value="">All</option><option value="Living">Living</option><option value="Deceased">Deceased</option><option value="Unknown">Unknown</option></select></label></div>
+        <div class="people-filter-actions">
+          <label class="people-mobile-sort" for="people-sort-mobile">Sort by<select id="people-sort-mobile"><option value="name:asc">Name: A–Z</option><option value="name:desc">Name: Z–A</option><option value="birth:asc">Born: earliest first</option><option value="birth:desc">Born: latest first</option><option value="death:asc">Died: earliest first</option><option value="death:desc">Died: latest first</option><option value="country:asc">Country of origin: A–Z</option><option value="country:desc">Country of origin: Z–A</option><option value="occupation:asc">Occupation: A–Z</option><option value="occupation:desc">Occupation: Z–A</option><option value="known:asc">Known for: A–Z</option><option value="known:desc">Known for: Z–A</option></select></label>
+          <button type="reset" class="people-reset">Clear filters</button>
+        </div>
+      </form>
+    </div>
+    <p class="people-result-count" id="people-count" role="status" aria-live="polite">142 people</p>
+    <div class="people-table-wrap">
+      <table class="people-table" id="people-table" aria-label="People directory" aria-describedby="people-table-note">
+        <colgroup><col class="people-col-name"><col class="people-col-year"><col class="people-col-year"><col class="people-col-origin"><col class="people-col-occupation"><col class="people-col-known"></colgroup>
+        <thead><tr><th scope="col" data-sort-column="name" aria-sort="ascending"><button data-sort="name" type="button" class="people-sort-heading">Name<span aria-hidden="true" class="people-sort-indicator"> ↑</span></button></th><th scope="col" data-sort-column="birth"><button data-sort="birth" type="button" class="people-sort-heading">Born<span aria-hidden="true" class="people-sort-indicator"></span></button></th><th scope="col" data-sort-column="death"><button data-sort="death" type="button" class="people-sort-heading">Died<span aria-hidden="true" class="people-sort-indicator"></span></button></th><th scope="col" data-sort-column="country"><button data-sort="country" type="button" class="people-sort-heading">Country of origin<span aria-hidden="true" class="people-sort-indicator"></span></button></th><th scope="col" data-sort-column="occupation"><button data-sort="occupation" type="button" class="people-sort-heading">Occupation<span aria-hidden="true" class="people-sort-indicator"></span></button></th><th scope="col" data-sort-column="known"><button data-sort="known" type="button" class="people-sort-heading">Known for<span aria-hidden="true" class="people-sort-indicator"></span></button></th></tr></thead>
+        <tbody>
+          <tr data-person-name="Bill Ackman" data-sort-name="Ackman, Bill" data-birth="1966" data-death="" data-country="United States" data-occupation="Investor" data-known="Pershing Square" data-topics="Business" data-fields="Investing|Capital allocation|Corporate governance|Finance" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="ackman/">Bill Ackman</a></th>
+            <td data-label="Born">1966</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Investor</td><td data-label="Known for">Pershing Square</td>
+          </tr>
+          <tr data-person-name="Gianni Agnelli" data-sort-name="Agnelli, Gianni" data-birth="1921" data-death="2003" data-country="Italy" data-occupation="Industrialist" data-known="Fiat" data-topics="Business" data-fields="Automotive|Corporate strategy|Management" data-nationalities="Italian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="agnelli/">Gianni Agnelli</a></th>
+            <td data-label="Born">1921</td><td data-label="Died">2003</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Industrialist</td><td data-label="Known for">Fiat</td>
+          </tr>
+          <tr data-person-name="Marc Andreessen" data-sort-name="Andreessen, Marc" data-birth="1971" data-death="" data-country="United States" data-occupation="Entrepreneur, investor" data-known="Netscape; Andreessen Horowitz" data-topics="Business|Technology" data-fields="Entrepreneurship|Software|Venture capital|Investing|Finance" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="andreessen/">Marc Andreessen</a></th>
+            <td data-label="Born">1971</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Entrepreneur, investor</td><td data-label="Known for">Netscape; Andreessen Horowitz</td>
+          </tr>
+          <tr data-person-name="Bernard Arnault" data-sort-name="Arnault, Bernard" data-birth="1949" data-death="" data-country="France" data-occupation="Business executive" data-known="LVMH" data-topics="Business" data-fields="Luxury goods|Corporate strategy|Acquisitions" data-nationalities="French" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="arnault/">Bernard Arnault</a></th>
+            <td data-label="Born">1949</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">France</td><td data-label="Occupation">Business executive</td><td data-label="Known for">LVMH</td>
+          </tr>
+          <tr data-person-name="Anna Ascani" data-sort-name="Ascani, Anna" data-birth="1987" data-death="" data-country="Italy" data-occupation="Politician" data-known="Italian Parliament" data-topics="Public Policy" data-fields="Public governance|Education|Digital policy" data-nationalities="Italian" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="ascani/">Anna Ascani</a></th>
+            <td data-label="Born">1987</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Politician</td><td data-label="Known for">Italian Parliament</td>
+          </tr>
+          <tr data-person-name="Charles Barry" data-sort-name="Barry, Charles" data-birth="1795" data-death="1860" data-country="United Kingdom" data-occupation="Architect" data-known="Palace of Westminster" data-topics="Arts &amp; Culture" data-fields="Architecture|Urban design" data-nationalities="British" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="barry/">Charles Barry</a></th>
+            <td data-label="Born">1795</td><td data-label="Died">1860</td>
+            <td data-label="Country of origin">United Kingdom</td><td data-label="Occupation">Architect</td><td data-label="Known for">Palace of Westminster</td>
+          </tr>
+          <tr data-person-name="Steven Bartlett" data-sort-name="Bartlett, Steven" data-birth="1992" data-death="" data-country="Botswana" data-occupation="Entrepreneur, podcaster" data-known="The Diary of a CEO; Social Chain" data-topics="Business|Media &amp; Journalism" data-fields="Entrepreneurship|Marketing|Podcasting" data-nationalities="British" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="bartlett/">Steven Bartlett</a></th>
+            <td data-label="Born">1992</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Botswana</td><td data-label="Occupation">Entrepreneur, podcaster</td><td data-label="Known for">The Diary of a CEO; Social Chain</td>
+          </tr>
+          <tr data-person-name="Marc Benioff" data-sort-name="Benioff, Marc" data-birth="1964" data-death="" data-country="United States" data-occupation="Technology entrepreneur" data-known="Salesforce" data-topics="Business|Technology" data-fields="Entrepreneurship|Enterprise software|Cloud computing|Management" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="benioff/">Marc Benioff</a></th>
+            <td data-label="Born">1964</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Technology entrepreneur</td><td data-label="Known for">Salesforce</td>
+          </tr>
+          <tr data-person-name="Jeff Bezos" data-sort-name="Bezos, Jeff" data-birth="1964" data-death="" data-country="United States" data-occupation="Entrepreneur" data-known="Amazon; Blue Origin" data-topics="Business|Technology|Space" data-fields="Entrepreneurship|E-commerce|Space exploration" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="bezos/">Jeff Bezos</a></th>
+            <td data-label="Born">1964</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Entrepreneur</td><td data-label="Known for">Amazon; Blue Origin</td>
+          </tr>
+          <tr data-person-name="Adele Bloch-Bauer" data-sort-name="Bloch-Bauer, Adele" data-birth="1881" data-death="1925" data-country="Austria" data-occupation="Arts patron" data-known="Klimt portraits" data-topics="Arts &amp; Culture" data-fields="Fine art|Art patronage" data-nationalities="Austrian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="bloch-bauer/">Adele Bloch-Bauer</a></th>
+            <td data-label="Born">1881</td><td data-label="Died">1925</td>
+            <td data-label="Country of origin">Austria</td><td data-label="Occupation">Arts patron</td><td data-label="Known for">Klimt portraits</td>
+          </tr>
+          <tr data-person-name="Sandro Botticelli" data-sort-name="Botticelli, Sandro" data-birth="1445" data-death="1510" data-country="Italy" data-occupation="Painter" data-known="The Birth of Venus" data-topics="Arts &amp; Culture" data-fields="Painting|Renaissance art" data-nationalities="Italian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="botticelli/">Sandro Botticelli</a></th>
+            <td data-label="Born">c. 1445</td><td data-label="Died">1510</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Painter</td><td data-label="Known for">The Birth of Venus</td>
+          </tr>
+          <tr data-person-name="Tom Brady" data-sort-name="Brady, Tom" data-birth="1977" data-death="" data-country="United States" data-occupation="Football player" data-known="Seven Super Bowl titles" data-topics="Sports" data-fields="American football|Athletic performance" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="brady/">Tom Brady</a></th>
+            <td data-label="Born">1977</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Football player</td><td data-label="Known for">Seven Super Bowl titles</td>
+          </tr>
+          <tr data-person-name="Sergey Brin" data-sort-name="Brin, Sergey" data-birth="1973" data-death="" data-country="Russia" data-occupation="Technology entrepreneur" data-known="Google" data-topics="Business|Technology" data-fields="Entrepreneurship|Computer science|Software" data-nationalities="American|Russian" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="brin/">Sergey Brin</a></th>
+            <td data-label="Born">1973</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Russia</td><td data-label="Occupation">Technology entrepreneur</td><td data-label="Known for">Google</td>
+          </tr>
+          <tr data-person-name="Giuseppe Bruni" data-sort-name="Bruni, Giuseppe" data-birth="1827" data-death="1877" data-country="Italy" data-occupation="Architect" data-known="Trieste City Hall" data-topics="Arts &amp; Culture" data-fields="Architecture|Urban design" data-nationalities="Italian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="bruni/">Giuseppe Bruni</a></th>
+            <td data-label="Born">1827</td><td data-label="Died">1877</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Architect</td><td data-label="Known for">Trieste City Hall</td>
+          </tr>
+          <tr data-person-name="Kobe Bryant" data-sort-name="Bryant, Kobe" data-birth="1978" data-death="2020" data-country="United States" data-occupation="Basketball player" data-known="Los Angeles Lakers" data-topics="Sports" data-fields="Basketball|Athletic performance" data-nationalities="American" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="bryant/">Kobe Bryant</a></th>
+            <td data-label="Born">1978</td><td data-label="Died">2020</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Basketball player</td><td data-label="Known for">Los Angeles Lakers</td>
+          </tr>
+          <tr data-person-name="Warren Buffett" data-sort-name="Buffett, Warren" data-birth="1930" data-death="2026" data-country="United States" data-occupation="Investor" data-known="Berkshire Hathaway" data-topics="Business" data-fields="Investing|Capital allocation|Corporate strategy|Finance" data-nationalities="American" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="buffett/">Warren Buffett</a></th>
+            <td data-label="Born">1930</td><td data-label="Died">2026</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Investor</td><td data-label="Known for">Berkshire Hathaway</td>
+          </tr>
+          <tr data-person-name="Jason Calacanis" data-sort-name="Calacanis, Jason" data-birth="1970" data-death="" data-country="United States" data-occupation="Investor, entrepreneur" data-known="All-In Podcast; early-stage investing" data-topics="Business|Technology|Media &amp; Journalism" data-fields="Entrepreneurship|Venture capital|Podcasting|Investing|Finance" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="calacanis/">Jason Calacanis</a></th>
+            <td data-label="Born">1970</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Investor, entrepreneur</td><td data-label="Known for">All-In Podcast; early-stage investing</td>
+          </tr>
+          <tr data-person-name="Carlo Calenda" data-sort-name="Calenda, Carlo" data-birth="1973" data-death="" data-country="Italy" data-occupation="Politician" data-known="Azione; industrial policy" data-topics="Public Policy" data-fields="Industrial policy|Economic policy|Public governance" data-nationalities="Italian" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="calenda/">Carlo Calenda</a></th>
+            <td data-label="Born">1973</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Politician</td><td data-label="Known for">Azione; industrial policy</td>
+          </tr>
+          <tr data-person-name="Martin Campbell" data-sort-name="Campbell, Martin" data-birth="1943" data-death="" data-country="New Zealand" data-occupation="Film director" data-known="Casino Royale" data-topics="Arts &amp; Culture" data-fields="Film|Directing" data-nationalities="New Zealander" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="campbell/">Martin Campbell</a></th>
+            <td data-label="Born">1943</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">New Zealand</td><td data-label="Occupation">Film director</td><td data-label="Known for">Casino Royale</td>
+          </tr>
+          <tr data-person-name="Caravaggio" data-sort-name="Caravaggio" data-birth="1571" data-death="1610" data-country="Italy" data-occupation="Painter" data-known="The Calling of Saint Matthew" data-topics="Arts &amp; Culture" data-fields="Painting|Fine art" data-nationalities="Italian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="caravaggio/">Caravaggio</a></th>
+            <td data-label="Born">1571</td><td data-label="Died">1610</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Painter</td><td data-label="Known for">The Calling of Saint Matthew</td>
+          </tr>
+          <tr data-person-name="Camillo Benso, Count of Cavour" data-sort-name="Cavour, Camillo Benso" data-birth="1810" data-death="1861" data-country="Italy" data-occupation="Statesman" data-known="Italian unification" data-topics="Public Policy|Geopolitics" data-fields="Diplomacy|Public governance|Political leadership" data-nationalities="Italian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="cavour/">Camillo Benso, Count of Cavour</a></th>
+            <td data-label="Born">1810</td><td data-label="Died">1861</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Statesman</td><td data-label="Known for">Italian unification</td>
+          </tr>
+          <tr data-person-name="Winston Churchill" data-sort-name="Churchill, Winston" data-birth="1874" data-death="1965" data-country="United Kingdom" data-occupation="Statesman" data-known="Wartime prime minister" data-topics="Public Policy|Geopolitics" data-fields="Political leadership|Foreign policy|Public governance" data-nationalities="British" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="churchill/">Winston Churchill</a></th>
+            <td data-label="Born">1874</td><td data-label="Died">1965</td>
+            <td data-label="Country of origin">United Kingdom</td><td data-label="Occupation">Statesman</td><td data-label="Known for">Wartime prime minister</td>
+          </tr>
+          <tr data-person-name="Hillary Clinton" data-sort-name="Clinton, Hillary" data-birth="1947" data-death="" data-country="United States" data-occupation="Politician, diplomat" data-known="U.S. Secretary of State" data-topics="Public Policy|Geopolitics" data-fields="Diplomacy|Foreign policy|Public governance" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="clinton/">Hillary Clinton</a></th>
+            <td data-label="Born">1947</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Politician, diplomat</td><td data-label="Known for">U.S. Secretary of State</td>
+          </tr>
+          <tr data-person-name="John Cochrane" data-sort-name="Cochrane, John" data-birth="1957" data-death="" data-country="United States" data-occupation="Economist" data-known="Financial economics; Hoover Institution" data-topics="Business|Public Policy" data-fields="Economics|Finance|Monetary policy" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="cochrane/">John Cochrane</a></th>
+            <td data-label="Born">1957</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Economist</td><td data-label="Known for">Financial economics; Hoover Institution</td>
+          </tr>
+          <tr data-person-name="Vittorio Colao" data-sort-name="Colao, Vittorio" data-birth="1961" data-death="" data-country="Italy" data-occupation="Business executive" data-known="Vodafone; digital innovation ministry" data-topics="Business|Technology|Public Policy" data-fields="Telecommunications|Management|Digital policy" data-nationalities="Italian" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="colao/">Vittorio Colao</a></th>
+            <td data-label="Born">1961</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Business executive</td><td data-label="Known for">Vodafone; digital innovation ministry</td>
+          </tr>
+          <tr data-person-name="Daniel Craig" data-sort-name="Craig, Daniel" data-birth="1968" data-death="" data-country="United Kingdom" data-occupation="Actor" data-known="James Bond" data-topics="Arts &amp; Culture" data-fields="Film|Acting" data-nationalities="British" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="craig/">Daniel Craig</a></th>
+            <td data-label="Born">1968</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United Kingdom</td><td data-label="Occupation">Actor</td><td data-label="Known for">James Bond</td>
+          </tr>
+          <tr data-person-name="Mark Cuban" data-sort-name="Cuban, Mark" data-birth="1958" data-death="" data-country="United States" data-occupation="Entrepreneur, investor" data-known="Broadcast.com; Cost Plus Drugs" data-topics="Business|Technology" data-fields="Entrepreneurship|Investing|Digital platforms|Finance" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="cuban/">Mark Cuban</a></th>
+            <td data-label="Born">1958</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Entrepreneur, investor</td><td data-label="Known for">Broadcast.com; Cost Plus Drugs</td>
+          </tr>
+          <tr data-person-name="Ray Dalio" data-sort-name="Dalio, Ray" data-birth="1949" data-death="" data-country="United States" data-occupation="Investor, author" data-known="Bridgewater Associates; Principles" data-topics="Business|Public Policy|Geopolitics" data-fields="Investing|Economics|Capital allocation|Finance" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="dalio/">Ray Dalio</a></th>
+            <td data-label="Born">1949</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Investor, author</td><td data-label="Known for">Bridgewater Associates; Principles</td>
+          </tr>
+          <tr data-person-name="Greg Daniels" data-sort-name="Daniels, Greg" data-birth="1963" data-death="" data-country="United States" data-occupation="Writer, producer" data-known="Parks and Recreation" data-topics="Arts &amp; Culture" data-fields="Television|Comedy|Screenwriting" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="daniels/">Greg Daniels</a></th>
+            <td data-label="Born">1963</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Writer, producer</td><td data-label="Known for">Parks and Recreation</td>
+          </tr>
+          <tr data-person-name="Leonardo Del Vecchio" data-sort-name="Del Vecchio, Leonardo" data-birth="1935" data-death="2022" data-country="Italy" data-occupation="Entrepreneur" data-known="Luxottica" data-topics="Business" data-fields="Entrepreneurship|Manufacturing|Corporate strategy" data-nationalities="Italian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="del-vecchio/">Leonardo Del Vecchio</a></th>
+            <td data-label="Born">1935</td><td data-label="Died">2022</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Entrepreneur</td><td data-label="Known for">Luxottica</td>
+          </tr>
+          <tr data-person-name="Michael Dell" data-sort-name="Dell, Michael" data-birth="1965" data-death="" data-country="United States" data-occupation="Technology entrepreneur" data-known="Dell Technologies" data-topics="Business|Technology" data-fields="Entrepreneurship|Hardware|Enterprise software|Management|Corporate strategy" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="dell/">Michael Dell</a></th>
+            <td data-label="Born">1965</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Technology entrepreneur</td><td data-label="Known for">Dell Technologies</td>
+          </tr>
+          <tr data-person-name="Jonathan Demme" data-sort-name="Demme, Jonathan" data-birth="1944" data-death="2017" data-country="United States" data-occupation="Film director" data-known="The Silence of the Lambs" data-topics="Arts &amp; Culture" data-fields="Film|Directing" data-nationalities="American" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="demme/">Jonathan Demme</a></th>
+            <td data-label="Born">1944</td><td data-label="Died">2017</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Film director</td><td data-label="Known for">The Silence of the Lambs</td>
+          </tr>
+          <tr data-person-name="DJ Khaled" data-sort-name="DJ Khaled" data-birth="1975" data-death="" data-country="United States" data-occupation="Record producer, DJ" data-known="Hip-hop production" data-topics="Arts &amp; Culture" data-fields="Music|Hip-hop|Music production" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="khaled/">DJ Khaled</a></th>
+            <td data-label="Born">1975</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Record producer, DJ</td><td data-label="Known for">Hip-hop production</td>
+          </tr>
+          <tr data-person-name="Robert Downey Jr." data-sort-name="Downey, Robert Jr." data-birth="1965" data-death="" data-country="United States" data-occupation="Actor" data-known="Sherlock Holmes; Iron Man" data-topics="Arts &amp; Culture" data-fields="Film|Acting" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="downey/">Robert Downey Jr.</a></th>
+            <td data-label="Born">1965</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Actor</td><td data-label="Known for">Sherlock Holmes; Iron Man</td>
+          </tr>
+          <tr data-person-name="Mario Draghi" data-sort-name="Draghi, Mario" data-birth="1947" data-death="" data-country="Italy" data-occupation="Economist, statesman" data-known="European Central Bank; Italian prime minister" data-topics="Public Policy|Business|Geopolitics" data-fields="Economics|Monetary policy|Public governance|Finance" data-nationalities="Italian" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="draghi/">Mario Draghi</a></th>
+            <td data-label="Born">1947</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Economist, statesman</td><td data-label="Known for">European Central Bank; Italian prime minister</td>
+          </tr>
+          <tr data-person-name="Drake" data-sort-name="Drake" data-birth="1986" data-death="" data-country="Canada" data-occupation="Rapper, singer" data-known="Hip-hop and R&amp;B" data-topics="Arts &amp; Culture" data-fields="Music|Hip-hop|Songwriting" data-nationalities="Canadian" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="drake/">Drake</a></th>
+            <td data-label="Born">1986</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Canada</td><td data-label="Occupation">Rapper, singer</td><td data-label="Known for">Hip-hop and R&amp;B</td>
+          </tr>
+          <tr data-person-name="Antonín Dvořák" data-sort-name="Dvořák, Antonín" data-birth="1841" data-death="1904" data-country="Czechia" data-occupation="Composer" data-known="New World Symphony" data-topics="Arts &amp; Culture" data-fields="Music|Classical music|Composition" data-nationalities="Czech" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="dvorak/">Antonín Dvořák</a></th>
+            <td data-label="Born">1841</td><td data-label="Died">1904</td>
+            <td data-label="Country of origin">Czechia</td><td data-label="Occupation">Composer</td><td data-label="Known for">New World Symphony</td>
+          </tr>
+          <tr data-person-name="Steve Eisman" data-sort-name="Eisman, Steve" data-birth="1962" data-death="" data-country="United States" data-occupation="Investor" data-known="Subprime mortgage short; The Real Eisman Playbook" data-topics="Business" data-fields="Investing|Finance|Risk management" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="eisman/">Steve Eisman</a></th>
+            <td data-label="Born">1962</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Investor</td><td data-label="Known for">Subprime mortgage short; The Real Eisman Playbook</td>
+          </tr>
+          <tr data-person-name="Daniel Ek" data-sort-name="Ek, Daniel" data-birth="1983" data-death="" data-country="Sweden" data-occupation="Technology entrepreneur" data-known="Spotify" data-topics="Business|Technology" data-fields="Entrepreneurship|Digital platforms|Software" data-nationalities="Swedish" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="ek/">Daniel Ek</a></th>
+            <td data-label="Born">1983</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Sweden</td><td data-label="Occupation">Technology entrepreneur</td><td data-label="Known for">Spotify</td>
+          </tr>
+          <tr data-person-name="Larry Ellison" data-sort-name="Ellison, Larry" data-birth="1944" data-death="" data-country="United States" data-occupation="Technology entrepreneur" data-known="Oracle" data-topics="Business|Technology" data-fields="Entrepreneurship|Enterprise software|Cloud computing" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="ellison/">Larry Ellison</a></th>
+            <td data-label="Born">1944</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Technology entrepreneur</td><td data-label="Known for">Oracle</td>
+          </tr>
+          <tr data-person-name="Eminem" data-sort-name="Eminem" data-birth="1972" data-death="" data-country="United States" data-occupation="Rapper" data-known="Hip-hop and lyricism" data-topics="Arts &amp; Culture" data-fields="Music|Hip-hop|Songwriting" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="eminem/">Eminem</a></th>
+            <td data-label="Born">1972</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Rapper</td><td data-label="Known for">Hip-hop and lyricism</td>
+          </tr>
+          <tr data-person-name="Niall Ferguson" data-sort-name="Ferguson, Niall" data-birth="1964" data-death="" data-country="United Kingdom" data-occupation="Historian" data-known="Economic and international history" data-topics="Geopolitics|Public Policy|Business" data-fields="History|Economics|Foreign policy" data-nationalities="British" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="ferguson/">Niall Ferguson</a></th>
+            <td data-label="Born">1964</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United Kingdom</td><td data-label="Occupation">Historian</td><td data-label="Known for">Economic and international history</td>
+          </tr>
+          <tr data-person-name="Enzo Ferrari" data-sort-name="Ferrari, Enzo" data-birth="1898" data-death="1988" data-country="Italy" data-occupation="Entrepreneur, racing driver" data-known="Ferrari" data-topics="Business|Sports|Technology" data-fields="Automotive|Motorsport|Entrepreneurship" data-nationalities="Italian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="ferrari-enzo/">Enzo Ferrari</a></th>
+            <td data-label="Born">1898</td><td data-label="Died">1988</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Entrepreneur, racing driver</td><td data-label="Known for">Ferrari</td>
+          </tr>
+          <tr data-person-name="Luca Ferrari" data-sort-name="Ferrari, Luca" data-birth="1985" data-death="" data-country="Italy" data-occupation="Technology entrepreneur" data-known="Bending Spoons" data-topics="Business|Technology" data-fields="Entrepreneurship|Software|Acquisitions" data-nationalities="Italian" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="ferrari-luca/">Luca Ferrari</a></th>
+            <td data-label="Born">1985</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Technology entrepreneur</td><td data-label="Known for">Bending Spoons</td>
+          </tr>
+          <tr data-person-name="Tilman Fertitta" data-sort-name="Fertitta, Tilman" data-birth="1957" data-death="" data-country="United States" data-occupation="Entrepreneur, investor" data-known="Landry&#x27;s; Houston Rockets" data-topics="Business|Sports" data-fields="Entrepreneurship|Hospitality|Sports ownership" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="fertitta/">Tilman Fertitta</a></th>
+            <td data-label="Born">1957</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Entrepreneur, investor</td><td data-label="Known for">Landry&#x27;s; Houston Rockets</td>
+          </tr>
+          <tr data-person-name="Fridayy" data-sort-name="Fridayy" data-birth="" data-death="" data-country="United States" data-occupation="Singer, producer" data-known="R&amp;B and music production" data-topics="Arts &amp; Culture" data-fields="Music|Songwriting|Music production" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="fridayy/">Fridayy</a></th>
+            <td data-label="Born">—</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Singer, producer</td><td data-label="Known for">R&amp;B and music production</td>
+          </tr>
+          <tr data-person-name="Lex Fridman" data-sort-name="Fridman, Lex" data-birth="1983" data-death="" data-country="Tajikistan" data-occupation="Researcher, podcaster" data-known="Lex Fridman Podcast; AI" data-topics="Technology|Media &amp; Journalism" data-fields="Artificial intelligence|Computer science|Podcasting" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="fridman/">Lex Fridman</a></th>
+            <td data-label="Born">1983</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Tajikistan</td><td data-label="Occupation">Researcher, podcaster</td><td data-label="Known for">Lex Fridman Podcast; AI</td>
+          </tr>
+          <tr data-person-name="David Friedberg" data-sort-name="Friedberg, David" data-birth="1980" data-death="" data-country="South Africa" data-occupation="Entrepreneur, investor" data-known="The Production Board; All-In Podcast" data-topics="Business|Technology|Climate &amp; Nature|Media &amp; Journalism" data-fields="Entrepreneurship|Agriculture|Biotechnology|Podcasting" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="friedberg/">David Friedberg</a></th>
+            <td data-label="Born">1980</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">South Africa</td><td data-label="Occupation">Entrepreneur, investor</td><td data-label="Known for">The Production Board; All-In Podcast</td>
+          </tr>
+          <tr data-person-name="Caspar David Friedrich" data-sort-name="Friedrich, Caspar David" data-birth="1774" data-death="1840" data-country="Germany" data-occupation="Painter" data-known="Wanderer Above the Sea of Fog" data-topics="Arts &amp; Culture" data-fields="Painting|Fine art" data-nationalities="German" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="friedrich/">Caspar David Friedrich</a></th>
+            <td data-label="Born">1774</td><td data-label="Died">1840</td>
+            <td data-label="Country of origin">Germany</td><td data-label="Occupation">Painter</td><td data-label="Known for">Wanderer Above the Sea of Fog</td>
+          </tr>
+          <tr data-person-name="Bill Gates" data-sort-name="Gates, Bill" data-birth="1955" data-death="" data-country="United States" data-occupation="Technology entrepreneur, philanthropist" data-known="Microsoft; Gates Foundation" data-topics="Business|Technology|Healthspan|Climate &amp; Nature" data-fields="Software|Entrepreneurship|Global health|Philanthropy" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="gates/">Bill Gates</a></th>
+            <td data-label="Born">1955</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Technology entrepreneur, philanthropist</td><td data-label="Known for">Microsoft; Gates Foundation</td>
+          </tr>
+          <tr data-person-name="David Goggins" data-sort-name="Goggins, David" data-birth="1975" data-death="" data-country="United States" data-occupation="Endurance athlete, author" data-known="Endurance challenges; Can&#x27;t Hurt Me" data-topics="Sports|Healthspan|Personal Development" data-fields="Athletic performance|Personal development" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="goggins/">David Goggins</a></th>
+            <td data-label="Born">1975</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Endurance athlete, author</td><td data-label="Known for">Endurance challenges; Can&#x27;t Hurt Me</td>
+          </tr>
+          <tr data-person-name="Ken Griffin" data-sort-name="Griffin, Ken" data-birth="1968" data-death="" data-country="United States" data-occupation="Investor" data-known="Citadel; Citadel Securities" data-topics="Business" data-fields="Investing|Finance|Market structure" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="griffin/">Ken Griffin</a></th>
+            <td data-label="Born">1968</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Investor</td><td data-label="Known for">Citadel; Citadel Securities</td>
+          </tr>
+          <tr data-person-name="Tom Hanks" data-sort-name="Hanks, Tom" data-birth="1956" data-death="" data-country="United States" data-occupation="Actor, producer" data-known="Band of Brothers; film roles" data-topics="Arts &amp; Culture" data-fields="Film|Acting|Television" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="hanks/">Tom Hanks</a></th>
+            <td data-label="Born">1956</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Actor, producer</td><td data-label="Known for">Band of Brothers; film roles</td>
+          </tr>
+          <tr data-person-name="Bruno Heller" data-sort-name="Heller, Bruno" data-birth="1960" data-death="" data-country="United Kingdom" data-occupation="Writer, producer" data-known="The Mentalist" data-topics="Arts &amp; Culture" data-fields="Television|Screenwriting" data-nationalities="British" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="heller/">Bruno Heller</a></th>
+            <td data-label="Born">1960</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United Kingdom</td><td data-label="Occupation">Writer, producer</td><td data-label="Known for">The Mentalist</td>
+          </tr>
+          <tr data-person-name="Ernest Hemingway" data-sort-name="Hemingway, Ernest" data-birth="1899" data-death="1961" data-country="United States" data-occupation="Novelist, journalist" data-known="The Sun Also Rises; A Farewell to Arms" data-topics="Arts &amp; Culture" data-fields="Literature|Journalism" data-nationalities="American" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="hemingway/">Ernest Hemingway</a></th>
+            <td data-label="Born">1899</td><td data-label="Died">1961</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Novelist, journalist</td><td data-label="Known for">The Sun Also Rises; A Farewell to Arms</td>
+          </tr>
+          <tr data-person-name="Tony Hinchcliffe" data-sort-name="Hinchcliffe, Tony" data-birth="1984" data-death="" data-country="United States" data-occupation="Comedian" data-known="Kill Tony" data-topics="Arts &amp; Culture|Media &amp; Journalism" data-fields="Comedy|Podcasting" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="hinchcliffe/">Tony Hinchcliffe</a></th>
+            <td data-label="Born">1984</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Comedian</td><td data-label="Known for">Kill Tony</td>
+          </tr>
+          <tr data-person-name="James Hoban" data-sort-name="Hoban, James" data-birth="1755" data-death="1831" data-country="Ireland" data-occupation="Architect" data-known="White House" data-topics="Arts &amp; Culture" data-fields="Architecture|Urban design" data-nationalities="Irish|American" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="hoban/">James Hoban</a></th>
+            <td data-label="Born">c. 1755</td><td data-label="Died">1831</td>
+            <td data-label="Country of origin">Ireland</td><td data-label="Occupation">Architect</td><td data-label="Known for">White House</td>
+          </tr>
+          <tr data-person-name="Reid Hoffman" data-sort-name="Hoffman, Reid" data-birth="1967" data-death="" data-country="United States" data-occupation="Entrepreneur, investor" data-known="LinkedIn" data-topics="Business|Technology" data-fields="Entrepreneurship|Venture capital|Digital platforms|Investing|Finance" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="hoffman/">Reid Hoffman</a></th>
+            <td data-label="Born">1967</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Entrepreneur, investor</td><td data-label="Known for">LinkedIn</td>
+          </tr>
+          <tr data-person-name="Ben Horowitz" data-sort-name="Horowitz, Ben" data-birth="1966" data-death="" data-country="United Kingdom" data-occupation="Entrepreneur, investor" data-known="Andreessen Horowitz" data-topics="Business|Technology" data-fields="Entrepreneurship|Venture capital|Management|Investing|Finance" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="horowitz/">Ben Horowitz</a></th>
+            <td data-label="Born">1966</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United Kingdom</td><td data-label="Occupation">Entrepreneur, investor</td><td data-label="Known for">Andreessen Horowitz</td>
+          </tr>
+          <tr data-person-name="Andrew Huberman" data-sort-name="Huberman, Andrew" data-birth="1975" data-death="" data-country="United States" data-occupation="Neuroscientist, podcaster" data-known="Huberman Lab" data-topics="Healthspan|Technology|Media &amp; Journalism" data-fields="Neuroscience|Health|Podcasting" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="huberman/">Andrew Huberman</a></th>
+            <td data-label="Born">1975</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Neuroscientist, podcaster</td><td data-label="Known for">Huberman Lab</td>
+          </tr>
+          <tr data-person-name="Armando Iannucci" data-sort-name="Iannucci, Armando" data-birth="1963" data-death="" data-country="United Kingdom" data-occupation="Writer, director" data-known="Veep" data-topics="Arts &amp; Culture|Public Policy" data-fields="Comedy|Television|Screenwriting" data-nationalities="British" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="iannucci/">Armando Iannucci</a></th>
+            <td data-label="Born">1963</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United Kingdom</td><td data-label="Occupation">Writer, director</td><td data-label="Known for">Veep</td>
+          </tr>
+          <tr data-person-name="Iggy Pop" data-sort-name="Iggy Pop" data-birth="1947" data-death="" data-country="United States" data-occupation="Singer, musician" data-known="The Stooges" data-topics="Arts &amp; Culture" data-fields="Music|Rock music|Songwriting" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="iggy-pop/">Iggy Pop</a></th>
+            <td data-label="Born">1947</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Singer, musician</td><td data-label="Known for">The Stooges</td>
+          </tr>
+          <tr data-person-name="Mat Ishbia" data-sort-name="Ishbia, Mat" data-birth="1980" data-death="" data-country="United States" data-occupation="Business executive, investor" data-known="United Wholesale Mortgage; Phoenix Suns" data-topics="Business|Sports" data-fields="Finance|Management|Sports ownership" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="ishbia/">Mat Ishbia</a></th>
+            <td data-label="Born">1980</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Business executive, investor</td><td data-label="Known for">United Wholesale Mortgage; Phoenix Suns</td>
+          </tr>
+          <tr data-person-name="Jay-Z" data-sort-name="Jay-Z" data-birth="1969" data-death="" data-country="United States" data-occupation="Rapper, entrepreneur" data-known="Hip-hop; Roc Nation" data-topics="Arts &amp; Culture|Business" data-fields="Music|Hip-hop|Entrepreneurship" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="jay-z/">Jay-Z</a></th>
+            <td data-label="Born">1969</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Rapper, entrepreneur</td><td data-label="Known for">Hip-hop; Roc Nation</td>
+          </tr>
+          <tr data-person-name="Michael Jordan" data-sort-name="Jordan, Michael" data-birth="1963" data-death="" data-country="United States" data-occupation="Basketball player, entrepreneur" data-known="Chicago Bulls; Jordan Brand" data-topics="Sports|Business" data-fields="Basketball|Athletic performance|Sports ownership" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="jordan/">Michael Jordan</a></th>
+            <td data-label="Born">1963</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Basketball player, entrepreneur</td><td data-label="Known for">Chicago Bulls; Jordan Brand</td>
+          </tr>
+          <tr data-person-name="Carl Junker" data-sort-name="Junker, Carl" data-birth="1827" data-death="1882" data-country="Austria" data-occupation="Architect, engineer" data-known="Miramare Castle" data-topics="Arts &amp; Culture|Technology" data-fields="Architecture|Engineering" data-nationalities="Austrian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="junker/">Carl Junker</a></th>
+            <td data-label="Born">1827</td><td data-label="Died">1882</td>
+            <td data-label="Country of origin">Austria</td><td data-label="Occupation">Architect, engineer</td><td data-label="Known for">Miramare Castle</td>
+          </tr>
+          <tr data-person-name="Alex Karp" data-sort-name="Karp, Alex" data-birth="1967" data-death="" data-country="United States" data-occupation="Technology entrepreneur" data-known="Palantir Technologies" data-topics="Business|Technology|Public Policy|Geopolitics" data-fields="Entrepreneurship|Enterprise software|Artificial intelligence|Data analytics|National security|Management" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="karp/">Alex Karp</a></th>
+            <td data-label="Born">1967</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Technology entrepreneur</td><td data-label="Known for">Palantir Technologies</td>
+          </tr>
+          <tr data-person-name="Olga Khokhlova" data-sort-name="Khokhlova, Olga" data-birth="1891" data-death="1955" data-country="Ukraine" data-occupation="Ballet dancer" data-known="Picasso portraits" data-topics="Arts &amp; Culture" data-fields="Ballet|Fine art" data-nationalities="Russian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="khokhlova/">Olga Khokhlova</a></th>
+            <td data-label="Born">1891</td><td data-label="Died">1955</td>
+            <td data-label="Country of origin">Ukraine</td><td data-label="Occupation">Ballet dancer</td><td data-label="Known for">Picasso portraits</td>
+          </tr>
+          <tr data-person-name="Gustav Klimt" data-sort-name="Klimt, Gustav" data-birth="1862" data-death="1918" data-country="Austria" data-occupation="Painter" data-known="The Kiss; Vienna Secession" data-topics="Arts &amp; Culture" data-fields="Painting|Fine art" data-nationalities="Austrian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="klimt/">Gustav Klimt</a></th>
+            <td data-label="Born">1862</td><td data-label="Died">1918</td>
+            <td data-label="Country of origin">Austria</td><td data-label="Occupation">Painter</td><td data-label="Known for">The Kiss; Vienna Secession</td>
+          </tr>
+          <tr data-person-name="Ferruccio Lamborghini" data-sort-name="Lamborghini, Ferruccio" data-birth="1916" data-death="1993" data-country="Italy" data-occupation="Industrialist" data-known="Automobili Lamborghini" data-topics="Business|Technology" data-fields="Automotive|Manufacturing|Entrepreneurship" data-nationalities="Italian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="lamborghini/">Ferruccio Lamborghini</a></th>
+            <td data-label="Born">1916</td><td data-label="Died">1993</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Industrialist</td><td data-label="Known for">Automobili Lamborghini</td>
+          </tr>
+          <tr data-person-name="Jude Law" data-sort-name="Law, Jude" data-birth="1972" data-death="" data-country="United Kingdom" data-occupation="Actor" data-known="Sherlock Holmes" data-topics="Arts &amp; Culture" data-fields="Film|Acting" data-nationalities="British" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="law/">Jude Law</a></th>
+            <td data-label="Born">1972</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United Kingdom</td><td data-label="Occupation">Actor</td><td data-label="Known for">Sherlock Holmes</td>
+          </tr>
+          <tr data-person-name="Lee Kuan Yew" data-sort-name="Lee, Kuan Yew" data-birth="1923" data-death="2015" data-country="Singapore" data-occupation="Statesman" data-known="Founding prime minister of Singapore" data-topics="Public Policy|Geopolitics" data-fields="Economic policy|Public governance|Political leadership" data-nationalities="Singaporean" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="lee/">Lee Kuan Yew</a></th>
+            <td data-label="Born">1923</td><td data-label="Died">2015</td>
+            <td data-label="Country of origin">Singapore</td><td data-label="Occupation">Statesman</td><td data-label="Known for">Founding prime minister of Singapore</td>
+          </tr>
+          <tr data-person-name="John Legend" data-sort-name="Legend, John" data-birth="1978" data-death="" data-country="United States" data-occupation="Singer, songwriter" data-known="Soul and R&amp;B" data-topics="Arts &amp; Culture" data-fields="Music|Songwriting" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="legend/">John Legend</a></th>
+            <td data-label="Born">1978</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Singer, songwriter</td><td data-label="Known for">Soul and R&amp;B</td>
+          </tr>
+          <tr data-person-name="Ruggero Leoncavallo" data-sort-name="Leoncavallo, Ruggero" data-birth="1857" data-death="1919" data-country="Italy" data-occupation="Composer" data-known="Pagliacci" data-topics="Arts &amp; Culture" data-fields="Music|Opera|Composition" data-nationalities="Italian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="leoncavallo/">Ruggero Leoncavallo</a></th>
+            <td data-label="Born">1857</td><td data-label="Died">1919</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Composer</td><td data-label="Known for">Pagliacci</td>
+          </tr>
+          <tr data-person-name="Enrico Letta" data-sort-name="Letta, Enrico" data-birth="1966" data-death="" data-country="Italy" data-occupation="Politician" data-known="EU Single Market report" data-topics="Public Policy|Geopolitics" data-fields="European integration|Economic policy|Public governance" data-nationalities="Italian" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="letta/">Enrico Letta</a></th>
+            <td data-label="Born">1966</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Politician</td><td data-label="Known for">EU Single Market report</td>
+          </tr>
+          <tr data-person-name="Luciano Ligabue" data-sort-name="Ligabue, Luciano" data-birth="1960" data-death="" data-country="Italy" data-occupation="Singer-songwriter" data-known="Italian rock" data-topics="Arts &amp; Culture" data-fields="Music|Rock music|Songwriting" data-nationalities="Italian" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="ligabue/">Luciano Ligabue</a></th>
+            <td data-label="Born">1960</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Singer-songwriter</td><td data-label="Known for">Italian rock</td>
+          </tr>
+          <tr data-person-name="Lil Wayne" data-sort-name="Lil Wayne" data-birth="1982" data-death="" data-country="United States" data-occupation="Rapper" data-known="Tha Carter albums" data-topics="Arts &amp; Culture" data-fields="Music|Hip-hop|Songwriting" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="wayne/">Lil Wayne</a></th>
+            <td data-label="Born">1982</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Rapper</td><td data-label="Known for">Tha Carter albums</td>
+          </tr>
+          <tr data-person-name="Abraham Lincoln" data-sort-name="Lincoln, Abraham" data-birth="1809" data-death="1865" data-country="United States" data-occupation="Statesman" data-known="Preserving the Union; emancipation" data-topics="Public Policy|Geopolitics" data-fields="Political leadership|Public governance|History" data-nationalities="American" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="lincoln/">Abraham Lincoln</a></th>
+            <td data-label="Born">1809</td><td data-label="Died">1865</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Statesman</td><td data-label="Known for">Preserving the Union; emancipation</td>
+          </tr>
+          <tr data-person-name="Christian Lindner" data-sort-name="Lindner, Christian" data-birth="1979" data-death="" data-country="Germany" data-occupation="Politician" data-known="Free Democratic Party; finance ministry" data-topics="Public Policy" data-fields="Economic policy|Public governance|Fiscal policy" data-nationalities="German" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="lindner/">Christian Lindner</a></th>
+            <td data-label="Born">1979</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Germany</td><td data-label="Occupation">Politician</td><td data-label="Known for">Free Democratic Party; finance ministry</td>
+          </tr>
+          <tr data-person-name="Joe Lonsdale" data-sort-name="Lonsdale, Joe" data-birth="1982" data-death="" data-country="United States" data-occupation="Entrepreneur, investor" data-known="Palantir; 8VC; Addepar" data-topics="Business|Technology|Public Policy" data-fields="Entrepreneurship|Venture capital|Investing|Finance|Enterprise software|Innovation policy" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="lonsdale/">Joe Lonsdale</a></th>
+            <td data-label="Born">1982–83</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Entrepreneur, investor</td><td data-label="Known for">Palantir; 8VC; Addepar</td>
+          </tr>
+          <tr data-person-name="Palmer Luckey" data-sort-name="Luckey, Palmer" data-birth="1992" data-death="" data-country="United States" data-occupation="Technology entrepreneur" data-known="Oculus; Anduril" data-topics="Business|Technology|Geopolitics" data-fields="Entrepreneurship|Hardware|Defense technology" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="luckey/">Palmer Luckey</a></th>
+            <td data-label="Born">1992</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Technology entrepreneur</td><td data-label="Known for">Oculus; Anduril</td>
+          </tr>
+          <tr data-person-name="Bill Maher" data-sort-name="Maher, Bill" data-birth="1956" data-death="" data-country="United States" data-occupation="Comedian, host" data-known="Real Time with Bill Maher" data-topics="Arts &amp; Culture|Public Policy|Media &amp; Journalism" data-fields="Comedy|Political commentary|Broadcasting" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="maher/">Bill Maher</a></th>
+            <td data-label="Born">1956</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Comedian, host</td><td data-label="Known for">Real Time with Bill Maher</td>
+          </tr>
+          <tr data-person-name="Demetra Malalan" data-sort-name="Malalan, Demetra" data-birth="" data-death="" data-country="" data-occupation="Journalist, interviewer" data-known="Rai Radio Trst A" data-topics="Media &amp; Journalism" data-fields="Journalism|Broadcasting|Interviewing" data-nationalities="Not recorded" data-status="Unknown">
+            <th scope="row"><a class="profile-name-link" href="malalan/">Demetra Malalan</a></th>
+            <td data-label="Born">—</td><td data-label="Died" aria-label="Death year not recorded">—</td>
+            <td data-label="Country of origin">—</td><td data-label="Occupation">Journalist, interviewer</td><td data-label="Known for">Rai Radio Trst A</td>
+          </tr>
+          <tr data-person-name="Sergio Marchionne" data-sort-name="Marchionne, Sergio" data-birth="1952" data-death="2018" data-country="Italy" data-occupation="Business executive" data-known="Fiat Chrysler Automobiles" data-topics="Business" data-fields="Automotive|Corporate strategy|Management" data-nationalities="Italian|Canadian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="marchionne/">Sergio Marchionne</a></th>
+            <td data-label="Born">1952</td><td data-label="Died">2018</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Business executive</td><td data-label="Known for">Fiat Chrysler Automobiles</td>
+          </tr>
+          <tr data-person-name="Damian Marley" data-sort-name="Marley, Damian" data-birth="1978" data-death="" data-country="Jamaica" data-occupation="Musician" data-known="Reggae and dancehall" data-topics="Arts &amp; Culture" data-fields="Music|Songwriting" data-nationalities="Jamaican" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="marley/">Damian Marley</a></th>
+            <td data-label="Born">1978</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Jamaica</td><td data-label="Occupation">Musician</td><td data-label="Known for">Reggae and dancehall</td>
+          </tr>
+          <tr data-person-name="Paul Matiasic" data-sort-name="Matiasic, Paul" data-birth="" data-death="" data-country="" data-occupation="Attorney, investor" data-known="Maxima Roma; Pallacanestro Trieste" data-topics="Business|Sports" data-fields="Sports ownership|Entrepreneurship|Law" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="matiasic/">Paul Matiasic</a></th>
+            <td data-label="Born">—</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">—</td><td data-label="Occupation">Attorney, investor</td><td data-label="Known for">Maxima Roma; Pallacanestro Trieste</td>
+          </tr>
+          <tr data-person-name="Enrico Mattei" data-sort-name="Mattei, Enrico" data-birth="1906" data-death="1962" data-country="Italy" data-occupation="Industrialist" data-known="Eni" data-topics="Business|Public Policy" data-fields="Energy|Industrial policy|Entrepreneurship" data-nationalities="Italian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="mattei/">Enrico Mattei</a></th>
+            <td data-label="Born">1906</td><td data-label="Died">1962</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Industrialist</td><td data-label="Known for">Eni</td>
+          </tr>
+          <tr data-person-name="Maximilian I of Mexico" data-sort-name="Maximilian I of Mexico" data-birth="1832" data-death="1867" data-country="Austria" data-occupation="Monarch" data-known="Emperor of Mexico; Miramare Castle" data-topics="Geopolitics|Arts &amp; Culture" data-fields="History|Public governance|Art patronage" data-nationalities="Austrian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="maximilian/">Maximilian I of Mexico</a></th>
+            <td data-label="Born">1832</td><td data-label="Died">1867</td>
+            <td data-label="Country of origin">Austria</td><td data-label="Occupation">Monarch</td><td data-label="Known for">Emperor of Mexico; Miramare Castle</td>
+          </tr>
+          <tr data-person-name="H. R. McMaster" data-sort-name="McMaster, H. R." data-birth="1962" data-death="" data-country="United States" data-occupation="Military officer, author" data-known="U.S. National Security Advisor" data-topics="Geopolitics|Public Policy" data-fields="National security|Military history|Foreign policy" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="mcmaster/">H. R. McMaster</a></th>
+            <td data-label="Born">1962</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Military officer, author</td><td data-label="Known for">U.S. National Security Advisor</td>
+          </tr>
+          <tr data-person-name="Friedrich Merz" data-sort-name="Merz, Friedrich" data-birth="1955" data-death="" data-country="Germany" data-occupation="Politician" data-known="CDU; German chancellorship" data-topics="Public Policy|Geopolitics" data-fields="Economic policy|Public governance|Political leadership" data-nationalities="German" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="merz/">Friedrich Merz</a></th>
+            <td data-label="Born">1955</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Germany</td><td data-label="Occupation">Politician</td><td data-label="Known for">CDU; German chancellorship</td>
+          </tr>
+          <tr data-person-name="Lorne Michaels" data-sort-name="Michaels, Lorne" data-birth="1944" data-death="" data-country="Canada" data-occupation="Television producer" data-known="Saturday Night Live" data-topics="Arts &amp; Culture" data-fields="Television|Comedy|Broadcasting" data-nationalities="Canadian|American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="michaels/">Lorne Michaels</a></th>
+            <td data-label="Born">1944</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Canada</td><td data-label="Occupation">Television producer</td><td data-label="Known for">Saturday Night Live</td>
+          </tr>
+          <tr data-person-name="Michelangelo" data-sort-name="Michelangelo" data-birth="1475" data-death="1564" data-country="Italy" data-occupation="Sculptor, painter, architect" data-known="David; Sistine Chapel" data-topics="Arts &amp; Culture" data-fields="Sculpture|Painting|Renaissance art|Architecture" data-nationalities="Italian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="michelangelo/">Michelangelo</a></th>
+            <td data-label="Born">1475</td><td data-label="Died">1564</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Sculptor, painter, architect</td><td data-label="Known for">David; Sistine Chapel</td>
+          </tr>
+          <tr data-person-name="Angelo Moratti" data-sort-name="Moratti, Angelo" data-birth="1963" data-death="" data-country="Italy" data-occupation="Investor, entrepreneur" data-known="Angel Capital Management" data-topics="Business" data-fields="Venture capital|Investing|Entrepreneurship|Finance" data-nationalities="Italian" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="moratti/">Angelo Moratti</a></th>
+            <td data-label="Born">1963</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Investor, entrepreneur</td><td data-label="Known for">Angel Capital Management</td>
+          </tr>
+          <tr data-person-name="Wolfgang Amadeus Mozart" data-sort-name="Mozart, Wolfgang Amadeus" data-birth="1756" data-death="1791" data-country="Austria" data-occupation="Composer" data-known="Classical music and opera" data-topics="Arts &amp; Culture" data-fields="Music|Classical music|Opera|Composition" data-nationalities="Austrian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="mozart/">Wolfgang Amadeus Mozart</a></th>
+            <td data-label="Born">1756</td><td data-label="Died">1791</td>
+            <td data-label="Country of origin">Austria</td><td data-label="Occupation">Composer</td><td data-label="Known for">Classical music and opera</td>
+          </tr>
+          <tr data-person-name="Charlie Munger" data-sort-name="Munger, Charlie" data-birth="1924" data-death="2023" data-country="United States" data-occupation="Investor" data-known="Berkshire Hathaway" data-topics="Business" data-fields="Investing|Capital allocation|Decision-making|Finance" data-nationalities="American" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="munger/">Charlie Munger</a></th>
+            <td data-label="Born">1924</td><td data-label="Died">2023</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Investor</td><td data-label="Known for">Berkshire Hathaway</td>
+          </tr>
+          <tr data-person-name="Elon Musk" data-sort-name="Musk, Elon" data-birth="1971" data-death="" data-country="South Africa" data-occupation="Technology entrepreneur" data-known="Tesla; SpaceX" data-topics="Business|Technology|Space" data-fields="Entrepreneurship|Space exploration|Engineering|Automotive" data-nationalities="South African|American|Canadian" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="musk/">Elon Musk</a></th>
+            <td data-label="Born">1971</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">South Africa</td><td data-label="Occupation">Technology entrepreneur</td><td data-label="Known for">Tesla; SpaceX</td>
+          </tr>
+          <tr data-person-name="Cal Newport" data-sort-name="Newport, Cal" data-birth="1982" data-death="" data-country="United States" data-occupation="Computer scientist, author" data-known="Deep Work" data-topics="Technology|Personal Development" data-fields="Computer science|Productivity|Personal development" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="newport/">Cal Newport</a></th>
+            <td data-label="Born">1982</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Computer scientist, author</td><td data-label="Known for">Deep Work</td>
+          </tr>
+          <tr data-person-name="Barack Obama" data-sort-name="Obama, Barack" data-birth="1961" data-death="" data-country="United States" data-occupation="Statesman" data-known="44th U.S. president" data-topics="Public Policy|Geopolitics" data-fields="Political leadership|Public governance|Diplomacy" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="obama/">Barack Obama</a></th>
+            <td data-label="Born">1961</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Statesman</td><td data-label="Known for">44th U.S. president</td>
+          </tr>
+          <tr data-person-name="John Oliver" data-sort-name="Oliver, John" data-birth="1977" data-death="" data-country="United Kingdom" data-occupation="Comedian, host" data-known="Last Week Tonight" data-topics="Arts &amp; Culture|Public Policy|Media &amp; Journalism" data-fields="Comedy|Political commentary|Television" data-nationalities="British|American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="oliver/">John Oliver</a></th>
+            <td data-label="Born">1977</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United Kingdom</td><td data-label="Occupation">Comedian, host</td><td data-label="Known for">Last Week Tonight</td>
+          </tr>
+          <tr data-person-name="Larry Page" data-sort-name="Page, Larry" data-birth="1973" data-death="" data-country="United States" data-occupation="Technology entrepreneur" data-known="Google" data-topics="Business|Technology" data-fields="Entrepreneurship|Computer science|Software" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="page/">Larry Page</a></th>
+            <td data-label="Born">1973</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Technology entrepreneur</td><td data-label="Known for">Google</td>
+          </tr>
+          <tr data-person-name="Chamath Palihapitiya" data-sort-name="Palihapitiya, Chamath" data-birth="1976" data-death="" data-country="Sri Lanka" data-occupation="Investor, entrepreneur" data-known="Social Capital; All-In Podcast" data-topics="Business|Technology|Media &amp; Journalism" data-fields="Venture capital|Investing|Entrepreneurship|Podcasting|Finance" data-nationalities="Canadian|American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="palihapitiya/">Chamath Palihapitiya</a></th>
+            <td data-label="Born">1976</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Sri Lanka</td><td data-label="Occupation">Investor, entrepreneur</td><td data-label="Known for">Social Capital; All-In Podcast</td>
+          </tr>
+          <tr data-person-name="Stefano Patuanelli" data-sort-name="Patuanelli, Stefano" data-birth="1974" data-death="" data-country="Italy" data-occupation="Politician" data-known="Italian Senate; economic development ministry" data-topics="Public Policy" data-fields="Industrial policy|Agriculture|Public governance" data-nationalities="Italian" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="patuanelli/">Stefano Patuanelli</a></th>
+            <td data-label="Born">1974</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Politician</td><td data-label="Known for">Italian Senate; economic development ministry</td>
+          </tr>
+          <tr data-person-name="Luciano Pavarotti" data-sort-name="Pavarotti, Luciano" data-birth="1935" data-death="2007" data-country="Italy" data-occupation="Operatic tenor" data-known="Opera and vocal performance" data-topics="Arts &amp; Culture" data-fields="Music|Opera|Vocal performance" data-nationalities="Italian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="pavarotti/">Luciano Pavarotti</a></th>
+            <td data-label="Born">1935</td><td data-label="Died">2007</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Operatic tenor</td><td data-label="Known for">Opera and vocal performance</td>
+          </tr>
+          <tr data-person-name="Pablo Picasso" data-sort-name="Picasso, Pablo" data-birth="1881" data-death="1973" data-country="Spain" data-occupation="Painter, sculptor" data-known="Cubism; Guernica" data-topics="Arts &amp; Culture" data-fields="Painting|Sculpture|Fine art" data-nationalities="Spanish" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="picasso/">Pablo Picasso</a></th>
+            <td data-label="Born">1881</td><td data-label="Died">1973</td>
+            <td data-label="Country of origin">Spain</td><td data-label="Occupation">Painter, sculptor</td><td data-label="Known for">Cubism; Guernica</td>
+          </tr>
+          <tr data-person-name="Elvis Presley" data-sort-name="Presley, Elvis" data-birth="1935" data-death="1977" data-country="United States" data-occupation="Singer, actor" data-known="Rock and roll" data-topics="Arts &amp; Culture" data-fields="Music|Rock music|Acting" data-nationalities="American" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="elvis/">Elvis Presley</a></th>
+            <td data-label="Born">1935</td><td data-label="Died">1977</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Singer, actor</td><td data-label="Known for">Rock and roll</td>
+          </tr>
+          <tr data-person-name="Francesco Profumo" data-sort-name="Profumo, Francesco" data-birth="1953" data-death="" data-country="Italy" data-occupation="Engineer, academic" data-known="Italian research and education ministry" data-topics="Public Policy|Technology" data-fields="Education|Innovation policy|Engineering" data-nationalities="Italian" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="profumo/">Francesco Profumo</a></th>
+            <td data-label="Born">1953</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Engineer, academic</td><td data-label="Known for">Italian research and education ministry</td>
+          </tr>
+          <tr data-person-name="Giacomo Puccini" data-sort-name="Puccini, Giacomo" data-birth="1858" data-death="1924" data-country="Italy" data-occupation="Composer" data-known="Tosca; Turandot" data-topics="Arts &amp; Culture" data-fields="Music|Opera|Composition" data-nationalities="Italian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="puccini/">Giacomo Puccini</a></th>
+            <td data-label="Born">1858</td><td data-label="Died">1924</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Composer</td><td data-label="Known for">Tosca; Turandot</td>
+          </tr>
+          <tr data-person-name="Augustus Welby Northmore Pugin" data-sort-name="Pugin, Augustus Welby Northmore" data-birth="1812" data-death="1852" data-country="United Kingdom" data-occupation="Architect, designer" data-known="Palace of Westminster" data-topics="Arts &amp; Culture" data-fields="Architecture|Urban design" data-nationalities="British" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="pugin/">Augustus Welby Northmore Pugin</a></th>
+            <td data-label="Born">1812</td><td data-label="Died">1852</td>
+            <td data-label="Country of origin">United Kingdom</td><td data-label="Occupation">Architect, designer</td><td data-label="Known for">Palace of Westminster</td>
+          </tr>
+          <tr data-person-name="Raphael" data-sort-name="Raphael" data-birth="1483" data-death="1520" data-country="Italy" data-occupation="Painter, architect" data-known="The School of Athens" data-topics="Arts &amp; Culture" data-fields="Painting|Architecture|Renaissance art" data-nationalities="Italian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="raphael/">Raphael</a></th>
+            <td data-label="Born">1483</td><td data-label="Died">1520</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Painter, architect</td><td data-label="Known for">The School of Athens</td>
+          </tr>
+          <tr data-person-name="Naval Ravikant" data-sort-name="Ravikant, Naval" data-birth="1974" data-death="" data-country="India" data-occupation="Investor, entrepreneur" data-known="AngelList; wealth creation post" data-topics="Business|Technology" data-fields="Entrepreneurship|Venture capital|Investing|Finance" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="ravikant/">Naval Ravikant</a></th>
+            <td data-label="Born">1974</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">India</td><td data-label="Occupation">Investor, entrepreneur</td><td data-label="Known for">AngelList; wealth creation post</td>
+          </tr>
+          <tr data-person-name="Tahl Raz" data-sort-name="Raz, Tahl" data-birth="" data-death="" data-country="" data-occupation="Journalist, author" data-known="Never Split the Difference" data-topics="Business|Media &amp; Journalism" data-fields="Journalism|Writing|Management" data-nationalities="Not recorded" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="raz/">Tahl Raz</a></th>
+            <td data-label="Born">—</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">—</td><td data-label="Occupation">Journalist, author</td><td data-label="Known for">Never Split the Difference</td>
+          </tr>
+          <tr data-person-name="Ronald Reagan" data-sort-name="Reagan, Ronald" data-birth="1911" data-death="2004" data-country="United States" data-occupation="Statesman, actor" data-known="40th U.S. president" data-topics="Public Policy|Geopolitics" data-fields="Political leadership|Public governance|Foreign policy" data-nationalities="American" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="reagan/">Ronald Reagan</a></th>
+            <td data-label="Born">1911</td><td data-label="Died">2004</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Statesman, actor</td><td data-label="Known for">40th U.S. president</td>
+          </tr>
+          <tr data-person-name="Brian Redban" data-sort-name="Redban, Brian" data-birth="1974" data-death="" data-country="United States" data-occupation="Comedian, producer" data-known="Kill Tony" data-topics="Arts &amp; Culture|Media &amp; Journalism" data-fields="Comedy|Podcasting" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="redban/">Brian Redban</a></th>
+            <td data-label="Born">1974</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Comedian, producer</td><td data-label="Known for">Kill Tony</td>
+          </tr>
+          <tr data-person-name="Guy Ritchie" data-sort-name="Ritchie, Guy" data-birth="1968" data-death="" data-country="United Kingdom" data-occupation="Film director" data-known="Sherlock Holmes" data-topics="Arts &amp; Culture" data-fields="Film|Directing|Screenwriting" data-nationalities="British" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="ritchie/">Guy Ritchie</a></th>
+            <td data-label="Born">1968</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United Kingdom</td><td data-label="Occupation">Film director</td><td data-label="Known for">Sherlock Holmes</td>
+          </tr>
+          <tr data-person-name="Theodore Roosevelt" data-sort-name="Roosevelt, Theodore" data-birth="1858" data-death="1919" data-country="United States" data-occupation="Statesman" data-known="26th U.S. president; conservation" data-topics="Public Policy|Climate &amp; Nature|Geopolitics" data-fields="Political leadership|Conservation|Public governance" data-nationalities="American" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="roosevelt/">Theodore Roosevelt</a></th>
+            <td data-label="Born">1858</td><td data-label="Died">1919</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Statesman</td><td data-label="Known for">26th U.S. president; conservation</td>
+          </tr>
+          <tr data-person-name="Alec Ross" data-sort-name="Ross, Alec" data-birth="1971" data-death="" data-country="United States" data-occupation="Author, innovation adviser" data-known="The Italian Dream; innovation policy" data-topics="Business|Technology|Public Policy|Geopolitics" data-fields="Innovation policy|Technology|Foreign policy" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="ross/">Alec Ross</a></th>
+            <td data-label="Born">1971</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Author, innovation adviser</td><td data-label="Known for">The Italian Dream; innovation policy</td>
+          </tr>
+          <tr data-person-name="Rick Ross" data-sort-name="Ross, Rick" data-birth="1976" data-death="" data-country="United States" data-occupation="Rapper, entrepreneur" data-known="Maybach Music Group" data-topics="Arts &amp; Culture|Business" data-fields="Music|Hip-hop|Entrepreneurship" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="rick-ross/">Rick Ross</a></th>
+            <td data-label="Born">1976</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Rapper, entrepreneur</td><td data-label="Known for">Maybach Music Group</td>
+          </tr>
+          <tr data-person-name="Vasco Rossi" data-sort-name="Rossi, Vasco" data-birth="1952" data-death="" data-country="Italy" data-occupation="Singer-songwriter" data-known="Italian rock" data-topics="Arts &amp; Culture" data-fields="Music|Rock music|Songwriting" data-nationalities="Italian" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="vasco-rossi/">Vasco Rossi</a></th>
+            <td data-label="Born">1952</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Singer-songwriter</td><td data-label="Known for">Italian rock</td>
+          </tr>
+          <tr data-person-name="Gioachino Rossini" data-sort-name="Rossini, Gioachino" data-birth="1792" data-death="1868" data-country="Italy" data-occupation="Composer" data-known="William Tell; The Barber of Seville" data-topics="Arts &amp; Culture" data-fields="Music|Opera|Composition" data-nationalities="Italian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="rossini/">Gioachino Rossini</a></th>
+            <td data-label="Born">1792</td><td data-label="Died">1868</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Composer</td><td data-label="Known for">William Tell; The Barber of Seville</td>
+          </tr>
+          <tr data-person-name="ROZES" data-sort-name="ROZES" data-birth="1993" data-death="" data-country="United States" data-occupation="Singer-songwriter" data-known="Roses with The Chainsmokers" data-topics="Arts &amp; Culture" data-fields="Music|Songwriting" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="rozes/">ROZES</a></th>
+            <td data-label="Born">1993</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Singer-songwriter</td><td data-label="Known for">Roses with The Chainsmokers</td>
+          </tr>
+          <tr data-person-name="David Sacks" data-sort-name="Sacks, David" data-birth="1972" data-death="" data-country="South Africa" data-occupation="Entrepreneur, investor" data-known="Yammer; All-In Podcast" data-topics="Business|Technology|Public Policy|Media &amp; Journalism" data-fields="Entrepreneurship|Software|Venture capital|Podcasting|Investing|Finance" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="sacks/">David Sacks</a></th>
+            <td data-label="Born">1972</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">South Africa</td><td data-label="Occupation">Entrepreneur, investor</td><td data-label="Known for">Yammer; All-In Podcast</td>
+          </tr>
+          <tr data-person-name="Alice Schroeder" data-sort-name="Schroeder, Alice" data-birth="1956" data-death="" data-country="United States" data-occupation="Author, financial analyst" data-known="The Snowball" data-topics="Business|Media &amp; Journalism" data-fields="Investing|Finance|Biography" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="schroeder/">Alice Schroeder</a></th>
+            <td data-label="Born">1956</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Author, financial analyst</td><td data-label="Known for">The Snowball</td>
+          </tr>
+          <tr data-person-name="Michael Schur" data-sort-name="Schur, Michael" data-birth="1975" data-death="" data-country="United States" data-occupation="Writer, producer" data-known="Parks and Recreation" data-topics="Arts &amp; Culture" data-fields="Television|Comedy|Screenwriting" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="schur/">Michael Schur</a></th>
+            <td data-label="Born">1975</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Writer, producer</td><td data-label="Known for">Parks and Recreation</td>
+          </tr>
+          <tr data-person-name="Stephen A. Schwarzman" data-sort-name="Schwarzman, Stephen A." data-birth="1947" data-death="" data-country="United States" data-occupation="Investor, executive" data-known="Blackstone" data-topics="Business" data-fields="Private equity|Investing|Management|Finance" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="schwarzman/">Stephen A. Schwarzman</a></th>
+            <td data-label="Born">1947</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Investor, executive</td><td data-label="Known for">Blackstone</td>
+          </tr>
+          <tr data-person-name="James Sexton" data-sort-name="Sexton, James" data-birth="1972" data-death="" data-country="United States" data-occupation="Attorney, author" data-known="Marriage and relationship books" data-topics="Personal Development" data-fields="Law|Relationships|Communication" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="sexton/">James Sexton</a></th>
+            <td data-label="Born">1972</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Attorney, author</td><td data-label="Known for">Marriage and relationship books</td>
+          </tr>
+          <tr data-person-name="Jim Simons" data-sort-name="Simons, Jim" data-birth="1938" data-death="2024" data-country="United States" data-occupation="Mathematician, investor" data-known="Renaissance Technologies" data-topics="Business|Technology" data-fields="Mathematics|Quantitative investing|Philanthropy|Investing|Finance" data-nationalities="American" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="simons/">Jim Simons</a></th>
+            <td data-label="Born">1938</td><td data-label="Died">2024</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Mathematician, investor</td><td data-label="Known for">Renaissance Technologies</td>
+          </tr>
+          <tr data-person-name="Frank Sinatra" data-sort-name="Sinatra, Frank" data-birth="1915" data-death="1998" data-country="United States" data-occupation="Singer, actor" data-known="Popular music and film" data-topics="Arts &amp; Culture" data-fields="Music|Vocal performance|Acting" data-nationalities="American" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="sinatra/">Frank Sinatra</a></th>
+            <td data-label="Born">1915</td><td data-label="Died">1998</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Singer, actor</td><td data-label="Known for">Popular music and film</td>
+          </tr>
+          <tr data-person-name="Bedřich Smetana" data-sort-name="Smetana, Bedřich" data-birth="1824" data-death="1884" data-country="Czechia" data-occupation="Composer" data-known="Má vlast" data-topics="Arts &amp; Culture" data-fields="Music|Classical music|Composition" data-nationalities="Czech" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="smetana/">Bedřich Smetana</a></th>
+            <td data-label="Born">1824</td><td data-label="Died">1884</td>
+            <td data-label="Country of origin">Czechia</td><td data-label="Occupation">Composer</td><td data-label="Known for">Má vlast</td>
+          </tr>
+          <tr data-person-name="Steven Spielberg" data-sort-name="Spielberg, Steven" data-birth="1946" data-death="" data-country="United States" data-occupation="Film director, producer" data-known="Saving Private Ryan" data-topics="Arts &amp; Culture" data-fields="Film|Directing|Television" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="spielberg/">Steven Spielberg</a></th>
+            <td data-label="Born">1946</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Film director, producer</td><td data-label="Known for">Saving Private Ryan</td>
+          </tr>
+          <tr data-person-name="Imre Steindl" data-sort-name="Steindl, Imre" data-birth="1839" data-death="1902" data-country="Hungary" data-occupation="Architect" data-known="Hungarian Parliament Building" data-topics="Arts &amp; Culture" data-fields="Architecture|Urban design" data-nationalities="Hungarian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="steindl/">Imre Steindl</a></th>
+            <td data-label="Born">1839</td><td data-label="Died">1902</td>
+            <td data-label="Country of origin">Hungary</td><td data-label="Occupation">Architect</td><td data-label="Known for">Hungarian Parliament Building</td>
+          </tr>
+          <tr data-person-name="Jon Stewart" data-sort-name="Stewart, Jon" data-birth="1962" data-death="" data-country="United States" data-occupation="Comedian, host" data-known="The Daily Show" data-topics="Arts &amp; Culture|Public Policy|Media &amp; Journalism" data-fields="Comedy|Political commentary|Broadcasting" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="stewart/">Jon Stewart</a></th>
+            <td data-label="Born">1962</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Comedian, host</td><td data-label="Known for">The Daily Show</td>
+          </tr>
+          <tr data-person-name="William Thornton" data-sort-name="Thornton, William" data-birth="1759" data-death="1828" data-country="British Virgin Islands" data-occupation="Architect, physician" data-known="United States Capitol" data-topics="Arts &amp; Culture" data-fields="Architecture|Urban design" data-nationalities="American|British" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="thornton/">William Thornton</a></th>
+            <td data-label="Born">1759</td><td data-label="Died">1828</td>
+            <td data-label="Country of origin">British Virgin Islands</td><td data-label="Occupation">Architect, physician</td><td data-label="Known for">United States Capitol</td>
+          </tr>
+          <tr data-person-name="J. M. W. Turner" data-sort-name="Turner, J. M. W." data-birth="1775" data-death="1851" data-country="United Kingdom" data-occupation="Painter" data-known="The Fighting Temeraire" data-topics="Arts &amp; Culture" data-fields="Painting|Fine art" data-nationalities="British" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="turner/">J. M. W. Turner</a></th>
+            <td data-label="Born">1775</td><td data-label="Died">1851</td>
+            <td data-label="Country of origin">United Kingdom</td><td data-label="Occupation">Painter</td><td data-label="Known for">The Fighting Temeraire</td>
+          </tr>
+          <tr data-person-name="Antonio Vivaldi" data-sort-name="Vivaldi, Antonio" data-birth="1678" data-death="1741" data-country="Italy" data-occupation="Composer, violinist" data-known="The Four Seasons" data-topics="Arts &amp; Culture" data-fields="Music|Classical music|Composition" data-nationalities="Italian" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="vivaldi/">Antonio Vivaldi</a></th>
+            <td data-label="Born">1678</td><td data-label="Died">1741</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Composer, violinist</td><td data-label="Known for">The Four Seasons</td>
+          </tr>
+          <tr data-person-name="Chris Voss" data-sort-name="Voss, Chris" data-birth="1957" data-death="" data-country="United States" data-occupation="Negotiation adviser, author" data-known="Never Split the Difference" data-topics="Business|Personal Development" data-fields="Negotiation|Communication|Management" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="voss/">Chris Voss</a></th>
+            <td data-label="Born">1957</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Negotiation adviser, author</td><td data-label="Known for">Never Split the Difference</td>
+          </tr>
+          <tr data-person-name="Mark Walter" data-sort-name="Walter, Mark" data-birth="1960" data-death="" data-country="United States" data-occupation="Investor, sports owner" data-known="Guggenheim Partners; Los Angeles Dodgers" data-topics="Business|Sports" data-fields="Investing|Sports ownership|Management|Finance" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="walter/">Mark Walter</a></th>
+            <td data-label="Born">1960</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Investor, sports owner</td><td data-label="Known for">Guggenheim Partners; Los Angeles Dodgers</td>
+          </tr>
+          <tr data-person-name="Thomas U. Walter" data-sort-name="Walter, Thomas U." data-birth="1804" data-death="1887" data-country="United States" data-occupation="Architect" data-known="United States Capitol dome" data-topics="Arts &amp; Culture" data-fields="Architecture|Engineering" data-nationalities="American" data-status="Deceased">
+            <th scope="row"><a class="profile-name-link" href="walter-thomas/">Thomas U. Walter</a></th>
+            <td data-label="Born">1804</td><td data-label="Died">1887</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Architect</td><td data-label="Known for">United States Capitol dome</td>
+          </tr>
+          <tr data-person-name="Kanye West" data-sort-name="West, Kanye" data-birth="1977" data-death="" data-country="United States" data-occupation="Rapper, producer" data-known="Hip-hop production and albums" data-topics="Arts &amp; Culture" data-fields="Music|Hip-hop|Music production" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="west/">Kanye West</a></th>
+            <td data-label="Born">1977</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United States</td><td data-label="Occupation">Rapper, producer</td><td data-label="Known for">Hip-hop production and albums</td>
+          </tr>
+          <tr data-person-name="Bill Whalen" data-sort-name="Whalen, Bill" data-birth="" data-death="" data-country="" data-occupation="Political analyst, host" data-known="GoodFellows; Hoover Institution" data-topics="Public Policy|Media &amp; Journalism" data-fields="Political commentary|Public governance|Podcasting" data-nationalities="American" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="whalen/">Bill Whalen</a></th>
+            <td data-label="Born">—</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">—</td><td data-label="Occupation">Political analyst, host</td><td data-label="Known for">GoodFellows; Hoover Institution</td>
+          </tr>
+          <tr data-person-name="Chris Williamson" data-sort-name="Williamson, Chris" data-birth="1988" data-death="" data-country="United Kingdom" data-occupation="Podcaster" data-known="Modern Wisdom" data-topics="Personal Development|Media &amp; Journalism|Healthspan" data-fields="Podcasting|Personal development|Interviewing" data-nationalities="British" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="williamson/">Chris Williamson</a></th>
+            <td data-label="Born">1988</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">United Kingdom</td><td data-label="Occupation">Podcaster</td><td data-label="Known for">Modern Wisdom</td>
+          </tr>
+          <tr data-person-name="Volodymyr Zelenskyy" data-sort-name="Zelenskyy, Volodymyr" data-birth="1978" data-death="" data-country="Ukraine" data-occupation="President" data-known="Ukraine&#x27;s wartime leadership" data-topics="Public Policy|Geopolitics" data-fields="Political leadership|National security|Diplomacy" data-nationalities="Ukrainian" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="zelenskyy/">Volodymyr Zelenskyy</a></th>
+            <td data-label="Born">1978</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Ukraine</td><td data-label="Occupation">President</td><td data-label="Known for">Ukraine&#x27;s wartime leadership</td>
+          </tr>
+          <tr data-person-name="Andrea Zorzetto" data-sort-name="Zorzetto, Andrea" data-birth="" data-death="" data-country="Italy" data-occupation="Technology entrepreneur" data-known="Cato; Plug and Play Italy" data-topics="Business|Technology" data-fields="Entrepreneurship|Artificial intelligence|Startup ecosystems" data-nationalities="Italian" data-status="Living">
+            <th scope="row"><a class="profile-name-link" href="zorzetto/">Andrea Zorzetto</a></th>
+            <td data-label="Born">—</td><td data-label="Died" aria-label="Living">—</td>
+            <td data-label="Country of origin">Italy</td><td data-label="Occupation">Technology entrepreneur</td><td data-label="Known for">Cato; Plug and Play Italy</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="people-no-results" id="people-empty" hidden>No people match these filters. <button class="people-reset" type="button" id="people-empty-clear">Clear filters</button></p>
+    <p class="people-table-note" id="people-table-note">Country of origin uses present-day geography or documented national background. Nationality reflects documented national affiliation, not a complete record of citizenship. A dash indicates missing or inapplicable information.</p>
   </main>
   <button type="button" class="accordion-return" id="directory-return" hidden><span class="accordion-return-label">Back to top</span><span class="accordion-return-arrow" aria-hidden="true">↑</span></button>
   <footer>

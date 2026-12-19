@@ -1,0 +1,3382 @@
+[
+  {
+    "id": "ackman",
+    "name": "Bill Ackman",
+    "sort_name": "Ackman, Bill",
+    "birth_year": 1966,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Investor",
+    "known_for": "Pershing Square",
+    "topics": [
+      "Business"
+    ],
+    "fields": [
+      "Investing",
+      "Capital allocation",
+      "Corporate governance",
+      "Finance"
+    ]
+  },
+  {
+    "id": "agnelli",
+    "name": "Gianni Agnelli",
+    "sort_name": "Agnelli, Gianni",
+    "birth_year": 1921,
+    "birth_year_approximate": false,
+    "death_year": 2003,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Deceased",
+    "occupation": "Industrialist",
+    "known_for": "Fiat",
+    "topics": [
+      "Business"
+    ],
+    "fields": [
+      "Automotive",
+      "Corporate strategy",
+      "Management"
+    ]
+  },
+  {
+    "id": "andreessen",
+    "name": "Marc Andreessen",
+    "sort_name": "Andreessen, Marc",
+    "birth_year": 1971,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Entrepreneur, investor",
+    "known_for": "Netscape; Andreessen Horowitz",
+    "topics": [
+      "Business",
+      "Technology"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Software",
+      "Venture capital",
+      "Investing",
+      "Finance"
+    ]
+  },
+  {
+    "id": "arnault",
+    "name": "Bernard Arnault",
+    "sort_name": "Arnault, Bernard",
+    "birth_year": 1949,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "France",
+    "nationalities": [
+      "French"
+    ],
+    "status": "Living",
+    "occupation": "Business executive",
+    "known_for": "LVMH",
+    "topics": [
+      "Business"
+    ],
+    "fields": [
+      "Luxury goods",
+      "Corporate strategy",
+      "Acquisitions"
+    ]
+  },
+  {
+    "id": "ascani",
+    "name": "Anna Ascani",
+    "sort_name": "Ascani, Anna",
+    "birth_year": 1987,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Living",
+    "occupation": "Politician",
+    "known_for": "Italian Parliament",
+    "topics": [
+      "Public Policy"
+    ],
+    "fields": [
+      "Public governance",
+      "Education",
+      "Digital policy"
+    ]
+  },
+  {
+    "id": "barry",
+    "name": "Charles Barry",
+    "sort_name": "Barry, Charles",
+    "birth_year": 1795,
+    "birth_year_approximate": false,
+    "death_year": 1860,
+    "country_of_origin": "United Kingdom",
+    "nationalities": [
+      "British"
+    ],
+    "status": "Deceased",
+    "occupation": "Architect",
+    "known_for": "Palace of Westminster",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Architecture",
+      "Urban design"
+    ]
+  },
+  {
+    "id": "bartlett",
+    "name": "Steven Bartlett",
+    "sort_name": "Bartlett, Steven",
+    "birth_year": 1992,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Botswana",
+    "nationalities": [
+      "British"
+    ],
+    "status": "Living",
+    "occupation": "Entrepreneur, podcaster",
+    "known_for": "The Diary of a CEO; Social Chain",
+    "topics": [
+      "Business",
+      "Media & Journalism"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Marketing",
+      "Podcasting"
+    ]
+  },
+  {
+    "id": "benioff",
+    "name": "Marc Benioff",
+    "sort_name": "Benioff, Marc",
+    "birth_year": 1964,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Technology entrepreneur",
+    "known_for": "Salesforce",
+    "topics": [
+      "Business",
+      "Technology"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Enterprise software",
+      "Cloud computing",
+      "Management"
+    ]
+  },
+  {
+    "id": "bezos",
+    "name": "Jeff Bezos",
+    "sort_name": "Bezos, Jeff",
+    "birth_year": 1964,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Entrepreneur",
+    "known_for": "Amazon; Blue Origin",
+    "topics": [
+      "Business",
+      "Technology",
+      "Space"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "E-commerce",
+      "Space exploration"
+    ]
+  },
+  {
+    "id": "bloch-bauer",
+    "name": "Adele Bloch-Bauer",
+    "sort_name": "Bloch-Bauer, Adele",
+    "birth_year": 1881,
+    "birth_year_approximate": false,
+    "death_year": 1925,
+    "country_of_origin": "Austria",
+    "nationalities": [
+      "Austrian"
+    ],
+    "status": "Deceased",
+    "occupation": "Arts patron",
+    "known_for": "Klimt portraits",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Fine art",
+      "Art patronage"
+    ]
+  },
+  {
+    "id": "botticelli",
+    "name": "Sandro Botticelli",
+    "sort_name": "Botticelli, Sandro",
+    "birth_year": 1445,
+    "birth_year_approximate": true,
+    "death_year": 1510,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Deceased",
+    "occupation": "Painter",
+    "known_for": "The Birth of Venus",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Painting",
+      "Renaissance art"
+    ]
+  },
+  {
+    "id": "brady",
+    "name": "Tom Brady",
+    "sort_name": "Brady, Tom",
+    "birth_year": 1977,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Football player",
+    "known_for": "Seven Super Bowl titles",
+    "topics": [
+      "Sports"
+    ],
+    "fields": [
+      "American football",
+      "Athletic performance"
+    ]
+  },
+  {
+    "id": "brin",
+    "name": "Sergey Brin",
+    "sort_name": "Brin, Sergey",
+    "birth_year": 1973,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Russia",
+    "nationalities": [
+      "American",
+      "Russian"
+    ],
+    "status": "Living",
+    "occupation": "Technology entrepreneur",
+    "known_for": "Google",
+    "topics": [
+      "Business",
+      "Technology"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Computer science",
+      "Software"
+    ]
+  },
+  {
+    "id": "bruni",
+    "name": "Giuseppe Bruni",
+    "sort_name": "Bruni, Giuseppe",
+    "birth_year": 1827,
+    "birth_year_approximate": false,
+    "death_year": 1877,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Deceased",
+    "occupation": "Architect",
+    "known_for": "Trieste City Hall",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Architecture",
+      "Urban design"
+    ]
+  },
+  {
+    "id": "bryant",
+    "name": "Kobe Bryant",
+    "sort_name": "Bryant, Kobe",
+    "birth_year": 1978,
+    "birth_year_approximate": false,
+    "death_year": 2020,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Deceased",
+    "occupation": "Basketball player",
+    "known_for": "Los Angeles Lakers",
+    "topics": [
+      "Sports"
+    ],
+    "fields": [
+      "Basketball",
+      "Athletic performance"
+    ]
+  },
+  {
+    "id": "buffett",
+    "name": "Warren Buffett",
+    "sort_name": "Buffett, Warren",
+    "birth_year": 1930,
+    "birth_year_approximate": false,
+    "death_year": 2026,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Deceased",
+    "occupation": "Investor",
+    "known_for": "Berkshire Hathaway",
+    "topics": [
+      "Business"
+    ],
+    "fields": [
+      "Investing",
+      "Capital allocation",
+      "Corporate strategy",
+      "Finance"
+    ]
+  },
+  {
+    "id": "calacanis",
+    "name": "Jason Calacanis",
+    "sort_name": "Calacanis, Jason",
+    "birth_year": 1970,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Investor, entrepreneur",
+    "known_for": "All-In Podcast; early-stage investing",
+    "topics": [
+      "Business",
+      "Technology",
+      "Media & Journalism"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Venture capital",
+      "Podcasting",
+      "Investing",
+      "Finance"
+    ]
+  },
+  {
+    "id": "calenda",
+    "name": "Carlo Calenda",
+    "sort_name": "Calenda, Carlo",
+    "birth_year": 1973,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Living",
+    "occupation": "Politician",
+    "known_for": "Azione; industrial policy",
+    "topics": [
+      "Public Policy"
+    ],
+    "fields": [
+      "Industrial policy",
+      "Economic policy",
+      "Public governance"
+    ]
+  },
+  {
+    "id": "campbell",
+    "name": "Martin Campbell",
+    "sort_name": "Campbell, Martin",
+    "birth_year": 1943,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "New Zealand",
+    "nationalities": [
+      "New Zealander"
+    ],
+    "status": "Living",
+    "occupation": "Film director",
+    "known_for": "Casino Royale",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Film",
+      "Directing"
+    ]
+  },
+  {
+    "id": "caravaggio",
+    "name": "Caravaggio",
+    "sort_name": "Caravaggio",
+    "birth_year": 1571,
+    "birth_year_approximate": false,
+    "death_year": 1610,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Deceased",
+    "occupation": "Painter",
+    "known_for": "The Calling of Saint Matthew",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Painting",
+      "Fine art"
+    ]
+  },
+  {
+    "id": "cavour",
+    "name": "Camillo Benso, Count of Cavour",
+    "sort_name": "Cavour, Camillo Benso",
+    "birth_year": 1810,
+    "birth_year_approximate": false,
+    "death_year": 1861,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Deceased",
+    "occupation": "Statesman",
+    "known_for": "Italian unification",
+    "topics": [
+      "Public Policy",
+      "Geopolitics"
+    ],
+    "fields": [
+      "Diplomacy",
+      "Public governance",
+      "Political leadership"
+    ]
+  },
+  {
+    "id": "churchill",
+    "name": "Winston Churchill",
+    "sort_name": "Churchill, Winston",
+    "birth_year": 1874,
+    "birth_year_approximate": false,
+    "death_year": 1965,
+    "country_of_origin": "United Kingdom",
+    "nationalities": [
+      "British"
+    ],
+    "status": "Deceased",
+    "occupation": "Statesman",
+    "known_for": "Wartime prime minister",
+    "topics": [
+      "Public Policy",
+      "Geopolitics"
+    ],
+    "fields": [
+      "Political leadership",
+      "Foreign policy",
+      "Public governance"
+    ]
+  },
+  {
+    "id": "clinton",
+    "name": "Hillary Clinton",
+    "sort_name": "Clinton, Hillary",
+    "birth_year": 1947,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Politician, diplomat",
+    "known_for": "U.S. Secretary of State",
+    "topics": [
+      "Public Policy",
+      "Geopolitics"
+    ],
+    "fields": [
+      "Diplomacy",
+      "Foreign policy",
+      "Public governance"
+    ]
+  },
+  {
+    "id": "cochrane",
+    "name": "John Cochrane",
+    "sort_name": "Cochrane, John",
+    "birth_year": 1957,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Economist",
+    "known_for": "Financial economics; Hoover Institution",
+    "topics": [
+      "Business",
+      "Public Policy"
+    ],
+    "fields": [
+      "Economics",
+      "Finance",
+      "Monetary policy"
+    ]
+  },
+  {
+    "id": "colao",
+    "name": "Vittorio Colao",
+    "sort_name": "Colao, Vittorio",
+    "birth_year": 1961,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Living",
+    "occupation": "Business executive",
+    "known_for": "Vodafone; digital innovation ministry",
+    "topics": [
+      "Business",
+      "Technology",
+      "Public Policy"
+    ],
+    "fields": [
+      "Telecommunications",
+      "Management",
+      "Digital policy"
+    ]
+  },
+  {
+    "id": "craig",
+    "name": "Daniel Craig",
+    "sort_name": "Craig, Daniel",
+    "birth_year": 1968,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United Kingdom",
+    "nationalities": [
+      "British"
+    ],
+    "status": "Living",
+    "occupation": "Actor",
+    "known_for": "James Bond",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Film",
+      "Acting"
+    ]
+  },
+  {
+    "id": "cuban",
+    "name": "Mark Cuban",
+    "sort_name": "Cuban, Mark",
+    "birth_year": 1958,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Entrepreneur, investor",
+    "known_for": "Broadcast.com; Cost Plus Drugs",
+    "topics": [
+      "Business",
+      "Technology"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Investing",
+      "Digital platforms",
+      "Finance"
+    ]
+  },
+  {
+    "id": "dalio",
+    "name": "Ray Dalio",
+    "sort_name": "Dalio, Ray",
+    "birth_year": 1949,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Investor, author",
+    "known_for": "Bridgewater Associates; Principles",
+    "topics": [
+      "Business",
+      "Public Policy",
+      "Geopolitics"
+    ],
+    "fields": [
+      "Investing",
+      "Economics",
+      "Capital allocation",
+      "Finance"
+    ]
+  },
+  {
+    "id": "daniels",
+    "name": "Greg Daniels",
+    "sort_name": "Daniels, Greg",
+    "birth_year": 1963,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Writer, producer",
+    "known_for": "Parks and Recreation",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Television",
+      "Comedy",
+      "Screenwriting"
+    ]
+  },
+  {
+    "id": "del-vecchio",
+    "name": "Leonardo Del Vecchio",
+    "sort_name": "Del Vecchio, Leonardo",
+    "birth_year": 1935,
+    "birth_year_approximate": false,
+    "death_year": 2022,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Deceased",
+    "occupation": "Entrepreneur",
+    "known_for": "Luxottica",
+    "topics": [
+      "Business"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Manufacturing",
+      "Corporate strategy"
+    ]
+  },
+  {
+    "id": "dell",
+    "name": "Michael Dell",
+    "sort_name": "Dell, Michael",
+    "birth_year": 1965,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Technology entrepreneur",
+    "known_for": "Dell Technologies",
+    "topics": [
+      "Business",
+      "Technology"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Hardware",
+      "Enterprise software",
+      "Management",
+      "Corporate strategy"
+    ]
+  },
+  {
+    "id": "demme",
+    "name": "Jonathan Demme",
+    "sort_name": "Demme, Jonathan",
+    "birth_year": 1944,
+    "birth_year_approximate": false,
+    "death_year": 2017,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Deceased",
+    "occupation": "Film director",
+    "known_for": "The Silence of the Lambs",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Film",
+      "Directing"
+    ]
+  },
+  {
+    "id": "khaled",
+    "name": "DJ Khaled",
+    "sort_name": "DJ Khaled",
+    "birth_year": 1975,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Record producer, DJ",
+    "known_for": "Hip-hop production",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Hip-hop",
+      "Music production"
+    ]
+  },
+  {
+    "id": "downey",
+    "name": "Robert Downey Jr.",
+    "sort_name": "Downey, Robert Jr.",
+    "birth_year": 1965,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Actor",
+    "known_for": "Sherlock Holmes; Iron Man",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Film",
+      "Acting"
+    ]
+  },
+  {
+    "id": "draghi",
+    "name": "Mario Draghi",
+    "sort_name": "Draghi, Mario",
+    "birth_year": 1947,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Living",
+    "occupation": "Economist, statesman",
+    "known_for": "European Central Bank; Italian prime minister",
+    "topics": [
+      "Public Policy",
+      "Business",
+      "Geopolitics"
+    ],
+    "fields": [
+      "Economics",
+      "Monetary policy",
+      "Public governance",
+      "Finance"
+    ]
+  },
+  {
+    "id": "drake",
+    "name": "Drake",
+    "sort_name": "Drake",
+    "birth_year": 1986,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Canada",
+    "nationalities": [
+      "Canadian"
+    ],
+    "status": "Living",
+    "occupation": "Rapper, singer",
+    "known_for": "Hip-hop and R&B",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Hip-hop",
+      "Songwriting"
+    ]
+  },
+  {
+    "id": "dvorak",
+    "name": "Antonín Dvořák",
+    "sort_name": "Dvořák, Antonín",
+    "birth_year": 1841,
+    "birth_year_approximate": false,
+    "death_year": 1904,
+    "country_of_origin": "Czechia",
+    "nationalities": [
+      "Czech"
+    ],
+    "status": "Deceased",
+    "occupation": "Composer",
+    "known_for": "New World Symphony",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Classical music",
+      "Composition"
+    ]
+  },
+  {
+    "id": "eisman",
+    "name": "Steve Eisman",
+    "sort_name": "Eisman, Steve",
+    "birth_year": 1962,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Investor",
+    "known_for": "Subprime mortgage short; The Real Eisman Playbook",
+    "topics": [
+      "Business"
+    ],
+    "fields": [
+      "Investing",
+      "Finance",
+      "Risk management"
+    ]
+  },
+  {
+    "id": "ek",
+    "name": "Daniel Ek",
+    "sort_name": "Ek, Daniel",
+    "birth_year": 1983,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Sweden",
+    "nationalities": [
+      "Swedish"
+    ],
+    "status": "Living",
+    "occupation": "Technology entrepreneur",
+    "known_for": "Spotify",
+    "topics": [
+      "Business",
+      "Technology"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Digital platforms",
+      "Software"
+    ]
+  },
+  {
+    "id": "ellison",
+    "name": "Larry Ellison",
+    "sort_name": "Ellison, Larry",
+    "birth_year": 1944,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Technology entrepreneur",
+    "known_for": "Oracle",
+    "topics": [
+      "Business",
+      "Technology"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Enterprise software",
+      "Cloud computing"
+    ]
+  },
+  {
+    "id": "eminem",
+    "name": "Eminem",
+    "sort_name": "Eminem",
+    "birth_year": 1972,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Rapper",
+    "known_for": "Hip-hop and lyricism",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Hip-hop",
+      "Songwriting"
+    ]
+  },
+  {
+    "id": "ferguson",
+    "name": "Niall Ferguson",
+    "sort_name": "Ferguson, Niall",
+    "birth_year": 1964,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United Kingdom",
+    "nationalities": [
+      "British"
+    ],
+    "status": "Living",
+    "occupation": "Historian",
+    "known_for": "Economic and international history",
+    "topics": [
+      "Geopolitics",
+      "Public Policy",
+      "Business"
+    ],
+    "fields": [
+      "History",
+      "Economics",
+      "Foreign policy"
+    ]
+  },
+  {
+    "id": "ferrari-enzo",
+    "name": "Enzo Ferrari",
+    "sort_name": "Ferrari, Enzo",
+    "birth_year": 1898,
+    "birth_year_approximate": false,
+    "death_year": 1988,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Deceased",
+    "occupation": "Entrepreneur, racing driver",
+    "known_for": "Ferrari",
+    "topics": [
+      "Business",
+      "Sports",
+      "Technology"
+    ],
+    "fields": [
+      "Automotive",
+      "Motorsport",
+      "Entrepreneurship"
+    ]
+  },
+  {
+    "id": "ferrari-luca",
+    "name": "Luca Ferrari",
+    "sort_name": "Ferrari, Luca",
+    "birth_year": 1985,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Living",
+    "occupation": "Technology entrepreneur",
+    "known_for": "Bending Spoons",
+    "topics": [
+      "Business",
+      "Technology"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Software",
+      "Acquisitions"
+    ]
+  },
+  {
+    "id": "fertitta",
+    "name": "Tilman Fertitta",
+    "sort_name": "Fertitta, Tilman",
+    "birth_year": 1957,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Entrepreneur, investor",
+    "known_for": "Landry's; Houston Rockets",
+    "topics": [
+      "Business",
+      "Sports"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Hospitality",
+      "Sports ownership"
+    ]
+  },
+  {
+    "id": "fridayy",
+    "name": "Fridayy",
+    "sort_name": "Fridayy",
+    "birth_year": null,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Singer, producer",
+    "known_for": "R&B and music production",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Songwriting",
+      "Music production"
+    ]
+  },
+  {
+    "id": "fridman",
+    "name": "Lex Fridman",
+    "sort_name": "Fridman, Lex",
+    "birth_year": 1983,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Tajikistan",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Researcher, podcaster",
+    "known_for": "Lex Fridman Podcast; AI",
+    "topics": [
+      "Technology",
+      "Media & Journalism"
+    ],
+    "fields": [
+      "Artificial intelligence",
+      "Computer science",
+      "Podcasting"
+    ]
+  },
+  {
+    "id": "friedberg",
+    "name": "David Friedberg",
+    "sort_name": "Friedberg, David",
+    "birth_year": 1980,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "South Africa",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Entrepreneur, investor",
+    "known_for": "The Production Board; All-In Podcast",
+    "topics": [
+      "Business",
+      "Technology",
+      "Climate & Nature",
+      "Media & Journalism"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Agriculture",
+      "Biotechnology",
+      "Podcasting"
+    ]
+  },
+  {
+    "id": "friedrich",
+    "name": "Caspar David Friedrich",
+    "sort_name": "Friedrich, Caspar David",
+    "birth_year": 1774,
+    "birth_year_approximate": false,
+    "death_year": 1840,
+    "country_of_origin": "Germany",
+    "nationalities": [
+      "German"
+    ],
+    "status": "Deceased",
+    "occupation": "Painter",
+    "known_for": "Wanderer Above the Sea of Fog",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Painting",
+      "Fine art"
+    ]
+  },
+  {
+    "id": "gates",
+    "name": "Bill Gates",
+    "sort_name": "Gates, Bill",
+    "birth_year": 1955,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Technology entrepreneur, philanthropist",
+    "known_for": "Microsoft; Gates Foundation",
+    "topics": [
+      "Business",
+      "Technology",
+      "Healthspan",
+      "Climate & Nature"
+    ],
+    "fields": [
+      "Software",
+      "Entrepreneurship",
+      "Global health",
+      "Philanthropy"
+    ]
+  },
+  {
+    "id": "goggins",
+    "name": "David Goggins",
+    "sort_name": "Goggins, David",
+    "birth_year": 1975,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Endurance athlete, author",
+    "known_for": "Endurance challenges; Can't Hurt Me",
+    "topics": [
+      "Sports",
+      "Healthspan",
+      "Personal Development"
+    ],
+    "fields": [
+      "Athletic performance",
+      "Personal development"
+    ]
+  },
+  {
+    "id": "griffin",
+    "name": "Ken Griffin",
+    "sort_name": "Griffin, Ken",
+    "birth_year": 1968,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Investor",
+    "known_for": "Citadel; Citadel Securities",
+    "topics": [
+      "Business"
+    ],
+    "fields": [
+      "Investing",
+      "Finance",
+      "Market structure"
+    ]
+  },
+  {
+    "id": "hanks",
+    "name": "Tom Hanks",
+    "sort_name": "Hanks, Tom",
+    "birth_year": 1956,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Actor, producer",
+    "known_for": "Band of Brothers; film roles",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Film",
+      "Acting",
+      "Television"
+    ]
+  },
+  {
+    "id": "heller",
+    "name": "Bruno Heller",
+    "sort_name": "Heller, Bruno",
+    "birth_year": 1960,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United Kingdom",
+    "nationalities": [
+      "British"
+    ],
+    "status": "Living",
+    "occupation": "Writer, producer",
+    "known_for": "The Mentalist",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Television",
+      "Screenwriting"
+    ]
+  },
+  {
+    "id": "hemingway",
+    "name": "Ernest Hemingway",
+    "sort_name": "Hemingway, Ernest",
+    "birth_year": 1899,
+    "birth_year_approximate": false,
+    "death_year": 1961,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Deceased",
+    "occupation": "Novelist, journalist",
+    "known_for": "The Sun Also Rises; A Farewell to Arms",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Literature",
+      "Journalism"
+    ]
+  },
+  {
+    "id": "hinchcliffe",
+    "name": "Tony Hinchcliffe",
+    "sort_name": "Hinchcliffe, Tony",
+    "birth_year": 1984,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Comedian",
+    "known_for": "Kill Tony",
+    "topics": [
+      "Arts & Culture",
+      "Media & Journalism"
+    ],
+    "fields": [
+      "Comedy",
+      "Podcasting"
+    ]
+  },
+  {
+    "id": "hoban",
+    "name": "James Hoban",
+    "sort_name": "Hoban, James",
+    "birth_year": 1755,
+    "birth_year_approximate": true,
+    "death_year": 1831,
+    "country_of_origin": "Ireland",
+    "nationalities": [
+      "Irish",
+      "American"
+    ],
+    "status": "Deceased",
+    "occupation": "Architect",
+    "known_for": "White House",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Architecture",
+      "Urban design"
+    ]
+  },
+  {
+    "id": "hoffman",
+    "name": "Reid Hoffman",
+    "sort_name": "Hoffman, Reid",
+    "birth_year": 1967,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Entrepreneur, investor",
+    "known_for": "LinkedIn",
+    "topics": [
+      "Business",
+      "Technology"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Venture capital",
+      "Digital platforms",
+      "Investing",
+      "Finance"
+    ]
+  },
+  {
+    "id": "horowitz",
+    "name": "Ben Horowitz",
+    "sort_name": "Horowitz, Ben",
+    "birth_year": 1966,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United Kingdom",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Entrepreneur, investor",
+    "known_for": "Andreessen Horowitz",
+    "topics": [
+      "Business",
+      "Technology"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Venture capital",
+      "Management",
+      "Investing",
+      "Finance"
+    ]
+  },
+  {
+    "id": "huberman",
+    "name": "Andrew Huberman",
+    "sort_name": "Huberman, Andrew",
+    "birth_year": 1975,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Neuroscientist, podcaster",
+    "known_for": "Huberman Lab",
+    "topics": [
+      "Healthspan",
+      "Technology",
+      "Media & Journalism"
+    ],
+    "fields": [
+      "Neuroscience",
+      "Health",
+      "Podcasting"
+    ]
+  },
+  {
+    "id": "iannucci",
+    "name": "Armando Iannucci",
+    "sort_name": "Iannucci, Armando",
+    "birth_year": 1963,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United Kingdom",
+    "nationalities": [
+      "British"
+    ],
+    "status": "Living",
+    "occupation": "Writer, director",
+    "known_for": "Veep",
+    "topics": [
+      "Arts & Culture",
+      "Public Policy"
+    ],
+    "fields": [
+      "Comedy",
+      "Television",
+      "Screenwriting"
+    ]
+  },
+  {
+    "id": "iggy-pop",
+    "name": "Iggy Pop",
+    "sort_name": "Iggy Pop",
+    "birth_year": 1947,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Singer, musician",
+    "known_for": "The Stooges",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Rock music",
+      "Songwriting"
+    ]
+  },
+  {
+    "id": "ishbia",
+    "name": "Mat Ishbia",
+    "sort_name": "Ishbia, Mat",
+    "birth_year": 1980,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Business executive, investor",
+    "known_for": "United Wholesale Mortgage; Phoenix Suns",
+    "topics": [
+      "Business",
+      "Sports"
+    ],
+    "fields": [
+      "Finance",
+      "Management",
+      "Sports ownership"
+    ]
+  },
+  {
+    "id": "jay-z",
+    "name": "Jay-Z",
+    "sort_name": "Jay-Z",
+    "birth_year": 1969,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Rapper, entrepreneur",
+    "known_for": "Hip-hop; Roc Nation",
+    "topics": [
+      "Arts & Culture",
+      "Business"
+    ],
+    "fields": [
+      "Music",
+      "Hip-hop",
+      "Entrepreneurship"
+    ]
+  },
+  {
+    "id": "jordan",
+    "name": "Michael Jordan",
+    "sort_name": "Jordan, Michael",
+    "birth_year": 1963,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Basketball player, entrepreneur",
+    "known_for": "Chicago Bulls; Jordan Brand",
+    "topics": [
+      "Sports",
+      "Business"
+    ],
+    "fields": [
+      "Basketball",
+      "Athletic performance",
+      "Sports ownership"
+    ]
+  },
+  {
+    "id": "junker",
+    "name": "Carl Junker",
+    "sort_name": "Junker, Carl",
+    "birth_year": 1827,
+    "birth_year_approximate": false,
+    "death_year": 1882,
+    "country_of_origin": "Austria",
+    "nationalities": [
+      "Austrian"
+    ],
+    "status": "Deceased",
+    "occupation": "Architect, engineer",
+    "known_for": "Miramare Castle",
+    "topics": [
+      "Arts & Culture",
+      "Technology"
+    ],
+    "fields": [
+      "Architecture",
+      "Engineering"
+    ]
+  },
+  {
+    "id": "karp",
+    "name": "Alex Karp",
+    "sort_name": "Karp, Alex",
+    "birth_year": 1967,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Technology entrepreneur",
+    "known_for": "Palantir Technologies",
+    "topics": [
+      "Business",
+      "Technology",
+      "Public Policy",
+      "Geopolitics"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Enterprise software",
+      "Artificial intelligence",
+      "Data analytics",
+      "National security",
+      "Management"
+    ]
+  },
+  {
+    "id": "khokhlova",
+    "name": "Olga Khokhlova",
+    "sort_name": "Khokhlova, Olga",
+    "birth_year": 1891,
+    "birth_year_approximate": false,
+    "death_year": 1955,
+    "country_of_origin": "Ukraine",
+    "nationalities": [
+      "Russian"
+    ],
+    "status": "Deceased",
+    "occupation": "Ballet dancer",
+    "known_for": "Picasso portraits",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Ballet",
+      "Fine art"
+    ]
+  },
+  {
+    "id": "klimt",
+    "name": "Gustav Klimt",
+    "sort_name": "Klimt, Gustav",
+    "birth_year": 1862,
+    "birth_year_approximate": false,
+    "death_year": 1918,
+    "country_of_origin": "Austria",
+    "nationalities": [
+      "Austrian"
+    ],
+    "status": "Deceased",
+    "occupation": "Painter",
+    "known_for": "The Kiss; Vienna Secession",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Painting",
+      "Fine art"
+    ]
+  },
+  {
+    "id": "lamborghini",
+    "name": "Ferruccio Lamborghini",
+    "sort_name": "Lamborghini, Ferruccio",
+    "birth_year": 1916,
+    "birth_year_approximate": false,
+    "death_year": 1993,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Deceased",
+    "occupation": "Industrialist",
+    "known_for": "Automobili Lamborghini",
+    "topics": [
+      "Business",
+      "Technology"
+    ],
+    "fields": [
+      "Automotive",
+      "Manufacturing",
+      "Entrepreneurship"
+    ]
+  },
+  {
+    "id": "law",
+    "name": "Jude Law",
+    "sort_name": "Law, Jude",
+    "birth_year": 1972,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United Kingdom",
+    "nationalities": [
+      "British"
+    ],
+    "status": "Living",
+    "occupation": "Actor",
+    "known_for": "Sherlock Holmes",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Film",
+      "Acting"
+    ]
+  },
+  {
+    "id": "lee",
+    "name": "Lee Kuan Yew",
+    "sort_name": "Lee, Kuan Yew",
+    "birth_year": 1923,
+    "birth_year_approximate": false,
+    "death_year": 2015,
+    "country_of_origin": "Singapore",
+    "nationalities": [
+      "Singaporean"
+    ],
+    "status": "Deceased",
+    "occupation": "Statesman",
+    "known_for": "Founding prime minister of Singapore",
+    "topics": [
+      "Public Policy",
+      "Geopolitics"
+    ],
+    "fields": [
+      "Economic policy",
+      "Public governance",
+      "Political leadership"
+    ]
+  },
+  {
+    "id": "legend",
+    "name": "John Legend",
+    "sort_name": "Legend, John",
+    "birth_year": 1978,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Singer, songwriter",
+    "known_for": "Soul and R&B",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Songwriting"
+    ]
+  },
+  {
+    "id": "leoncavallo",
+    "name": "Ruggero Leoncavallo",
+    "sort_name": "Leoncavallo, Ruggero",
+    "birth_year": 1857,
+    "birth_year_approximate": false,
+    "death_year": 1919,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Deceased",
+    "occupation": "Composer",
+    "known_for": "Pagliacci",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Opera",
+      "Composition"
+    ]
+  },
+  {
+    "id": "letta",
+    "name": "Enrico Letta",
+    "sort_name": "Letta, Enrico",
+    "birth_year": 1966,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Living",
+    "occupation": "Politician",
+    "known_for": "EU Single Market report",
+    "topics": [
+      "Public Policy",
+      "Geopolitics"
+    ],
+    "fields": [
+      "European integration",
+      "Economic policy",
+      "Public governance"
+    ]
+  },
+  {
+    "id": "ligabue",
+    "name": "Luciano Ligabue",
+    "sort_name": "Ligabue, Luciano",
+    "birth_year": 1960,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Living",
+    "occupation": "Singer-songwriter",
+    "known_for": "Italian rock",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Rock music",
+      "Songwriting"
+    ]
+  },
+  {
+    "id": "wayne",
+    "name": "Lil Wayne",
+    "sort_name": "Lil Wayne",
+    "birth_year": 1982,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Rapper",
+    "known_for": "Tha Carter albums",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Hip-hop",
+      "Songwriting"
+    ]
+  },
+  {
+    "id": "lincoln",
+    "name": "Abraham Lincoln",
+    "sort_name": "Lincoln, Abraham",
+    "birth_year": 1809,
+    "birth_year_approximate": false,
+    "death_year": 1865,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Deceased",
+    "occupation": "Statesman",
+    "known_for": "Preserving the Union; emancipation",
+    "topics": [
+      "Public Policy",
+      "Geopolitics"
+    ],
+    "fields": [
+      "Political leadership",
+      "Public governance",
+      "History"
+    ]
+  },
+  {
+    "id": "lindner",
+    "name": "Christian Lindner",
+    "sort_name": "Lindner, Christian",
+    "birth_year": 1979,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Germany",
+    "nationalities": [
+      "German"
+    ],
+    "status": "Living",
+    "occupation": "Politician",
+    "known_for": "Free Democratic Party; finance ministry",
+    "topics": [
+      "Public Policy"
+    ],
+    "fields": [
+      "Economic policy",
+      "Public governance",
+      "Fiscal policy"
+    ]
+  },
+  {
+    "id": "lonsdale",
+    "name": "Joe Lonsdale",
+    "sort_name": "Lonsdale, Joe",
+    "birth_year": 1982,
+    "birth_year_approximate": true,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Entrepreneur, investor",
+    "known_for": "Palantir; 8VC; Addepar",
+    "topics": [
+      "Business",
+      "Technology",
+      "Public Policy"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Venture capital",
+      "Investing",
+      "Finance",
+      "Enterprise software",
+      "Innovation policy"
+    ],
+    "birth_year_display": "1982–83"
+  },
+  {
+    "id": "luckey",
+    "name": "Palmer Luckey",
+    "sort_name": "Luckey, Palmer",
+    "birth_year": 1992,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Technology entrepreneur",
+    "known_for": "Oculus; Anduril",
+    "topics": [
+      "Business",
+      "Technology",
+      "Geopolitics"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Hardware",
+      "Defense technology"
+    ]
+  },
+  {
+    "id": "maher",
+    "name": "Bill Maher",
+    "sort_name": "Maher, Bill",
+    "birth_year": 1956,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Comedian, host",
+    "known_for": "Real Time with Bill Maher",
+    "topics": [
+      "Arts & Culture",
+      "Public Policy",
+      "Media & Journalism"
+    ],
+    "fields": [
+      "Comedy",
+      "Political commentary",
+      "Broadcasting"
+    ]
+  },
+  {
+    "id": "malalan",
+    "name": "Demetra Malalan",
+    "sort_name": "Malalan, Demetra",
+    "birth_year": null,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": null,
+    "nationalities": [],
+    "status": "Unknown",
+    "occupation": "Journalist, interviewer",
+    "known_for": "Rai Radio Trst A",
+    "topics": [
+      "Media & Journalism"
+    ],
+    "fields": [
+      "Journalism",
+      "Broadcasting",
+      "Interviewing"
+    ]
+  },
+  {
+    "id": "marchionne",
+    "name": "Sergio Marchionne",
+    "sort_name": "Marchionne, Sergio",
+    "birth_year": 1952,
+    "birth_year_approximate": false,
+    "death_year": 2018,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian",
+      "Canadian"
+    ],
+    "status": "Deceased",
+    "occupation": "Business executive",
+    "known_for": "Fiat Chrysler Automobiles",
+    "topics": [
+      "Business"
+    ],
+    "fields": [
+      "Automotive",
+      "Corporate strategy",
+      "Management"
+    ]
+  },
+  {
+    "id": "marley",
+    "name": "Damian Marley",
+    "sort_name": "Marley, Damian",
+    "birth_year": 1978,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Jamaica",
+    "nationalities": [
+      "Jamaican"
+    ],
+    "status": "Living",
+    "occupation": "Musician",
+    "known_for": "Reggae and dancehall",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Songwriting"
+    ]
+  },
+  {
+    "id": "matiasic",
+    "name": "Paul Matiasic",
+    "sort_name": "Matiasic, Paul",
+    "birth_year": null,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": null,
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Attorney, investor",
+    "known_for": "Maxima Roma; Pallacanestro Trieste",
+    "topics": [
+      "Business",
+      "Sports"
+    ],
+    "fields": [
+      "Sports ownership",
+      "Entrepreneurship",
+      "Law"
+    ]
+  },
+  {
+    "id": "mattei",
+    "name": "Enrico Mattei",
+    "sort_name": "Mattei, Enrico",
+    "birth_year": 1906,
+    "birth_year_approximate": false,
+    "death_year": 1962,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Deceased",
+    "occupation": "Industrialist",
+    "known_for": "Eni",
+    "topics": [
+      "Business",
+      "Public Policy"
+    ],
+    "fields": [
+      "Energy",
+      "Industrial policy",
+      "Entrepreneurship"
+    ]
+  },
+  {
+    "id": "maximilian",
+    "name": "Maximilian I of Mexico",
+    "sort_name": "Maximilian I of Mexico",
+    "birth_year": 1832,
+    "birth_year_approximate": false,
+    "death_year": 1867,
+    "country_of_origin": "Austria",
+    "nationalities": [
+      "Austrian"
+    ],
+    "status": "Deceased",
+    "occupation": "Monarch",
+    "known_for": "Emperor of Mexico; Miramare Castle",
+    "topics": [
+      "Geopolitics",
+      "Arts & Culture"
+    ],
+    "fields": [
+      "History",
+      "Public governance",
+      "Art patronage"
+    ]
+  },
+  {
+    "id": "mcmaster",
+    "name": "H. R. McMaster",
+    "sort_name": "McMaster, H. R.",
+    "birth_year": 1962,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Military officer, author",
+    "known_for": "U.S. National Security Advisor",
+    "topics": [
+      "Geopolitics",
+      "Public Policy"
+    ],
+    "fields": [
+      "National security",
+      "Military history",
+      "Foreign policy"
+    ]
+  },
+  {
+    "id": "merz",
+    "name": "Friedrich Merz",
+    "sort_name": "Merz, Friedrich",
+    "birth_year": 1955,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Germany",
+    "nationalities": [
+      "German"
+    ],
+    "status": "Living",
+    "occupation": "Politician",
+    "known_for": "CDU; German chancellorship",
+    "topics": [
+      "Public Policy",
+      "Geopolitics"
+    ],
+    "fields": [
+      "Economic policy",
+      "Public governance",
+      "Political leadership"
+    ]
+  },
+  {
+    "id": "michaels",
+    "name": "Lorne Michaels",
+    "sort_name": "Michaels, Lorne",
+    "birth_year": 1944,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Canada",
+    "nationalities": [
+      "Canadian",
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Television producer",
+    "known_for": "Saturday Night Live",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Television",
+      "Comedy",
+      "Broadcasting"
+    ]
+  },
+  {
+    "id": "michelangelo",
+    "name": "Michelangelo",
+    "sort_name": "Michelangelo",
+    "birth_year": 1475,
+    "birth_year_approximate": false,
+    "death_year": 1564,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Deceased",
+    "occupation": "Sculptor, painter, architect",
+    "known_for": "David; Sistine Chapel",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Sculpture",
+      "Painting",
+      "Renaissance art",
+      "Architecture"
+    ]
+  },
+  {
+    "id": "moratti",
+    "name": "Angelo Moratti",
+    "sort_name": "Moratti, Angelo",
+    "birth_year": 1963,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Living",
+    "occupation": "Investor, entrepreneur",
+    "known_for": "Angel Capital Management",
+    "topics": [
+      "Business"
+    ],
+    "fields": [
+      "Venture capital",
+      "Investing",
+      "Entrepreneurship",
+      "Finance"
+    ]
+  },
+  {
+    "id": "mozart",
+    "name": "Wolfgang Amadeus Mozart",
+    "sort_name": "Mozart, Wolfgang Amadeus",
+    "birth_year": 1756,
+    "birth_year_approximate": false,
+    "death_year": 1791,
+    "country_of_origin": "Austria",
+    "nationalities": [
+      "Austrian"
+    ],
+    "status": "Deceased",
+    "occupation": "Composer",
+    "known_for": "Classical music and opera",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Classical music",
+      "Opera",
+      "Composition"
+    ]
+  },
+  {
+    "id": "munger",
+    "name": "Charlie Munger",
+    "sort_name": "Munger, Charlie",
+    "birth_year": 1924,
+    "birth_year_approximate": false,
+    "death_year": 2023,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Deceased",
+    "occupation": "Investor",
+    "known_for": "Berkshire Hathaway",
+    "topics": [
+      "Business"
+    ],
+    "fields": [
+      "Investing",
+      "Capital allocation",
+      "Decision-making",
+      "Finance"
+    ]
+  },
+  {
+    "id": "musk",
+    "name": "Elon Musk",
+    "sort_name": "Musk, Elon",
+    "birth_year": 1971,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "South Africa",
+    "nationalities": [
+      "South African",
+      "American",
+      "Canadian"
+    ],
+    "status": "Living",
+    "occupation": "Technology entrepreneur",
+    "known_for": "Tesla; SpaceX",
+    "topics": [
+      "Business",
+      "Technology",
+      "Space"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Space exploration",
+      "Engineering",
+      "Automotive"
+    ]
+  },
+  {
+    "id": "newport",
+    "name": "Cal Newport",
+    "sort_name": "Newport, Cal",
+    "birth_year": 1982,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Computer scientist, author",
+    "known_for": "Deep Work",
+    "topics": [
+      "Technology",
+      "Personal Development"
+    ],
+    "fields": [
+      "Computer science",
+      "Productivity",
+      "Personal development"
+    ]
+  },
+  {
+    "id": "obama",
+    "name": "Barack Obama",
+    "sort_name": "Obama, Barack",
+    "birth_year": 1961,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Statesman",
+    "known_for": "44th U.S. president",
+    "topics": [
+      "Public Policy",
+      "Geopolitics"
+    ],
+    "fields": [
+      "Political leadership",
+      "Public governance",
+      "Diplomacy"
+    ]
+  },
+  {
+    "id": "oliver",
+    "name": "John Oliver",
+    "sort_name": "Oliver, John",
+    "birth_year": 1977,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United Kingdom",
+    "nationalities": [
+      "British",
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Comedian, host",
+    "known_for": "Last Week Tonight",
+    "topics": [
+      "Arts & Culture",
+      "Public Policy",
+      "Media & Journalism"
+    ],
+    "fields": [
+      "Comedy",
+      "Political commentary",
+      "Television"
+    ]
+  },
+  {
+    "id": "page",
+    "name": "Larry Page",
+    "sort_name": "Page, Larry",
+    "birth_year": 1973,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Technology entrepreneur",
+    "known_for": "Google",
+    "topics": [
+      "Business",
+      "Technology"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Computer science",
+      "Software"
+    ]
+  },
+  {
+    "id": "palihapitiya",
+    "name": "Chamath Palihapitiya",
+    "sort_name": "Palihapitiya, Chamath",
+    "birth_year": 1976,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Sri Lanka",
+    "nationalities": [
+      "Canadian",
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Investor, entrepreneur",
+    "known_for": "Social Capital; All-In Podcast",
+    "topics": [
+      "Business",
+      "Technology",
+      "Media & Journalism"
+    ],
+    "fields": [
+      "Venture capital",
+      "Investing",
+      "Entrepreneurship",
+      "Podcasting",
+      "Finance"
+    ]
+  },
+  {
+    "id": "patuanelli",
+    "name": "Stefano Patuanelli",
+    "sort_name": "Patuanelli, Stefano",
+    "birth_year": 1974,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Living",
+    "occupation": "Politician",
+    "known_for": "Italian Senate; economic development ministry",
+    "topics": [
+      "Public Policy"
+    ],
+    "fields": [
+      "Industrial policy",
+      "Agriculture",
+      "Public governance"
+    ]
+  },
+  {
+    "id": "pavarotti",
+    "name": "Luciano Pavarotti",
+    "sort_name": "Pavarotti, Luciano",
+    "birth_year": 1935,
+    "birth_year_approximate": false,
+    "death_year": 2007,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Deceased",
+    "occupation": "Operatic tenor",
+    "known_for": "Opera and vocal performance",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Opera",
+      "Vocal performance"
+    ]
+  },
+  {
+    "id": "picasso",
+    "name": "Pablo Picasso",
+    "sort_name": "Picasso, Pablo",
+    "birth_year": 1881,
+    "birth_year_approximate": false,
+    "death_year": 1973,
+    "country_of_origin": "Spain",
+    "nationalities": [
+      "Spanish"
+    ],
+    "status": "Deceased",
+    "occupation": "Painter, sculptor",
+    "known_for": "Cubism; Guernica",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Painting",
+      "Sculpture",
+      "Fine art"
+    ]
+  },
+  {
+    "id": "elvis",
+    "name": "Elvis Presley",
+    "sort_name": "Presley, Elvis",
+    "birth_year": 1935,
+    "birth_year_approximate": false,
+    "death_year": 1977,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Deceased",
+    "occupation": "Singer, actor",
+    "known_for": "Rock and roll",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Rock music",
+      "Acting"
+    ]
+  },
+  {
+    "id": "profumo",
+    "name": "Francesco Profumo",
+    "sort_name": "Profumo, Francesco",
+    "birth_year": 1953,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Living",
+    "occupation": "Engineer, academic",
+    "known_for": "Italian research and education ministry",
+    "topics": [
+      "Public Policy",
+      "Technology"
+    ],
+    "fields": [
+      "Education",
+      "Innovation policy",
+      "Engineering"
+    ]
+  },
+  {
+    "id": "puccini",
+    "name": "Giacomo Puccini",
+    "sort_name": "Puccini, Giacomo",
+    "birth_year": 1858,
+    "birth_year_approximate": false,
+    "death_year": 1924,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Deceased",
+    "occupation": "Composer",
+    "known_for": "Tosca; Turandot",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Opera",
+      "Composition"
+    ]
+  },
+  {
+    "id": "pugin",
+    "name": "Augustus Welby Northmore Pugin",
+    "sort_name": "Pugin, Augustus Welby Northmore",
+    "birth_year": 1812,
+    "birth_year_approximate": false,
+    "death_year": 1852,
+    "country_of_origin": "United Kingdom",
+    "nationalities": [
+      "British"
+    ],
+    "status": "Deceased",
+    "occupation": "Architect, designer",
+    "known_for": "Palace of Westminster",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Architecture",
+      "Urban design"
+    ]
+  },
+  {
+    "id": "raphael",
+    "name": "Raphael",
+    "sort_name": "Raphael",
+    "birth_year": 1483,
+    "birth_year_approximate": false,
+    "death_year": 1520,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Deceased",
+    "occupation": "Painter, architect",
+    "known_for": "The School of Athens",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Painting",
+      "Architecture",
+      "Renaissance art"
+    ]
+  },
+  {
+    "id": "ravikant",
+    "name": "Naval Ravikant",
+    "sort_name": "Ravikant, Naval",
+    "birth_year": 1974,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "India",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Investor, entrepreneur",
+    "known_for": "AngelList; wealth creation post",
+    "topics": [
+      "Business",
+      "Technology"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Venture capital",
+      "Investing",
+      "Finance"
+    ]
+  },
+  {
+    "id": "raz",
+    "name": "Tahl Raz",
+    "sort_name": "Raz, Tahl",
+    "birth_year": null,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": null,
+    "nationalities": [],
+    "status": "Living",
+    "occupation": "Journalist, author",
+    "known_for": "Never Split the Difference",
+    "topics": [
+      "Business",
+      "Media & Journalism"
+    ],
+    "fields": [
+      "Journalism",
+      "Writing",
+      "Management"
+    ]
+  },
+  {
+    "id": "reagan",
+    "name": "Ronald Reagan",
+    "sort_name": "Reagan, Ronald",
+    "birth_year": 1911,
+    "birth_year_approximate": false,
+    "death_year": 2004,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Deceased",
+    "occupation": "Statesman, actor",
+    "known_for": "40th U.S. president",
+    "topics": [
+      "Public Policy",
+      "Geopolitics"
+    ],
+    "fields": [
+      "Political leadership",
+      "Public governance",
+      "Foreign policy"
+    ]
+  },
+  {
+    "id": "redban",
+    "name": "Brian Redban",
+    "sort_name": "Redban, Brian",
+    "birth_year": 1974,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Comedian, producer",
+    "known_for": "Kill Tony",
+    "topics": [
+      "Arts & Culture",
+      "Media & Journalism"
+    ],
+    "fields": [
+      "Comedy",
+      "Podcasting"
+    ]
+  },
+  {
+    "id": "ritchie",
+    "name": "Guy Ritchie",
+    "sort_name": "Ritchie, Guy",
+    "birth_year": 1968,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United Kingdom",
+    "nationalities": [
+      "British"
+    ],
+    "status": "Living",
+    "occupation": "Film director",
+    "known_for": "Sherlock Holmes",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Film",
+      "Directing",
+      "Screenwriting"
+    ]
+  },
+  {
+    "id": "roosevelt",
+    "name": "Theodore Roosevelt",
+    "sort_name": "Roosevelt, Theodore",
+    "birth_year": 1858,
+    "birth_year_approximate": false,
+    "death_year": 1919,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Deceased",
+    "occupation": "Statesman",
+    "known_for": "26th U.S. president; conservation",
+    "topics": [
+      "Public Policy",
+      "Climate & Nature",
+      "Geopolitics"
+    ],
+    "fields": [
+      "Political leadership",
+      "Conservation",
+      "Public governance"
+    ]
+  },
+  {
+    "id": "ross",
+    "name": "Alec Ross",
+    "sort_name": "Ross, Alec",
+    "birth_year": 1971,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Author, innovation adviser",
+    "known_for": "The Italian Dream; innovation policy",
+    "topics": [
+      "Business",
+      "Technology",
+      "Public Policy",
+      "Geopolitics"
+    ],
+    "fields": [
+      "Innovation policy",
+      "Technology",
+      "Foreign policy"
+    ]
+  },
+  {
+    "id": "rick-ross",
+    "name": "Rick Ross",
+    "sort_name": "Ross, Rick",
+    "birth_year": 1976,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Rapper, entrepreneur",
+    "known_for": "Maybach Music Group",
+    "topics": [
+      "Arts & Culture",
+      "Business"
+    ],
+    "fields": [
+      "Music",
+      "Hip-hop",
+      "Entrepreneurship"
+    ]
+  },
+  {
+    "id": "vasco-rossi",
+    "name": "Vasco Rossi",
+    "sort_name": "Rossi, Vasco",
+    "birth_year": 1952,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Living",
+    "occupation": "Singer-songwriter",
+    "known_for": "Italian rock",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Rock music",
+      "Songwriting"
+    ]
+  },
+  {
+    "id": "rossini",
+    "name": "Gioachino Rossini",
+    "sort_name": "Rossini, Gioachino",
+    "birth_year": 1792,
+    "birth_year_approximate": false,
+    "death_year": 1868,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Deceased",
+    "occupation": "Composer",
+    "known_for": "William Tell; The Barber of Seville",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Opera",
+      "Composition"
+    ]
+  },
+  {
+    "id": "rozes",
+    "name": "ROZES",
+    "sort_name": "ROZES",
+    "birth_year": 1993,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Singer-songwriter",
+    "known_for": "Roses with The Chainsmokers",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Songwriting"
+    ]
+  },
+  {
+    "id": "sacks",
+    "name": "David Sacks",
+    "sort_name": "Sacks, David",
+    "birth_year": 1972,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "South Africa",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Entrepreneur, investor",
+    "known_for": "Yammer; All-In Podcast",
+    "topics": [
+      "Business",
+      "Technology",
+      "Public Policy",
+      "Media & Journalism"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Software",
+      "Venture capital",
+      "Podcasting",
+      "Investing",
+      "Finance"
+    ]
+  },
+  {
+    "id": "schroeder",
+    "name": "Alice Schroeder",
+    "sort_name": "Schroeder, Alice",
+    "birth_year": 1956,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Author, financial analyst",
+    "known_for": "The Snowball",
+    "topics": [
+      "Business",
+      "Media & Journalism"
+    ],
+    "fields": [
+      "Investing",
+      "Finance",
+      "Biography"
+    ]
+  },
+  {
+    "id": "schur",
+    "name": "Michael Schur",
+    "sort_name": "Schur, Michael",
+    "birth_year": 1975,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Writer, producer",
+    "known_for": "Parks and Recreation",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Television",
+      "Comedy",
+      "Screenwriting"
+    ]
+  },
+  {
+    "id": "schwarzman",
+    "name": "Stephen A. Schwarzman",
+    "sort_name": "Schwarzman, Stephen A.",
+    "birth_year": 1947,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Investor, executive",
+    "known_for": "Blackstone",
+    "topics": [
+      "Business"
+    ],
+    "fields": [
+      "Private equity",
+      "Investing",
+      "Management",
+      "Finance"
+    ]
+  },
+  {
+    "id": "sexton",
+    "name": "James Sexton",
+    "sort_name": "Sexton, James",
+    "birth_year": 1972,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Attorney, author",
+    "known_for": "Marriage and relationship books",
+    "topics": [
+      "Personal Development"
+    ],
+    "fields": [
+      "Law",
+      "Relationships",
+      "Communication"
+    ]
+  },
+  {
+    "id": "simons",
+    "name": "Jim Simons",
+    "sort_name": "Simons, Jim",
+    "birth_year": 1938,
+    "birth_year_approximate": false,
+    "death_year": 2024,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Deceased",
+    "occupation": "Mathematician, investor",
+    "known_for": "Renaissance Technologies",
+    "topics": [
+      "Business",
+      "Technology"
+    ],
+    "fields": [
+      "Mathematics",
+      "Quantitative investing",
+      "Philanthropy",
+      "Investing",
+      "Finance"
+    ]
+  },
+  {
+    "id": "sinatra",
+    "name": "Frank Sinatra",
+    "sort_name": "Sinatra, Frank",
+    "birth_year": 1915,
+    "birth_year_approximate": false,
+    "death_year": 1998,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Deceased",
+    "occupation": "Singer, actor",
+    "known_for": "Popular music and film",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Vocal performance",
+      "Acting"
+    ]
+  },
+  {
+    "id": "smetana",
+    "name": "Bedřich Smetana",
+    "sort_name": "Smetana, Bedřich",
+    "birth_year": 1824,
+    "birth_year_approximate": false,
+    "death_year": 1884,
+    "country_of_origin": "Czechia",
+    "nationalities": [
+      "Czech"
+    ],
+    "status": "Deceased",
+    "occupation": "Composer",
+    "known_for": "Má vlast",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Classical music",
+      "Composition"
+    ]
+  },
+  {
+    "id": "spielberg",
+    "name": "Steven Spielberg",
+    "sort_name": "Spielberg, Steven",
+    "birth_year": 1946,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Film director, producer",
+    "known_for": "Saving Private Ryan",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Film",
+      "Directing",
+      "Television"
+    ]
+  },
+  {
+    "id": "steindl",
+    "name": "Imre Steindl",
+    "sort_name": "Steindl, Imre",
+    "birth_year": 1839,
+    "birth_year_approximate": false,
+    "death_year": 1902,
+    "country_of_origin": "Hungary",
+    "nationalities": [
+      "Hungarian"
+    ],
+    "status": "Deceased",
+    "occupation": "Architect",
+    "known_for": "Hungarian Parliament Building",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Architecture",
+      "Urban design"
+    ]
+  },
+  {
+    "id": "stewart",
+    "name": "Jon Stewart",
+    "sort_name": "Stewart, Jon",
+    "birth_year": 1962,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Comedian, host",
+    "known_for": "The Daily Show",
+    "topics": [
+      "Arts & Culture",
+      "Public Policy",
+      "Media & Journalism"
+    ],
+    "fields": [
+      "Comedy",
+      "Political commentary",
+      "Broadcasting"
+    ]
+  },
+  {
+    "id": "thornton",
+    "name": "William Thornton",
+    "sort_name": "Thornton, William",
+    "birth_year": 1759,
+    "birth_year_approximate": false,
+    "death_year": 1828,
+    "country_of_origin": "British Virgin Islands",
+    "nationalities": [
+      "American",
+      "British"
+    ],
+    "status": "Deceased",
+    "occupation": "Architect, physician",
+    "known_for": "United States Capitol",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Architecture",
+      "Urban design"
+    ]
+  },
+  {
+    "id": "turner",
+    "name": "J. M. W. Turner",
+    "sort_name": "Turner, J. M. W.",
+    "birth_year": 1775,
+    "birth_year_approximate": false,
+    "death_year": 1851,
+    "country_of_origin": "United Kingdom",
+    "nationalities": [
+      "British"
+    ],
+    "status": "Deceased",
+    "occupation": "Painter",
+    "known_for": "The Fighting Temeraire",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Painting",
+      "Fine art"
+    ]
+  },
+  {
+    "id": "vivaldi",
+    "name": "Antonio Vivaldi",
+    "sort_name": "Vivaldi, Antonio",
+    "birth_year": 1678,
+    "birth_year_approximate": false,
+    "death_year": 1741,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Deceased",
+    "occupation": "Composer, violinist",
+    "known_for": "The Four Seasons",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Classical music",
+      "Composition"
+    ]
+  },
+  {
+    "id": "voss",
+    "name": "Chris Voss",
+    "sort_name": "Voss, Chris",
+    "birth_year": 1957,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Negotiation adviser, author",
+    "known_for": "Never Split the Difference",
+    "topics": [
+      "Business",
+      "Personal Development"
+    ],
+    "fields": [
+      "Negotiation",
+      "Communication",
+      "Management"
+    ]
+  },
+  {
+    "id": "walter",
+    "name": "Mark Walter",
+    "sort_name": "Walter, Mark",
+    "birth_year": 1960,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Investor, sports owner",
+    "known_for": "Guggenheim Partners; Los Angeles Dodgers",
+    "topics": [
+      "Business",
+      "Sports"
+    ],
+    "fields": [
+      "Investing",
+      "Sports ownership",
+      "Management",
+      "Finance"
+    ]
+  },
+  {
+    "id": "walter-thomas",
+    "name": "Thomas U. Walter",
+    "sort_name": "Walter, Thomas U.",
+    "birth_year": 1804,
+    "birth_year_approximate": false,
+    "death_year": 1887,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Deceased",
+    "occupation": "Architect",
+    "known_for": "United States Capitol dome",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Architecture",
+      "Engineering"
+    ]
+  },
+  {
+    "id": "west",
+    "name": "Kanye West",
+    "sort_name": "West, Kanye",
+    "birth_year": 1977,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United States",
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Rapper, producer",
+    "known_for": "Hip-hop production and albums",
+    "topics": [
+      "Arts & Culture"
+    ],
+    "fields": [
+      "Music",
+      "Hip-hop",
+      "Music production"
+    ]
+  },
+  {
+    "id": "whalen",
+    "name": "Bill Whalen",
+    "sort_name": "Whalen, Bill",
+    "birth_year": null,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": null,
+    "nationalities": [
+      "American"
+    ],
+    "status": "Living",
+    "occupation": "Political analyst, host",
+    "known_for": "GoodFellows; Hoover Institution",
+    "topics": [
+      "Public Policy",
+      "Media & Journalism"
+    ],
+    "fields": [
+      "Political commentary",
+      "Public governance",
+      "Podcasting"
+    ]
+  },
+  {
+    "id": "williamson",
+    "name": "Chris Williamson",
+    "sort_name": "Williamson, Chris",
+    "birth_year": 1988,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "United Kingdom",
+    "nationalities": [
+      "British"
+    ],
+    "status": "Living",
+    "occupation": "Podcaster",
+    "known_for": "Modern Wisdom",
+    "topics": [
+      "Personal Development",
+      "Media & Journalism",
+      "Healthspan"
+    ],
+    "fields": [
+      "Podcasting",
+      "Personal development",
+      "Interviewing"
+    ]
+  },
+  {
+    "id": "zelenskyy",
+    "name": "Volodymyr Zelenskyy",
+    "sort_name": "Zelenskyy, Volodymyr",
+    "birth_year": 1978,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Ukraine",
+    "nationalities": [
+      "Ukrainian"
+    ],
+    "status": "Living",
+    "occupation": "President",
+    "known_for": "Ukraine's wartime leadership",
+    "topics": [
+      "Public Policy",
+      "Geopolitics"
+    ],
+    "fields": [
+      "Political leadership",
+      "National security",
+      "Diplomacy"
+    ]
+  },
+  {
+    "id": "zorzetto",
+    "name": "Andrea Zorzetto",
+    "sort_name": "Zorzetto, Andrea",
+    "birth_year": null,
+    "birth_year_approximate": false,
+    "death_year": null,
+    "country_of_origin": "Italy",
+    "nationalities": [
+      "Italian"
+    ],
+    "status": "Living",
+    "occupation": "Technology entrepreneur",
+    "known_for": "Cato; Plug and Play Italy",
+    "topics": [
+      "Business",
+      "Technology"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Artificial intelligence",
+      "Startup ecosystems"
+    ]
+  }
+]

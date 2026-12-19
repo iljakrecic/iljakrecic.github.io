@@ -1,0 +1,693 @@
+[
+  {
+    "id": "the-snowball",
+    "title": "The Snowball: Warren Buffett and the Business of Life",
+    "author": "Alice Schroeder",
+    "publication_date": "2008",
+    "display_meta": "Alice Schroeder · 2008",
+    "type": "Book",
+    "learning_category": "books",
+    "description": "A biography tracing Buffett’s life, investing career, relationships, and approach to business.",
+    "url": "https://www.penguinrandomhouse.com/books/162310/the-snowball-by-alice-schroeder/9780553805093/",
+    "link_label": "Publisher",
+    "topics": [
+      "Business"
+    ],
+    "fields": [
+      "Finance",
+      "Investing",
+      "Business History"
+    ],
+    "geography": [
+      "United States"
+    ],
+    "tags": [
+      "Capital Allocation",
+      "Biography"
+    ],
+    "people": [
+      "buffett",
+      "schroeder"
+    ]
+  },
+  {
+    "id": "never-split-the-difference",
+    "title": "Never Split the Difference: Negotiating as If Your Life Depended on It",
+    "author": "Chris Voss with Tahl Raz",
+    "publication_date": "2016",
+    "display_meta": "Chris Voss with Tahl Raz · 2016",
+    "type": "Book",
+    "learning_category": "books",
+    "description": "A practical approach to negotiation, tactical empathy, active listening, and resolving difficult conversations, drawing on Voss’s experience as an FBI hostage negotiator.",
+    "url": "https://www.penguin.co.uk/books/431574/never-split-the-difference-by-chris-voss-and-tahl-raz/9781847941497",
+    "link_label": "Publisher",
+    "topics": [
+      "Business"
+    ],
+    "fields": [
+      "Negotiation",
+      "Communication"
+    ],
+    "geography": [],
+    "tags": [
+      "Tactical Empathy",
+      "Active Listening"
+    ],
+    "people": [
+      "voss",
+      "raz"
+    ]
+  },
+  {
+    "id": "principles-life-and-work",
+    "title": "Principles: Life and Work",
+    "author": "Ray Dalio",
+    "publication_date": "2017",
+    "display_meta": "Ray Dalio · 2017",
+    "type": "Book",
+    "learning_category": "books",
+    "description": "Dalio’s framework for decision-making, personal development, management, and organizational culture.",
+    "url": "https://www.simonandschuster.com/books/Principles/Ray-Dalio/Principles/9781501124020",
+    "link_label": "Publisher",
+    "topics": [
+      "Business"
+    ],
+    "fields": [
+      "Management",
+      "Decision-Making"
+    ],
+    "geography": [],
+    "tags": [
+      "Organizational Culture",
+      "Personal Development"
+    ],
+    "people": [
+      "dalio"
+    ]
+  },
+  {
+    "id": "shut-up-and-listen",
+    "title": "Shut Up and Listen!: Hard Business Truths That Will Help You Succeed",
+    "author": "Tilman Fertitta",
+    "publication_date": "2019",
+    "display_meta": "Tilman Fertitta · 2019",
+    "type": "Book",
+    "learning_category": "books",
+    "description": "Practical lessons on entrepreneurship, customer service, financial discipline, and business growth drawn from Fertitta’s experience building his hospitality and entertainment businesses.",
+    "url": "https://www.tilmanfertitta.com/featuring/shut-up-and-listen/",
+    "link_label": "Author’s website",
+    "topics": [
+      "Business"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Management"
+    ],
+    "geography": [],
+    "tags": [
+      "Customer Service",
+      "Financial Discipline"
+    ],
+    "people": [
+      "fertitta"
+    ]
+  },
+  {
+    "id": "what-it-takes",
+    "title": "What It Takes: Lessons in the Pursuit of Excellence",
+    "author": "Stephen A. Schwarzman",
+    "publication_date": "2019",
+    "display_meta": "Stephen A. Schwarzman · 2019",
+    "type": "Book",
+    "learning_category": "books",
+    "description": "Schwarzman’s reflections on entrepreneurship, leadership, investing, and building Blackstone.",
+    "url": "https://www.simonandschuster.com/books/What-It-Takes/Stephen-A-Schwarzman/9781501158148",
+    "link_label": "Publisher",
+    "topics": [
+      "Business"
+    ],
+    "fields": [
+      "Finance",
+      "Entrepreneurship",
+      "Leadership"
+    ],
+    "geography": [
+      "United States"
+    ],
+    "tags": [
+      "Private Equity",
+      "Excellence"
+    ],
+    "people": [
+      "schwarzman"
+    ]
+  },
+  {
+    "id": "principles-changing-world-order-book",
+    "title": "Principles for Dealing with the Changing World Order: Why Nations Succeed and Fail",
+    "author": "Ray Dalio",
+    "publication_date": "2021",
+    "display_meta": "Ray Dalio · 2021",
+    "type": "Book",
+    "learning_category": "books",
+    "description": "An exploration of historical cycles, economic power, debt, and the rise and decline of great powers.",
+    "url": "https://www.simonandschuster.com/books/Principles-for-Dealing-with-the-Changing-World-Order/Ray-Dalio/Principles/9781982160272",
+    "link_label": "Publisher",
+    "topics": [
+      "Business",
+      "Geopolitics",
+      "Public Policy"
+    ],
+    "fields": [
+      "Economics",
+      "Finance",
+      "History"
+    ],
+    "geography": [
+      "Global"
+    ],
+    "tags": [
+      "Debt Cycles",
+      "Great Powers"
+    ],
+    "people": [
+      "dalio"
+    ]
+  },
+  {
+    "id": "the-italian-dream",
+    "title": "The Italian Dream. Riprendersi il futuro",
+    "author": "Alec Ross",
+    "publication_date": "2026-05-26",
+    "display_meta": "Alec Ross · 2026",
+    "type": "Book",
+    "learning_category": "books",
+    "description": "A reflection on Italy’s potential to build a more ambitious future, combining its cultural and entrepreneurial strengths with innovation, generational renewal, and institutional change.",
+    "url": "https://www.feltrinellieditore.it/opera/the-italian-dream/",
+    "link_label": "Publisher",
+    "publisher": "Giangiacomo Feltrinelli Editore",
+    "isbn": "9788807175633",
+    "language": "Italian",
+    "topics": [
+      "Business",
+      "Technology",
+      "Public Policy"
+    ],
+    "fields": [
+      "Economics",
+      "Industrial Policy",
+      "Entrepreneurship"
+    ],
+    "geography": [
+      "Italy"
+    ],
+    "tags": [
+      "Competitiveness",
+      "Innovation",
+      "Institutional Reform"
+    ],
+    "people": [
+      "ross"
+    ],
+    "title_translation": "The Italian Dream: Reclaiming the Future"
+  },
+  {
+    "id": "formula-1-drive-to-survive",
+    "title": "Formula 1: Drive to Survive",
+    "author": "",
+    "publication_date": "2019",
+    "display_meta": "2019 · Netflix · Documentary series",
+    "type": "Documentary series",
+    "learning_category": "documentaries",
+    "description": "A behind-the-scenes look at Formula 1 drivers, teams, and the competitive dynamics of the championship.",
+    "url": "https://www.netflix.com/title/80204890",
+    "link_label": "Netflix",
+    "topics": [
+      "Sports",
+      "Business"
+    ],
+    "fields": [
+      "Motorsport",
+      "Sports Management"
+    ],
+    "geography": [
+      "Global"
+    ],
+    "tags": [
+      "Formula 1",
+      "Competition"
+    ],
+    "people": [],
+    "platform": "Netflix"
+  },
+  {
+    "id": "the-american-experiment",
+    "title": "The American Experiment",
+    "author": "",
+    "publication_date": "2026",
+    "display_meta": "2026 · Netflix · Documentary series",
+    "type": "Documentary series",
+    "learning_category": "documentaries",
+    "description": "The founding of the United States, the American Revolution, and the emergence of its constitutional system.",
+    "url": "https://www.netflix.com/title/81930567",
+    "link_label": "Netflix",
+    "topics": [
+      "Geopolitics",
+      "Public Policy"
+    ],
+    "fields": [
+      "History",
+      "Political Science"
+    ],
+    "geography": [
+      "United States"
+    ],
+    "tags": [
+      "American Revolution",
+      "Constitutional Government"
+    ],
+    "people": [],
+    "platform": "Netflix"
+  },
+  {
+    "id": "principled-perspectives",
+    "title": "Principled Perspectives",
+    "author": "Ray Dalio",
+    "publication_date": null,
+    "display_meta": "Ray Dalio",
+    "type": "Newsletter",
+    "learning_category": "newsletters-substacks",
+    "description": "Perspectives on macroeconomics, markets, geopolitics, and principles for life and work.",
+    "url": "https://raydalio.substack.com/",
+    "link_label": "Substack",
+    "topics": [
+      "Business",
+      "Geopolitics",
+      "Public Policy"
+    ],
+    "fields": [
+      "Economics",
+      "Finance",
+      "Decision-Making"
+    ],
+    "geography": [
+      "Global"
+    ],
+    "tags": [
+      "Macroeconomics",
+      "Markets"
+    ],
+    "people": [
+      "dalio"
+    ]
+  },
+  {
+    "id": "its-time-for-builders",
+    "title": "It's time for builders",
+    "author": "Andrea Zorzetto",
+    "publication_date": null,
+    "display_meta": "Andrea Zorzetto",
+    "type": "Newsletter",
+    "learning_category": "newsletters-substacks",
+    "description": "Firsthand reflections on entrepreneurship, building a startup in Italy, and the practical challenges of developing and growing a business.",
+    "url": "https://andreazorzetto.substack.com/",
+    "link_label": "Substack",
+    "topics": [
+      "Business",
+      "Technology"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Innovation"
+    ],
+    "geography": [
+      "Italy"
+    ],
+    "tags": [
+      "Startups",
+      "Business Building"
+    ],
+    "people": [
+      "zorzetto"
+    ]
+  },
+  {
+    "id": "all-in-podcast",
+    "title": "All-In Podcast",
+    "author": "Chamath Palihapitiya, Jason Calacanis, David Sacks, and David Friedberg",
+    "publication_date": null,
+    "display_meta": "Chamath Palihapitiya, Jason Calacanis, David Sacks, and David Friedberg",
+    "type": "Podcast",
+    "learning_category": "podcasts",
+    "description": "Discussions of technology, business, investing, politics, and current events.",
+    "url": "https://allin.com/about",
+    "link_label": "Official podcast",
+    "topics": [
+      "Business",
+      "Technology",
+      "Public Policy"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Finance",
+      "Public Policy"
+    ],
+    "geography": [
+      "United States",
+      "Global"
+    ],
+    "tags": [
+      "Venture Capital",
+      "Markets"
+    ],
+    "people": [
+      "calacanis",
+      "palihapitiya",
+      "sacks",
+      "friedberg"
+    ]
+  },
+  {
+    "id": "goodfellows",
+    "title": "GoodFellows",
+    "author": "Hoover Institution · John Cochrane, Niall Ferguson, H. R. McMaster, and Bill Whalen",
+    "publication_date": null,
+    "display_meta": "Hoover Institution · John Cochrane, Niall Ferguson, H. R. McMaster, and Bill Whalen",
+    "type": "Podcast",
+    "learning_category": "podcasts",
+    "description": "Conversations on economics, history, geopolitics, and public policy.",
+    "url": "https://www.hoover.org/plus/shows/goodfellows",
+    "link_label": "Official podcast",
+    "topics": [
+      "Public Policy",
+      "Geopolitics"
+    ],
+    "fields": [
+      "Economics",
+      "History",
+      "Political Science"
+    ],
+    "geography": [
+      "Global"
+    ],
+    "tags": [
+      "International Relations",
+      "Economic Policy"
+    ],
+    "people": [
+      "cochrane",
+      "ferguson",
+      "mcmaster",
+      "whalen"
+    ]
+  },
+  {
+    "id": "huberman-lab",
+    "title": "Huberman Lab",
+    "author": "Andrew Huberman",
+    "publication_date": null,
+    "display_meta": "Andrew Huberman",
+    "type": "Podcast",
+    "learning_category": "podcasts",
+    "description": "Discussions of neuroscience, human biology, and health-related science.",
+    "url": "https://www.hubermanlab.com/podcast",
+    "link_label": "Official podcast",
+    "topics": [
+      "Healthspan"
+    ],
+    "fields": [
+      "Neuroscience",
+      "Human Physiology"
+    ],
+    "geography": [],
+    "tags": [
+      "Sleep",
+      "Neuroplasticity"
+    ],
+    "people": [
+      "huberman"
+    ]
+  },
+  {
+    "id": "lex-fridman-podcast",
+    "title": "Lex Fridman Podcast",
+    "author": "Lex Fridman",
+    "publication_date": null,
+    "display_meta": "Lex Fridman",
+    "type": "Podcast",
+    "learning_category": "podcasts",
+    "description": "Long-form interviews on science, technology, politics, philosophy, and human experience.",
+    "url": "https://www.lexfridman.com/podcast",
+    "link_label": "Official podcast",
+    "topics": [
+      "Technology",
+      "Geopolitics"
+    ],
+    "fields": [
+      "Computer Science",
+      "Philosophy",
+      "Political Science"
+    ],
+    "geography": [
+      "Global"
+    ],
+    "tags": [
+      "Artificial Intelligence",
+      "Interviews"
+    ],
+    "people": [
+      "fridman"
+    ]
+  },
+  {
+    "id": "modern-wisdom",
+    "title": "Modern Wisdom",
+    "author": "Chris Williamson",
+    "publication_date": null,
+    "display_meta": "Chris Williamson",
+    "type": "Podcast",
+    "learning_category": "podcasts",
+    "description": "Long-form interviews exploring psychology, culture, science, and personal development.",
+    "url": "https://chriswillx.com/",
+    "link_label": "Official podcast",
+    "topics": [
+      "Healthspan",
+      "Public Policy"
+    ],
+    "fields": [
+      "Psychology",
+      "Sociology"
+    ],
+    "geography": [],
+    "tags": [
+      "Personal Development",
+      "Culture"
+    ],
+    "people": [
+      "williamson"
+    ]
+  },
+  {
+    "id": "the-diary-of-a-ceo",
+    "title": "The Diary of a CEO",
+    "author": "Steven Bartlett",
+    "publication_date": null,
+    "display_meta": "Steven Bartlett",
+    "type": "Podcast",
+    "learning_category": "podcasts",
+    "description": "Long-form conversations with entrepreneurs, researchers, and other public figures.",
+    "url": "https://stevenbartlett.com/doac",
+    "link_label": "Official podcast",
+    "topics": [
+      "Business",
+      "Healthspan"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Psychology"
+    ],
+    "geography": [],
+    "tags": [
+      "Leadership",
+      "Personal Development"
+    ],
+    "people": [
+      "bartlett"
+    ]
+  },
+  {
+    "id": "the-real-eisman-playbook",
+    "title": "The Real Eisman Playbook",
+    "author": "Steve Eisman",
+    "publication_date": null,
+    "display_meta": "Steve Eisman",
+    "type": "Podcast",
+    "learning_category": "podcasts",
+    "description": "Conversations and analysis on financial markets, businesses, investing, and the global economy.",
+    "url": "https://www.youtube.com/@RealEismanPlaybook",
+    "link_label": "Official podcast",
+    "topics": [
+      "Business",
+      "Public Policy"
+    ],
+    "fields": [
+      "Finance",
+      "Economics"
+    ],
+    "geography": [
+      "Global"
+    ],
+    "tags": [
+      "Financial Markets",
+      "Investing"
+    ],
+    "people": [
+      "eisman"
+    ]
+  },
+  {
+    "id": "how-the-economic-machine-works",
+    "title": "How the Economic Machine Works",
+    "author": "Ray Dalio",
+    "publication_date": "2013",
+    "display_meta": "Ray Dalio · 2013",
+    "type": "Video",
+    "learning_category": "videos",
+    "description": "An animated explanation of Dalio’s economic framework, covering productivity, credit, interest rates, and short- and long-term debt cycles.",
+    "url": "https://www.youtube.com/watch?v=PHe0bXAIuk0",
+    "link_label": "YouTube",
+    "topics": [
+      "Business",
+      "Public Policy"
+    ],
+    "fields": [
+      "Economics",
+      "Finance"
+    ],
+    "geography": [
+      "Global"
+    ],
+    "tags": [
+      "Credit",
+      "Productivity",
+      "Debt Cycles"
+    ],
+    "people": [
+      "dalio"
+    ]
+  },
+  {
+    "id": "principles-changing-world-order-video",
+    "title": "Principles for Dealing with the Changing World Order",
+    "author": "Ray Dalio",
+    "publication_date": "2022",
+    "display_meta": "Ray Dalio · 2022",
+    "type": "Video",
+    "learning_category": "videos",
+    "description": "An animated overview of Dalio’s framework for understanding the rise and decline of great powers, debt cycles, and shifts in the global order.",
+    "url": "https://www.youtube.com/watch?v=xguam0TKMw8",
+    "link_label": "YouTube",
+    "topics": [
+      "Geopolitics",
+      "Public Policy",
+      "Business"
+    ],
+    "fields": [
+      "Economics",
+      "History"
+    ],
+    "geography": [
+      "Global"
+    ],
+    "tags": [
+      "Great Powers",
+      "Debt Cycles"
+    ],
+    "people": [
+      "dalio"
+    ]
+  },
+  {
+    "id": "how-to-get-rich",
+    "title": "How to Get Rich (without getting lucky)",
+    "author": "Naval Ravikant",
+    "publication_date": "2018-05-31",
+    "display_meta": "Naval Ravikant · 2018",
+    "type": "Post",
+    "learning_category": "posts-threads",
+    "description": "A series of posts exploring how specific knowledge, ownership, leverage, and long-term relationships contribute to wealth creation.",
+    "url": "https://x.com/naval/status/1002103360646823936",
+    "link_label": "Original post on X",
+    "topics": [
+      "Business"
+    ],
+    "fields": [
+      "Entrepreneurship",
+      "Investing",
+      "Wealth Creation"
+    ],
+    "geography": [],
+    "tags": [
+      "Specific Knowledge",
+      "Leverage",
+      "Ownership"
+    ],
+    "people": [
+      "ravikant"
+    ],
+    "x_thread": {
+      "post_ids": [
+        "1002103360646823936",
+        "1002103497725173760",
+        "1002103559276478464",
+        "1002103627387813888",
+        "1002103670400417792",
+        "1002103723848450049",
+        "1002103770518441989",
+        "1002103832879419392",
+        "1002103908947263488",
+        "1002103969781448704",
+        "1002104083694501890",
+        "1002104154737684480",
+        "1002104865919664128",
+        "1002104947624722433",
+        "1002105081855016961",
+        "1002105148733206528",
+        "1002105194170085376",
+        "1002105243767787520",
+        "1002105652792066048",
+        "1002105838713028609",
+        "1002106224123432960",
+        "1002106317064949763",
+        "1002106623639212032",
+        "1002106698889183234",
+        "1002106775036874752",
+        "1002106893265920000",
+        "1002106977273565184",
+        "1002107377598873600",
+        "1002107570692112384",
+        "1002107679353942016",
+        "1002107808202960896",
+        "1002107869209096192",
+        "1002107992018333696",
+        "1002108466809323521",
+        "1002108599399661568",
+        "1002108800457883650",
+        "1002108897551773697",
+        "1002109022420451328",
+        "1002109380706250752",
+        "1002109558058237953"
+      ],
+      "archive_url": "https://twitter-thread.com/t/1002103360646823936",
+      "reader_url": "https://unluckyrich.com/",
+      "reader_name": "Naval's Unlucky Rich",
+      "reading_summary": [
+        "Ravikant distinguishes lasting assets from income and social prestige, arguing that ownership and creating useful products are central to accumulating wealth.",
+        "He emphasizes independently developed expertise, learning through practice, and combining technical or creative ability with the capacity to communicate and sell.",
+        "The thread describes choosing reliable partners, taking responsibility for decisions, and building relationships that reward cooperation over long periods.",
+        "He considers capital, teams, software, and media ways of extending individual effort, with particular attention to tools that can reach large audiences without proportionate additional work.",
+        "He emphasizes sound judgment, foundational learning, prioritization, and patience rather than shortcuts or an obsession with prestige."
+      ]
+    }
+  }
+]

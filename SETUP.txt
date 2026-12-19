@@ -8,7 +8,7 @@ This is a portable static website. No framework, subscriptions or backend. The s
    Replace the empty HTML, CSS and JS files you created earlier.
    Keep the existing .gitattributes and README.md.
 3. Double-click index.html to preview the site in your browser.
-4. Writing & Videos is in writing/index.html. Vision is in vision/index.html. Topics is in topics/index.html. Beyond Work is in beyond-work/index.html and People I Admire is in people-i-admire/index.html. Nonfiction & Learning is in nonfiction-learning/index.html. Principles is in principles/index.html, with Life Principles and Habits & Routines in their own subfolders. People is in people/index.html; each person has an individual folder under people/. Keep all folders when copying.
+4. Writing & Videos is in writing/index.html. Vision is in vision/index.html. Topics is in topics/index.html. Beyond Work is in beyond-work/index.html and People I Admire is in people-i-admire/index.html. Learning is in learning/index.html (the previous nonfiction-learning URL redirects). Sources is in sources/index.html; each source has a canonical individual page under sources/. Principles is in principles/index.html, with Life Principles and Habits & Routines in their own subfolders. People is in people/index.html; each person has an individual folder under people/. Keep all folders when copying.
    Edit the homepage text in index.html, the visual design in style.css,
    and mobile navigation behavior in script.js.
 5. The homepage uses NASA photograph ISS067-E-245176 with visible credit.
@@ -18,9 +18,22 @@ This is a portable static website. No framework, subscriptions or backend. The s
 
 The site uses system serif fonts and your supplied vector monogram.
 
-Individual geopolitics topic pages are under topics/geopolitics/<topic>/index.html.
+Individual country and region pages are under topics/geographies/<region>/index.html. The European Union index contains EU Affairs and seven member states; EU-wide sources are listed in topics/geographies/eu/eu-affairs/index.html. Legacy paths redirect to their new locations.
 
-The Beyond Work page is organized into eight expandable categories, including credited architecture, art and city photographs; fiction, film and television, music and opera collections; sports; and other interests. The Nonfiction & Learning page is ready for future recommendations.
+The Beyond Work page is organized into eight expandable categories, including credited architecture, art and city photographs; fiction, film and television, music and opera collections; sports; and other interests. The Learning page organizes curated resources by type and links to the alphabetical Sources repository.
 People I Admire includes locally stored, credited portraits; image sources and licenses are listed on the page.
 
 Shared habits and routines: edit data/habits.json as the single source of truth. Run "python tools/render_habits.py" from the website folder after changing that file (or "py tools/render_habits.py" on Windows). This regenerates the Habits & Routines page and the relevant People profile sections. The supplied HTML has already been generated and works from the local folder or GitHub Pages; no Python or build step is needed to preview or publish this version.
+
+Shared sources: edit data/sources.json as the single source of truth for source metadata (including topics, fields, geography, tags, and source type). Run "python tools/render_sources.py" from the website folder (or "py tools/render_sources.py" on Windows). This regenerates the source directory, individual source pages, Learning resource entries, the geography and thematic source lists, and relevant People links. The supplied HTML has already been generated; no build step is needed to preview or publish it.
+
+Italy: topics/geographies/eu/italy/index.html. Health Principles: topics/healthspan/health-principles/index.html. The health section is deliberately empty pending reviewed principles.
+
+Photo notes: new portraits use credit and license information on each profile. David Friedberg’s portrait is CC BY-NC 2.0 (non-commercial use only); replace it or obtain permission if the site will be used commercially. Cal Newport and Luca Ferrari use their publicly supplied media-kit photos. No verified reusable color photograph was located for Steve Eisman, Angelo Moratti, or Paul Matiasic; these three profiles remain text-only. Newly added people also receive credited reusable color portraits wherever verified; the remaining profiles are text-only. Birth/death details are omitted where not adequately verified.
+Jim Simons’s birthplace is listed at state level because his foundation biography and published obituary give differing cities.
+
+People repository: edit data/people.json for directory metadata, then run "python tools/render_people.py" (or "py tools/render_people.py" on Windows). The directory is statically readable, and people-directory.js adds search, combinable topic/field/nationality/status filters and sorting. Nationality is also synchronized automatically into the Background section of every individual profile from data/people.json. Multiple nationalities are listed together; unverified nationality is labeled “Not verified”. Update other individual biographical details separately. Whenever a real person is named in site content, add an individual People profile and a record in data/people.json, and link their name to that profile. Image-license attribution names and fictional characters are not People entries. Country of origin uses present-day geography or documented national background; nationality is a biographical classification, not a citizenship register. Missing details are left blank.
+
+X thread embeds: the Naval source record includes the original post IDs and an archive link. The individual page loads genuine X-hosted post frames directly via x-thread.js, with progressive loading and individual retry controls. Successfully loaded posts stay visible when other posts fail; the scrollable alternative reader opens if none of the initial posts loads. The reader is always available manually. An alternate archive link and a short paraphrased overview remain available. No third-party post text is copied into the site source files.
+
+Long sections: accordion-return.js automatically displays a floating return button when the current section heading is more than one viewport above the reading position. It scrolls back to that section heading, not to the start of the entire page.
